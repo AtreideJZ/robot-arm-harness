@@ -1,4 +1,4 @@
 * -text
 # Standalone replay pages generated from the recorded simulations.
-lab/index.html linguist-generated=true
-lab/results/**/overview.html linguist-generated=true
+lab/index.html linguist-generated linguist-detectable=false
+lab/results/phase4-1/overview.html linguist-generated linguist-detectable=false
