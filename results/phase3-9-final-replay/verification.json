@@ -1,0 +1,10 @@
+{
+  "schema": "fetch-monitor-paired-replay-v1",
+  "split": "final",
+  "raw_sha256": "00e26df761fefe7861e688c3cdf3920eeac035517c8befa20e7deb7d108cfc00",
+  "script_sha256": "83cdd28ccb3f020b52d0a6f66766817c132c96197f34654abd9300af34cc3205",
+  "instances": 80,
+  "episodes": 160,
+  "observations": 12036,
+  "exact": true
+}

@@ -1,0 +1,154 @@
+{
+  "design": "e28d9c3c1a00d3a57516c9aa430e6fffd566531d32e57b5c2fe28663e2d58833",
+  "previous": "816eb4f08183c5ea1374b6c9a78f368dee83ac34ad43e95be21353582525ed7c",
+  "cases": "7d31ac45cd12280df8535479511a29fe14e0962625eac10955b99b4b998ce801",
+  "waves": [
+    80,
+    160,
+    40
+  ],
+  "physical": 280,
+  "early": 0,
+  "update": {
+    "before": "base",
+    "selected": "25.0",
+    "metrics": {
+      "base": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 68,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 173,
+          "reads": 5856
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 68,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 173,
+          "reads": 3750
+        }
+      },
+      "25.5": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 71,
+          "gained": 3,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 176,
+          "reads": 6882
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 71,
+          "gained": 3,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 176,
+          "reads": 4290
+        }
+      },
+      "25.0": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 180,
+          "reads": 8250
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 180,
+          "reads": 5010
+        }
+      },
+      "24.5": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 190,
+          "reads": 11670
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 190,
+          "reads": 6810
+        }
+      },
+      "all": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 195,
+          "reads": 19860
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 75,
+          "gained": 7,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 195,
+          "reads": 14190
+        }
+      },
+      "base+stop": {
+        "0": {
+          "n": 80,
+          "before": 68,
+          "controlled": 73,
+          "gained": 5,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 178,
+          "reads": 7296
+        },
+        "38": {
+          "n": 80,
+          "before": 68,
+          "controlled": 73,
+          "gained": 5,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 178,
+          "reads": 4650
+        }
+      }
+    }
+  },
+  "remaining": {
+    "t14v100": 3,
+    "t6v100": 2
+  }
+}

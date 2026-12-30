@@ -1,0 +1,299 @@
+{
+  "schema": "fetch-targeted-generation-recount-v1",
+  "rule": {
+    "feature": "west_x_leg_m2",
+    "direction": "at_least",
+    "threshold": 0.048660727894975234,
+    "tp": 4,
+    "fp": 18,
+    "fn": 0,
+    "tn": 18,
+    "f1": 0.3076923076923077,
+    "predicted": 22
+  },
+  "comparison": {
+    "ordinary": {
+      "episodes": 160,
+      "baseline_failures": 0,
+      "mixed_cells": 0,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0
+    },
+    "targeted": {
+      "episodes": 160,
+      "baseline_failures": 11,
+      "mixed_cells": 4,
+      "gained": 11,
+      "lost": 0,
+      "extra_steps": 122
+    },
+    "targeted_cells": {
+      "AB_long/risk": {
+        "instances": 10,
+        "current": 5,
+        "candidate": 10,
+        "gained": 5,
+        "lost": 0,
+        "extra_steps": 58,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "AB_long/contrast": {
+        "instances": 16,
+        "current": 16,
+        "candidate": 16,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 16
+        },
+        "mixed_baseline": false
+      },
+      "AB_adjacent/risk": {
+        "instances": 10,
+        "current": 9,
+        "candidate": 10,
+        "gained": 1,
+        "lost": 0,
+        "extra_steps": 11,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "AB_adjacent/contrast": {
+        "instances": 20,
+        "current": 17,
+        "candidate": 20,
+        "gained": 3,
+        "lost": 0,
+        "extra_steps": 30,
+        "candidate_endings": {
+          "plan_complete": 20
+        },
+        "mixed_baseline": true
+      },
+      "BA_long/risk": {
+        "instances": 10,
+        "current": 10,
+        "candidate": 10,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": false
+      },
+      "BA_long/contrast": {
+        "instances": 0,
+        "current": 0,
+        "candidate": 0,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {},
+        "mixed_baseline": false
+      },
+      "BA_adjacent/risk": {
+        "instances": 10,
+        "current": 8,
+        "candidate": 10,
+        "gained": 2,
+        "lost": 0,
+        "extra_steps": 23,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "BA_adjacent/contrast": {
+        "instances": 4,
+        "current": 4,
+        "candidate": 4,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 4
+        },
+        "mixed_baseline": false
+      }
+    }
+  },
+  "discriminative": true,
+  "targeted": {
+    "instances": 80,
+    "current": 69,
+    "candidate": 80,
+    "gained": 11,
+    "lost": 0,
+    "extra_steps": 122
+  },
+  "final": {
+    "instances": 80,
+    "current": 69,
+    "candidate": 80,
+    "gained": 11,
+    "lost": 0,
+    "extra_steps": 124
+  },
+  "release": {
+    "schema": "fetch-targeted-generation-release-v1",
+    "action": "accept_candidate_opt_in",
+    "accepted": true,
+    "reasons": [],
+    "stable": "axes_2mm_opt_in",
+    "final_runs": 80,
+    "comparison": {
+      "ordinary": {
+        "episodes": 160,
+        "baseline_failures": 0,
+        "mixed_cells": 0,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0
+      },
+      "targeted": {
+        "episodes": 160,
+        "baseline_failures": 11,
+        "mixed_cells": 4,
+        "gained": 11,
+        "lost": 0,
+        "extra_steps": 122
+      },
+      "targeted_cells": {
+        "AB_long/risk": {
+          "instances": 10,
+          "current": 5,
+          "candidate": 10,
+          "gained": 5,
+          "lost": 0,
+          "extra_steps": 58,
+          "candidate_endings": {
+            "plan_complete": 10
+          },
+          "mixed_baseline": true
+        },
+        "AB_long/contrast": {
+          "instances": 16,
+          "current": 16,
+          "candidate": 16,
+          "gained": 0,
+          "lost": 0,
+          "extra_steps": 0,
+          "candidate_endings": {
+            "plan_complete": 16
+          },
+          "mixed_baseline": false
+        },
+        "AB_adjacent/risk": {
+          "instances": 10,
+          "current": 9,
+          "candidate": 10,
+          "gained": 1,
+          "lost": 0,
+          "extra_steps": 11,
+          "candidate_endings": {
+            "plan_complete": 10
+          },
+          "mixed_baseline": true
+        },
+        "AB_adjacent/contrast": {
+          "instances": 20,
+          "current": 17,
+          "candidate": 20,
+          "gained": 3,
+          "lost": 0,
+          "extra_steps": 30,
+          "candidate_endings": {
+            "plan_complete": 20
+          },
+          "mixed_baseline": true
+        },
+        "BA_long/risk": {
+          "instances": 10,
+          "current": 10,
+          "candidate": 10,
+          "gained": 0,
+          "lost": 0,
+          "extra_steps": 0,
+          "candidate_endings": {
+            "plan_complete": 10
+          },
+          "mixed_baseline": false
+        },
+        "BA_long/contrast": {
+          "instances": 0,
+          "current": 0,
+          "candidate": 0,
+          "gained": 0,
+          "lost": 0,
+          "extra_steps": 0,
+          "candidate_endings": {},
+          "mixed_baseline": false
+        },
+        "BA_adjacent/risk": {
+          "instances": 10,
+          "current": 8,
+          "candidate": 10,
+          "gained": 2,
+          "lost": 0,
+          "extra_steps": 23,
+          "candidate_endings": {
+            "plan_complete": 10
+          },
+          "mixed_baseline": true
+        },
+        "BA_adjacent/contrast": {
+          "instances": 4,
+          "current": 4,
+          "candidate": 4,
+          "gained": 0,
+          "lost": 0,
+          "extra_steps": 0,
+          "candidate_endings": {
+            "plan_complete": 4
+          },
+          "mixed_baseline": false
+        }
+      }
+    },
+    "final": {
+      "instances": 80,
+      "current": 69,
+      "candidate": 80,
+      "gained": 11,
+      "lost": 0,
+      "extra_steps": 124,
+      "candidate_endings": {
+        "plan_complete": 80
+      },
+      "current_steps": 5876,
+      "candidate_steps": 6000,
+      "current_wall_seconds": 15.563151700072922,
+      "candidate_wall_seconds": 15.914229700050782
+    },
+    "evidence": {
+      "comparison": "cd5348b97f89a92f1ea110921b418d4d4451407b7bc653428a682176148b2d38",
+      "final": "2bd7f9550603b0ef302f9911f3b4bdbe594acbba6d64e9b642a730f8077ba17e"
+    },
+    "note": "Opt-in acceptance does not change the default controller"
+  },
+  "physical_replay": {
+    "episodes": 320,
+    "observations": 24074,
+    "exact": true
+  },
+  "evidence": {
+    "rule": "84207bb39b3e190872c66de989d6a6c26433efab17963b373823c5a202ccd767",
+    "comparison": "cd5348b97f89a92f1ea110921b418d4d4451407b7bc653428a682176148b2d38",
+    "targeted": "0b32a74eb88bd80e0c47066c197a360d877eecfbd3a60cdb1e1409548d8ee1cd",
+    "final": "2bd7f9550603b0ef302f9911f3b4bdbe594acbba6d64e9b642a730f8077ba17e",
+    "release": "ab09e7d104b2662a59f70ccce3959d1d57dc99986bb11a55aa0b3d23e121ccba"
+  }
+}

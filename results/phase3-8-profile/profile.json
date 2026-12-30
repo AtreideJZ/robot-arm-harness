@@ -1,0 +1,170 @@
+{
+  "schema": "fetch-capability-profile-v1",
+  "source": {
+    "grade": "3e149863b4b2c992ca50d2d928d1ae9bfbce0051ad0fc3d8a2076553a71d8cbe",
+    "cases": "c6913c4a58b68c255160fc9c04accc953aa83dba03feac78262c00a5154dcf6b",
+    "followup": "0294e580a4811f3ef9f980a936594750a510279a8b6a9cf71a385f32cfd6b5a6",
+    "recount": "b0c62875065bbdbee2e867479f3f88870bc6b94eab8cc7d45f152beeff2f940c"
+  },
+  "evidence_scope": "3.7 train and its isolated follow-up only; no validation or final-test outcomes",
+  "dimensions": {
+    "route_selection": {
+      "total": 48,
+      "compliant": 48
+    },
+    "precedence": {
+      "total": 32,
+      "compliant": 32
+    },
+    "carrying": {
+      "total": 80,
+      "compliant": 80
+    },
+    "terminal": {
+      "total": 80,
+      "successful": 76
+    },
+    "lower_gate": {
+      "total": 80,
+      "possible_slip_stops": 4
+    }
+  },
+  "failure_clusters": [
+    {
+      "component": "lower_monitor",
+      "reason": "possible_slip",
+      "failures": 4,
+      "tasks": [
+        "adjacent_BA",
+        "long_AB"
+      ],
+      "mixed_tasks": [
+        "adjacent_BA",
+        "long_AB"
+      ],
+      "seeds": [
+        7800707,
+        7801011,
+        7801062,
+        7801571
+      ],
+      "independent_followup_success": 4,
+      "eligible": true
+    }
+  ],
+  "selected": {
+    "component": "lower_monitor",
+    "reason": "possible_slip",
+    "failures": 4,
+    "tasks": [
+      "adjacent_BA",
+      "long_AB"
+    ],
+    "mixed_tasks": [
+      "adjacent_BA",
+      "long_AB"
+    ],
+    "seeds": [
+      7800707,
+      7801011,
+      7801062,
+      7801571
+    ],
+    "independent_followup_success": 4,
+    "eligible": true
+  },
+  "hypothesis": {
+    "statement": "Nominal lowering can accumulate X-dominant relative motion across the 10 mm norm warning; directional and aperture cues may reduce false stops without weakening loss detection.",
+    "selected_component": "lower_monitor",
+    "selection_rule": "At least two failures, every failed task mixed, all checkpoints and carrying compliant, all stops recovered in isolated follow-up, and no route or precedence failures.",
+    "allowed_changes": [
+      "lower_monitor"
+    ],
+    "excluded_changes": [
+      "planner",
+      "skills",
+      "release_alignment",
+      "route_memory"
+    ],
+    "falsifiers": [
+      "Any original training success becomes a failure",
+      "Any secure development branch is falsely stopped",
+      "Any originally timely loss becomes late or missed",
+      "No reduction in common-window late or missed losses",
+      "Any validation regression or no validation gain",
+      "Any final-test regression or no final-test gain"
+    ],
+    "evidence_pairs": [
+      {
+        "key": "adjacent_BA",
+        "success_seed": 7800883,
+        "failed_seed": 7801011,
+        "failed_step": 62,
+        "geometry_distance_m": 0.019211649513186803,
+        "success": {
+          "drift_m": 0.00695868050401809,
+          "offset_delta_m": [
+            0.006855589554625174,
+            -4.9413764622752154e-05,
+            -0.0011923441178541827
+          ],
+          "aperture_change_m": 3.995628092279269e-09,
+          "verdict": "held",
+          "reason": "following",
+          "fingers": 2,
+          "table": false,
+          "goal_error_m": 0.0959027080422638
+        },
+        "failed": {
+          "drift_m": 0.01007442394970602,
+          "offset_delta_m": [
+            0.010059207801106584,
+            -0.00013061846930451093,
+            0.0005378616439598582
+          ],
+          "aperture_change_m": -0.0004726488162468123,
+          "verdict": "unknown",
+          "reason": "possible_slip",
+          "fingers": 2,
+          "table": false,
+          "goal_error_m": 0.09821866036998447
+        }
+      },
+      {
+        "key": "long_AB",
+        "success_seed": 7800245,
+        "failed_seed": 7801571,
+        "failed_step": 64,
+        "geometry_distance_m": 0.006179688018733792,
+        "success": {
+          "drift_m": 0.006942138439774088,
+          "offset_delta_m": [
+            0.006926874280591688,
+            0.00017376333245111564,
+            -0.00042603417956998957
+          ],
+          "aperture_change_m": -0.0004628373251111678,
+          "verdict": "held",
+          "reason": "following",
+          "fingers": 2,
+          "table": false,
+          "goal_error_m": 0.034638714436258995
+        },
+        "failed": {
+          "drift_m": 0.010037249751669816,
+          "offset_delta_m": [
+            0.010035330530400843,
+            0.00016060166369336049,
+            0.00011283097367054129
+          ],
+          "aperture_change_m": -0.0005283226948133019,
+          "verdict": "unknown",
+          "reason": "possible_slip",
+          "fingers": 2,
+          "table": false,
+          "goal_error_m": 0.03599321734637604
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "fetch-monitor-paired-grade-v1",
+  "split": "train",
+  "design_sha256": "aff4ac50d0970868053d48010aaa6b828f5d58791b6017e3ea3fe9308e6e58a8",
+  "candidate_sha256": "93c1e77e92da0003505ab7ba80dd7c4394c10bb06aaca833723b4c621ac5226e",
+  "source": {
+    "manifest_sha256": "0a37dbf56a1b65d2173f51c308d11b1c927b64cefd8b32dae0206eedeacaa56f",
+    "raw_sha256": "de49bdcc88ce4ece5c185e61dc2337b9f215ef614c9267aa8a721d730188d11a",
+    "instances": 80,
+    "runs": 160
+  },
+  "grader_sha256": "91d4e43ec1600a16b1c9777f43dc75ae932532b9475a29e94e6af5641560bfb4",
+  "cases_sha256": "043f3bd8ad460569097188e284d23318fd99a14bbc3e3e7ac24166a72ed1b1bf",
+  "evidence_complete": true,
+  "total": {
+    "instances": 80,
+    "current": 76,
+    "candidate": 80,
+    "gained": 4,
+    "lost": 0,
+    "extra_steps": 44,
+    "current_steps": 5716,
+    "candidate_steps": 5760,
+    "current_wall_seconds": 6.734925400000066,
+    "candidate_wall_seconds": 6.792112800292671,
+    "candidate_endings": {
+      "plan_complete": 80
+    }
+  },
+  "tasks": {
+    "adjacent_AB": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "adjacent_BA": {
+      "instances": 8,
+      "current": 8,
+      "gained": 2,
+      "lost": 0
+    },
+    "long_AB": {
+      "instances": 8,
+      "current": 8,
+      "gained": 2,
+      "lost": 0
+    },
+    "long_BA": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "natural_hold": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "natural_place": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_hold_A": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_hold_B": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_place_A": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_place_B": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "current_tasks": {
+    "adjacent_AB": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "adjacent_BA": {
+      "instances": 8,
+      "current": 6,
+      "gained": 2,
+      "lost": 0
+    },
+    "long_AB": {
+      "instances": 8,
+      "current": 6,
+      "gained": 2,
+      "lost": 0
+    },
+    "long_BA": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "natural_hold": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "natural_place": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_hold_A": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_hold_B": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_place_A": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "revise_place_B": {
+      "instances": 8,
+      "current": 8,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "passed": true,
+  "rule": "At least one baseline failure recovered and zero baseline successes lost"
+}

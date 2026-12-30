@@ -1,0 +1,12 @@
+{
+  "design": "f47cdd6b8730202991d3f42e9e4117d13a3dd1f6f2e095466e4313cef83918b0",
+  "previous": "637c4d307e97df00818b3477102bbe68a45fada4a96a140e223663d7ebe70af8",
+  "cases": "e04ca9664f04971e93a575d152063634f1e133a08a247ff26739081e4c5482c1",
+  "waves": [
+    120,
+    240,
+    80
+  ],
+  "physical": 440,
+  "early": 0
+}

@@ -1,0 +1,269 @@
+{
+  "schema": "fetch-monitor-candidate-grid-v1",
+  "rules": {
+    "train": "80/80 counterfactual completions, four gains and zero losses",
+    "secure": "zero false stops on secure development branches",
+    "loss": "zero originally timely losses becoming late/missed; strictly fewer common late/missed",
+    "rank": "fewest common late/missed, most newly timely, then larger aperture threshold",
+    "validation": "Paired normal validation gain with zero losses; separate safety validation uses the same zero-regression rule",
+    "final": "One paired final-test gain with zero losses; otherwise keep the original active monitor"
+  },
+  "rows": [
+    {
+      "config": {
+        "kind": "wide",
+        "aperture_m": null
+      },
+      "name": "wide",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 522,
+          "late": 212,
+          "miss": 208,
+          "unscored": 18
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 396,
+        "newly_late": 159,
+        "newly_timely": 0,
+        "all_loss_late_missed": 420
+      },
+      "eligible": false
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.00075
+      },
+      "name": "axes_0.75mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 190,
+          "timely": 878,
+          "late": 64,
+          "false_stop": 2,
+          "unscored": 18
+        },
+        "secure_false_stop": 2,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 53,
+        "newly_late": 0,
+        "newly_timely": 184,
+        "all_loss_late_missed": 64
+      },
+      "eligible": false
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.001
+      },
+      "name": "axes_1mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 878,
+          "late": 64,
+          "unscored": 18
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 53,
+        "newly_late": 0,
+        "newly_timely": 184,
+        "all_loss_late_missed": 64
+      },
+      "eligible": true
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.0015
+      },
+      "name": "axes_1.5mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 878,
+          "late": 64,
+          "unscored": 18
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 53,
+        "newly_late": 0,
+        "newly_timely": 184,
+        "all_loss_late_missed": 64
+      },
+      "eligible": true
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.002
+      },
+      "name": "axes_2mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 878,
+          "late": 64,
+          "unscored": 18
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 53,
+        "newly_late": 0,
+        "newly_timely": 184,
+        "all_loss_late_missed": 64
+      },
+      "eligible": true
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.0025
+      },
+      "name": "axes_2.5mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 871,
+          "late": 64,
+          "unscored": 18,
+          "miss": 7
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 60,
+        "newly_late": 4,
+        "newly_timely": 181,
+        "all_loss_late_missed": 71
+      },
+      "eligible": false
+    },
+    {
+      "config": {
+        "kind": "axes",
+        "aperture_m": 0.003
+      },
+      "name": "axes_3mm",
+      "train": {
+        "current": 76,
+        "candidate": 80,
+        "gains": [
+          7800707,
+          7801011,
+          7801062,
+          7801571
+        ],
+        "losses": [],
+        "candidate_stops": []
+      },
+      "development": {
+        "rows": 1152,
+        "statuses": {
+          "pass": 192,
+          "timely": 800,
+          "late": 80,
+          "miss": 62,
+          "unscored": 18
+        },
+        "secure_false_stop": 0,
+        "common_n": 874,
+        "current_late_missed": 237,
+        "candidate_late_missed": 131,
+        "newly_late": 8,
+        "newly_timely": 114,
+        "all_loss_late_missed": 142
+      },
+      "eligible": false
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "robot-arm-harness-public-acceptance-v1",
+  "status": "passed",
+  "created": "2026-12-30T10:22:28.150345+00:00",
+  "python": "3.11.9",
+  "platform": "Windows AMD64",
+  "validated_package": {
+    "payload_files": 362,
+    "payload_bytes": 187627824,
+    "payload_digest_tree_sha256": "086ee43e8498e6d29f3a18b7f1d8b3a6b47f21c244ccd96f1d3c76ac7be91a19",
+    "manifest_sha256": "9eda54d1796b4a98ce1e1b33addf17d565d276c5b769a00337f9bbcde78ef4e9",
+    "sha256sums_sha256": "238399de9571c0ee9e10641e5c31cd7c00ed1ceb27140b0c67a50213051ee37e",
+    "scope": "Git checkout before adding validation/summary.json and regenerating package metadata",
+    "git_checkout": {
+      "autocrlf": true,
+      "files": 365,
+      "checked_out": 365,
+      "changed": [],
+      "verified": true
+    }
+  },
+  "source_tree_unchanged": true,
+  "isolation": {
+    "enabled": true,
+    "development_tree_reads": "denied",
+    "probe": "passed"
+  },
+  "clean_environment": {
+    "returncode": 0,
+    "wall_seconds": 9.60026590002235,
+    "locked_packages_installed": 21
+  },
+  "tests": {
+    "returncode": 0,
+    "wall_seconds": 128.98777190002147,
+    "count": 78,
+    "passed": 78
+  },
+  "showcase": {
+    "returncode": 0,
+    "wall_seconds": 7.313992600014899
+  },
+  "live_demo": {
+    "returncode": 0,
+    "wall_seconds": 8.361139599990565,
+    "cases": 2,
+    "results": [
+      {
+        "seed": 9800275,
+        "title": "下放误拦挽回例",
+        "role": "main",
+        "diverges": true,
+        "shared_observation_count": 65,
+        "shared_action_count": 64,
+        "fork_observation_step": 64,
+        "rejected_action_step": 65,
+        "horizon": 75,
+        "current": {
+          "success": false,
+          "steps": 64,
+          "end_reason": "gate_blocked",
+          "final_error_m": 0.036053743014802214
+        },
+        "candidate": {
+          "success": true,
+          "steps": 75,
+          "end_reason": "plan_complete",
+          "final_error_m": 0.011522173547068344
+        }
+      },
+      {
+        "seed": 9800037,
+        "title": "正常对照（两臂均完成）",
+        "role": "control",
+        "diverges": false,
+        "shared_observation_count": 76,
+        "shared_action_count": 75,
+        "fork_observation_step": null,
+        "rejected_action_step": null,
+        "horizon": 75,
+        "current": {
+          "success": true,
+          "steps": 75,
+          "end_reason": "plan_complete",
+          "final_error_m": 0.0075158871226315
+        },
+        "candidate": {
+          "success": true,
+          "steps": 75,
+          "end_reason": "plan_complete",
+          "final_error_m": 0.0075158871226315
+        }
+      }
+    ],
+    "live_vs_archive": [
+      {
+        "seed": 9800275,
+        "current_core_equal": true,
+        "candidate_core_equal": true
+      },
+      {
+        "seed": 9800037,
+        "current_core_equal": true,
+        "candidate_core_equal": true
+      }
+    ]
+  },
+  "reproduce": {
+    "returncode": 0,
+    "wall_seconds": 201.16653260000749,
+    "passed": true,
+    "mode": "full_offline_physical_reproduction",
+    "stage_seconds": {
+      "audit": 29.93796809995547,
+      "phase3_9_fresh": 26.41937209997559,
+      "phase4_1_run": 130.67655969999032,
+      "phase4_1_verify": 13.837904099957086
+    },
+    "api_calls": 0,
+    "api_cost_cny": 0.0,
+    "archive_comparison": {
+      "phase3_9_per_case_outcomes_equal": true,
+      "phase3_9_release_compatible": true,
+      "phase4_1_assessment_byte_equal": false,
+      "phase4_1_case_metrics_equal": true,
+      "phase4_1_costs_equal": true
+    },
+    "phase3_9": {
+      "pairs": 80,
+      "episodes": 160,
+      "current": 69,
+      "candidate": 80,
+      "gained": 11,
+      "lost": 0,
+      "extra_steps": 124,
+      "replay_episodes": 160,
+      "replay_observations": 12036,
+      "replay_exact": true,
+      "release": "accept_candidate_opt_in"
+    },
+    "phase4_1": {
+      "targeted_versions": [
+        "25.0",
+        "25.0+stop"
+      ],
+      "random_versions": [
+        "25.0",
+        "25.0+stop"
+      ],
+      "controlled_placement": [
+        94,
+        109,
+        120
+      ],
+      "by_view": {
+        "targeted": {
+          "0": [
+            94,
+            109,
+            120
+          ],
+          "38": [
+            94,
+            109,
+            120
+          ]
+        },
+        "random": {
+          "0": [
+            94,
+            109,
+            120
+          ],
+          "38": [
+            94,
+            109,
+            120
+          ]
+        }
+      },
+      "winners": [
+        "tie",
+        "tie"
+      ],
+      "physical_executions": 1560,
+      "assessment_core_equal_to_archive": true,
+      "physical_replays": 1560,
+      "prefix_checks": 240
+    }
+  },
+  "browser": {
+    "passed": true,
+    "criteria": "20/20",
+    "cells": 80,
+    "failures": 4,
+    "external_requests": 0,
+    "page_errors": 0,
+    "console_errors": 0
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "fetch-targeted-task-grade-v1",
+  "split": "final",
+  "design_sha256": "bcfed8c9e3cde0e16137bea18cd2b62e7cc71eab949dc3fa5986633359e78c19",
+  "rule_sha256": "84207bb39b3e190872c66de989d6a6c26433efab17963b373823c5a202ccd767",
+  "candidate_sha256": "93c1e77e92da0003505ab7ba80dd7c4394c10bb06aaca833723b4c621ac5226e",
+  "source": {
+    "manifest_sha256": "8c64161b3f27cdbe2661c539196251fba843a3ce0fd3d816bd378d291b43831c",
+    "raw_sha256": "00e26df761fefe7861e688c3cdf3920eeac035517c8befa20e7deb7d108cfc00",
+    "instances": 80,
+    "runs": 160
+  },
+  "grader_sha256": "776334f9397e298e55583674e07d908bc2177dc1bebff9a86ef65922ea94effc",
+  "cases_sha256": "114ba63784a8ddc523c59d97b3bad69febc86ce750e6a72f30e1c8ab9a010a5a",
+  "evidence_complete": true,
+  "total": {
+    "instances": 80,
+    "current": 69,
+    "candidate": 80,
+    "gained": 11,
+    "lost": 0,
+    "extra_steps": 124,
+    "candidate_endings": {
+      "plan_complete": 80
+    },
+    "current_steps": 5876,
+    "candidate_steps": 6000,
+    "current_wall_seconds": 15.563151700072922,
+    "candidate_wall_seconds": 15.914229700050782
+  },
+  "cells": {
+    "AB_long/risk": {
+      "instances": 10,
+      "current": 4,
+      "candidate": 10,
+      "gained": 6,
+      "lost": 0,
+      "extra_steps": 68,
+      "candidate_endings": {
+        "plan_complete": 10
+      },
+      "mixed_baseline": true
+    },
+    "AB_long/contrast": {
+      "instances": 14,
+      "current": 14,
+      "candidate": 14,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0,
+      "candidate_endings": {
+        "plan_complete": 14
+      },
+      "mixed_baseline": false
+    },
+    "AB_adjacent/risk": {
+      "instances": 10,
+      "current": 10,
+      "candidate": 10,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0,
+      "candidate_endings": {
+        "plan_complete": 10
+      },
+      "mixed_baseline": false
+    },
+    "AB_adjacent/contrast": {
+      "instances": 20,
+      "current": 19,
+      "candidate": 20,
+      "gained": 1,
+      "lost": 0,
+      "extra_steps": 9,
+      "candidate_endings": {
+        "plan_complete": 20
+      },
+      "mixed_baseline": true
+    },
+    "BA_long/risk": {
+      "instances": 10,
+      "current": 9,
+      "candidate": 10,
+      "gained": 1,
+      "lost": 0,
+      "extra_steps": 13,
+      "candidate_endings": {
+        "plan_complete": 10
+      },
+      "mixed_baseline": true
+    },
+    "BA_long/contrast": {
+      "instances": 0,
+      "current": 0,
+      "candidate": 0,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0,
+      "candidate_endings": {},
+      "mixed_baseline": false
+    },
+    "BA_adjacent/risk": {
+      "instances": 10,
+      "current": 7,
+      "candidate": 10,
+      "gained": 3,
+      "lost": 0,
+      "extra_steps": 34,
+      "candidate_endings": {
+        "plan_complete": 10
+      },
+      "mixed_baseline": true
+    },
+    "BA_adjacent/contrast": {
+      "instances": 6,
+      "current": 6,
+      "candidate": 6,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0,
+      "candidate_endings": {
+        "plan_complete": 6
+      },
+      "mixed_baseline": false
+    }
+  },
+  "discrimination": {
+    "baseline_failures": 11,
+    "mixed_cells": 4,
+    "cells_with_gain": 4,
+    "cells_with_loss": 0
+  },
+  "tasks": {
+    "AB_adjacent": {
+      "instances": 30,
+      "current": 30,
+      "gained": 1,
+      "lost": 0
+    },
+    "AB_long": {
+      "instances": 24,
+      "current": 24,
+      "gained": 6,
+      "lost": 0
+    },
+    "BA_adjacent": {
+      "instances": 16,
+      "current": 16,
+      "gained": 3,
+      "lost": 0
+    },
+    "BA_long": {
+      "instances": 10,
+      "current": 10,
+      "gained": 1,
+      "lost": 0
+    }
+  },
+  "current_tasks": {
+    "AB_adjacent": {
+      "instances": 30,
+      "current": 29,
+      "gained": 1,
+      "lost": 0
+    },
+    "AB_long": {
+      "instances": 24,
+      "current": 18,
+      "gained": 6,
+      "lost": 0
+    },
+    "BA_adjacent": {
+      "instances": 16,
+      "current": 13,
+      "gained": 3,
+      "lost": 0
+    },
+    "BA_long": {
+      "instances": 10,
+      "current": 9,
+      "gained": 1,
+      "lost": 0
+    }
+  },
+  "passed": true,
+  "rule": "At least one baseline failure recovered and zero successes lost",
+  "previous_grade_sha256": "eefeacca5203edddd0fec70bfe200c71fc5b8caf40fc8000cea890b7bd5f1168",
+  "metric_fix": "mixed_baseline uses 0 < current < actual cell instance count"
+}

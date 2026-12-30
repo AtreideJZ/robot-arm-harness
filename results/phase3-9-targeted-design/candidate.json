@@ -1,0 +1,57 @@
+{
+  "schema": "fetch-lower-monitor-candidate-v1",
+  "status": "selected",
+  "selected": {
+    "config": {
+      "kind": "axes",
+      "aperture_m": 0.002
+    },
+    "name": "axes_2mm",
+    "train": {
+      "current": 76,
+      "candidate": 80,
+      "gains": [
+        7800707,
+        7801011,
+        7801062,
+        7801571
+      ],
+      "losses": [],
+      "candidate_stops": []
+    },
+    "development": {
+      "rows": 1152,
+      "statuses": {
+        "pass": 192,
+        "timely": 878,
+        "late": 64,
+        "unscored": 18
+      },
+      "secure_false_stop": 0,
+      "common_n": 874,
+      "current_late_missed": 237,
+      "candidate_late_missed": 53,
+      "newly_late": 0,
+      "newly_timely": 184,
+      "all_loss_late_missed": 64
+    },
+    "eligible": true
+  },
+  "rules": {
+    "train": "80/80 counterfactual completions, four gains and zero losses",
+    "secure": "zero false stops on secure development branches",
+    "loss": "zero originally timely losses becoming late/missed; strictly fewer common late/missed",
+    "rank": "fewest common late/missed, most newly timely, then larger aperture threshold",
+    "validation": "Paired normal validation gain with zero losses; separate safety validation uses the same zero-regression rule",
+    "final": "One paired final-test gain with zero losses; otherwise keep the original active monitor"
+  },
+  "sources": {
+    "profile_decision": "35cacb349db2eed3900cedd826ebd7b3cfbb6e70b04a50799dbfb58c580a4753",
+    "train_receipt": "517d5b93493f57cd577157abf635fd00f70a5bb9114221024ea361b704350b22",
+    "train_grade": "3e149863b4b2c992ca50d2d928d1ae9bfbce0051ad0fc3d8a2076553a71d8cbe",
+    "development_grade": "8bc310acd1479c70585a80c3a8210bb5e10df106fd0b15fc005bbdccb2cf56c0",
+    "selector": "c09ea867e9ad5ddeecff7d5c4663c5828b14d21052aca2a6c0ceca970343e329",
+    "monitor": "03d9843487a40f44404e5d387a441f7dd18bc4b583bf84fcb3788bcf7e6a25f4",
+    "grid": "e40f76261f2b4397736ddc5f9c0cb7d5e60cda81b32633a3b6108dbea87601d4"
+  }
+}

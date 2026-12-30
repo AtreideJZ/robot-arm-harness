@@ -1,0 +1,122 @@
+{
+  "schema": "fetch-targeted-generation-comparison-v1",
+  "ordinary_sha256": "e0079591ff17e188cb063205e5e092beb09150f3f5218cc1dc3b457fea2e70b6",
+  "targeted_sha256": "0b32a74eb88bd80e0c47066c197a360d877eecfbd3a60cdb1e1409548d8ee1cd",
+  "comparison": {
+    "ordinary": {
+      "episodes": 160,
+      "baseline_failures": 0,
+      "mixed_cells": 0,
+      "gained": 0,
+      "lost": 0,
+      "extra_steps": 0
+    },
+    "targeted": {
+      "episodes": 160,
+      "baseline_failures": 11,
+      "mixed_cells": 4,
+      "gained": 11,
+      "lost": 0,
+      "extra_steps": 122
+    },
+    "targeted_cells": {
+      "AB_long/risk": {
+        "instances": 10,
+        "current": 5,
+        "candidate": 10,
+        "gained": 5,
+        "lost": 0,
+        "extra_steps": 58,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "AB_long/contrast": {
+        "instances": 16,
+        "current": 16,
+        "candidate": 16,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 16
+        },
+        "mixed_baseline": false
+      },
+      "AB_adjacent/risk": {
+        "instances": 10,
+        "current": 9,
+        "candidate": 10,
+        "gained": 1,
+        "lost": 0,
+        "extra_steps": 11,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "AB_adjacent/contrast": {
+        "instances": 20,
+        "current": 17,
+        "candidate": 20,
+        "gained": 3,
+        "lost": 0,
+        "extra_steps": 30,
+        "candidate_endings": {
+          "plan_complete": 20
+        },
+        "mixed_baseline": true
+      },
+      "BA_long/risk": {
+        "instances": 10,
+        "current": 10,
+        "candidate": 10,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": false
+      },
+      "BA_long/contrast": {
+        "instances": 0,
+        "current": 0,
+        "candidate": 0,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {},
+        "mixed_baseline": false
+      },
+      "BA_adjacent/risk": {
+        "instances": 10,
+        "current": 8,
+        "candidate": 10,
+        "gained": 2,
+        "lost": 0,
+        "extra_steps": 23,
+        "candidate_endings": {
+          "plan_complete": 10
+        },
+        "mixed_baseline": true
+      },
+      "BA_adjacent/contrast": {
+        "instances": 4,
+        "current": 4,
+        "candidate": 4,
+        "gained": 0,
+        "lost": 0,
+        "extra_steps": 0,
+        "candidate_endings": {
+          "plan_complete": 4
+        },
+        "mixed_baseline": false
+      }
+    }
+  },
+  "discriminative": true,
+  "passed": true,
+  "rule": "Targeted tasks must produce more baseline failures and mixed cells than ordinary tasks; candidate must also gain with zero losses before final authorization"
+}

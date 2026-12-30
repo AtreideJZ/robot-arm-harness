@@ -1,0 +1,1985 @@
+{
+  "created": "2026-12-26T11:18:57.414679+08:00",
+  "design": {
+    "schema": "route-preference-v1",
+    "splits": {
+      "train": [
+        20000,
+        220000,
+        48,
+        24
+      ],
+      "dev": [
+        220000,
+        420000,
+        24,
+        12
+      ]
+    },
+    "natural_per_task": 8,
+    "long_m": 0.3,
+    "adjacent_m": 0.27,
+    "goal_x": [
+      1.22,
+      1.25,
+      1.28,
+      1.31,
+      1.34,
+      1.36
+    ],
+    "reset_advantages_m": [
+      0.002,
+      0.006,
+      0.01,
+      0.014
+    ],
+    "max_steps": 80,
+    "checkpoints": [
+      [
+        "A",
+        [
+          1.32,
+          0.63
+        ]
+      ],
+      [
+        "B",
+        [
+          1.27,
+          0.81
+        ]
+      ]
+    ],
+    "sample": "first valid resets in each stratum, bisection for XY in the two targeted strata",
+    "ranking": "prefer shorter first leg only for near-tie place at the confirmed free choice",
+    "max_detour_m": 0.015,
+    "min_first_saving_m": 0.04,
+    "threshold_mm": [
+      270,
+      275,
+      280,
+      285,
+      290,
+      295,
+      300,
+      305,
+      310,
+      315
+    ],
+    "min_hits": 8,
+    "min_rescues": 3,
+    "min_rescue_share": 0.25,
+    "max_harm": 0,
+    "max_unresolved": 0,
+    "selection": "most rescues, fewest both-pass switches, largest threshold, else abstain",
+    "dev_modes": [
+      "empty",
+      "neutral",
+      "candidate"
+    ],
+    "if_no_support": "do not inject",
+    "decision": "development evidence only, keep global default, no independent acceptance",
+    "contract": {
+      "schema": "route-preference-v1",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "gymnasium-robotics": "1.4.2",
+        "mujoco": "4.2.0",
+        "numpy": "2.4.6"
+      },
+      "sha256": {
+        "arm.py": "b13d71163f949abfa4ff599576666e991d0aab84d365beec27f4f320c99e810f",
+        "uv.lock": "94fca136687d93118b523d6021a4d2a5835094a5ba23b108e571f0ed8b12924a",
+        "__init__.py": "f032e19a03d12dfe8ada94a7e8a2ec68bda0fff60fb82500feae711401eacfd1",
+        "admission.py": "aa5c9a20b8780da98b70e4ad657faaadcb0d32ba7a58ced691f5ece5075b214e",
+        "checkpoints.py": "6e0bd9ff271f37a07b78b41140f694dd78876b4c7caefd0e2f0663df56b6bc3d",
+        "checks.py": "c810b35e4781f0f60788257a41ddea267cf8e600ff2b6e15c852d2353f5f2a2c",
+        "contracts.py": "bcd9f60bce3242ef4c0ead053422ee8e912047cc1c654b6320ca4e3faa99dbee",
+        "dispatch.py": "854f108df45b6f7a80a7eebe38edc1a72e282cf2fde6612e9747650058e5a230",
+        "experience.py": "a565ebaf05ba0edc2aaf1804bdc503f8d05ff35cb674c2d658d5eea3a9802fc4",
+        "fetch.py": "ea58d40cc3a23c97068f311da3df8dba9727595962814fe6454e4e0093ab72e4",
+        "loop.py": "8bc3a30fa99bd65cbac2d06d5dfb6f18e974ee688145113c874dd4c73f9323a2",
+        "planner.py": "dc2cfa4916e415d6d64ffd57339f901638f185cc6f2985982d8835ea80105039",
+        "route_score.py": "b3c0b574edac675901424d1e04bef9a0ee0de3b3d1c80806b0b4486e18fb8797",
+        "runner.py": "7ecb5bf44bebb7e9c22284df938df5fd0c648408f9e14b56ba11bedea2ebf75c",
+        "skills.py": "436a5fecb15ca1f0cd7780f5de3666f28052f92b8536775ac356cbd4d471de58"
+      }
+    },
+    "sampler_sha256": "68f36459cdd4f1a1198231a01d8232a8b5af5f62a9372cccd6c1523b1b55a375",
+    "references": {
+      "audit_routes.py": "f67b25929a7ce1fa928f55afc37b699b39c5f4375fb56e2168b7c26e2f310cc9",
+      "audit_planner.py": "094c94bd201d632a98e9e5e3ce301ab610416da66bf2a89b9ddfaf9cbe13af27",
+      "audit_intervention.py": "6ff243172195b2036586652f41313a6bb1c6c25e69c6eba5aa4432718fcd4114"
+    }
+  },
+  "splits": {
+    "train": [
+      {
+        "task": "place",
+        "seed": 20003,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.4512727318181358,
+          0.7784721068734972
+        ],
+        "start_id": "e17aa7068b4eb9a8d097c9682c9d5c41d958bb2caab42a0e8fc369f87038666f"
+      },
+      {
+        "task": "place",
+        "seed": 20004,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.1969455941628775,
+          0.7863937811170645
+        ],
+        "start_id": "5f679c3e18dae09324d5467804294a8febbf32fd1954eb0429d265da07a0b9c2"
+      },
+      {
+        "task": "place",
+        "seed": 20007,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.4371784333990436,
+          0.6626041496797133
+        ],
+        "start_id": "1f4da948341e352c8f12455ed22327117afdb3b5c832e636cda6a408e44ccfb8"
+      },
+      {
+        "task": "hold",
+        "seed": 20010,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.397540749027268,
+          0.6253018027860097
+        ],
+        "start_id": "4a27e5653021a15c89beff8b3117a613baa04e53d1a73fe65f4712e175fc93e6"
+      },
+      {
+        "task": "hold",
+        "seed": 20012,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2011757740587663,
+          0.7022421926066305
+        ],
+        "start_id": "7867cc81f424a145754991e457030637e2bebd2f1672e2635eb73926dc15797b"
+      },
+      {
+        "task": "place",
+        "seed": 20013,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.4334937804040677,
+          0.8380795356600828
+        ],
+        "start_id": "2cb8094b19bc5fda7b60ac3a763e96e4eba4a99faf066bd83820ac67b5063834"
+      },
+      {
+        "task": "place",
+        "seed": 20016,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.3239832548274673,
+          0.6103996316700855
+        ],
+        "start_id": "a237f26b3c6ed84f959784746389a5cc0cd6da198864c6453f15c0e446e52c51"
+      },
+      {
+        "task": "place",
+        "seed": 20017,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.3701692767402474,
+          0.599303048653352
+        ],
+        "start_id": "5f8b772ed163d0069fbc8b977f3e2b5cb29d5f47ea11e16e31a4c31663c3be4c"
+      },
+      {
+        "task": "place",
+        "seed": 20018,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.424886718081939,
+          0.6929727089245559
+        ],
+        "start_id": "f4759dcc2322e23580a1f4698fa053e5fd0c5c225b58c01d21329c25ec2f0b6a"
+      },
+      {
+        "task": "place",
+        "seed": 20019,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.2242349587009338,
+          0.712307583945989
+        ],
+        "start_id": "b4322f263053cf0d7c27972cf701612addc97ada16153b07ea48667dd4ae8ad0"
+      },
+      {
+        "task": "place",
+        "seed": 20020,
+        "goal_xy": [
+          1.22,
+          0.7482824129198553
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4773954797988504,
+          0.8742658997568539
+        ],
+        "start_id": "f9dbbafb69a0c255340465cf9383a9e94fc798977ccbb0485300c38f0894500f"
+      },
+      {
+        "task": "hold",
+        "seed": 20022,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.251376897008368,
+          0.8217146467993617
+        ],
+        "start_id": "917d8ac3cd2b1b0481ab47c1326c139133e5c3d492d9946535bd35e342a354df"
+      },
+      {
+        "task": "hold",
+        "seed": 20026,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.210455992543294,
+          0.8589573807428469
+        ],
+        "start_id": "3a6b0e74f14ba5ae33941798e9c8d2afae71973bb068d7eb3b56cd3e035a057a"
+      },
+      {
+        "task": "hold",
+        "seed": 20028,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2460485420956358,
+          0.7973048396415088
+        ],
+        "start_id": "ddc96b556e9f5232dc25836173290cd459925f0e6b7ff6b64332087eabbe4023"
+      },
+      {
+        "task": "hold",
+        "seed": 20032,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.4889836856879137,
+          0.6177643246307885
+        ],
+        "start_id": "69ab3af0c6d12b58f966ded14e468599cef24319df269e7abb21ce1e3529080a"
+      },
+      {
+        "task": "hold",
+        "seed": 20035,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2067950952598743,
+          0.6353517262635212
+        ],
+        "start_id": "12d1ece642d61939b295e046649e11c45c8ad6f812cc7a707297d5c5e44489c2"
+      },
+      {
+        "task": "place",
+        "seed": 20036,
+        "goal_xy": [
+          1.25,
+          0.7716017591900322
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4109973332487928,
+          0.8884834877528026
+        ],
+        "start_id": "02d41072d10b7c4439dc9d310091e20bf0dc33ed918b635035c35c59b88abedf"
+      },
+      {
+        "task": "hold",
+        "seed": 20046,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2581600801794215,
+          0.6673566328053653
+        ],
+        "start_id": "a5070cdcad12d444827a720ca6a519a37856596e8ac89b207b97bbf7f4ecf4dc"
+      },
+      {
+        "task": "place",
+        "seed": 20079,
+        "goal_xy": [
+          1.22,
+          0.7518806209851834
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4796002690547512,
+          0.8865225618521617
+        ],
+        "start_id": "634b5ba48f9798d3453afcc13a40d3578466a472879172ad03e720554490df2a"
+      },
+      {
+        "task": "place",
+        "seed": 20115,
+        "goal_xy": [
+          1.28,
+          0.7659944554420102
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.442950424456232,
+          0.8850924839351675
+        ],
+        "start_id": "04e3138b2073c19949c1e52417c9e10493eb6f17bedc96382a94409da3db5816"
+      },
+      {
+        "task": "place",
+        "seed": 20130,
+        "goal_xy": [
+          1.31,
+          0.787714134988502
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.42271588623155,
+          0.896827146589798
+        ],
+        "start_id": "6539131d0ff69aca80ea9fc37eca4d6e53ffd62bef2f96939f24c72717a4b89e"
+      },
+      {
+        "task": "place",
+        "seed": 20171,
+        "goal_xy": [
+          1.34,
+          0.7779161420749765
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4705633860728773,
+          0.8635039093274114
+        ],
+        "start_id": "31d7447bea1bbb43d1740b3300bdfdc4b5d64658413d42234e024e8631a67139"
+      },
+      {
+        "task": "place",
+        "seed": 20264,
+        "goal_xy": [
+          1.36,
+          0.7786053370334078
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4801617775951201,
+          0.8474202497928449
+        ],
+        "start_id": "81c1a9e647e0d00308494e39b6d313bdb8ee1b5f85cded654f49eeac33d2b656"
+      },
+      {
+        "task": "place",
+        "seed": 20273,
+        "goal_xy": [
+          1.25,
+          0.7497085513193609
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.489419344812592,
+          0.8828224529794853
+        ],
+        "start_id": "52a08a6bf6557211d11d0f2b92b223b98173f2553b368c69dffdcd14383316ff"
+      },
+      {
+        "task": "place",
+        "seed": 20307,
+        "goal_xy": [
+          1.22,
+          0.7796349461582281
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4076146710890884,
+          0.8906512816602288
+        ],
+        "start_id": "5e05790ef6bef09a30b708dfe648b9818a93d4557bb9de5e4c66e6e2c33f7bba"
+      },
+      {
+        "task": "place",
+        "seed": 20334,
+        "goal_xy": [
+          1.25,
+          0.7465640162033169
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4830836361847326,
+          0.8606377086649243
+        ],
+        "start_id": "5c881a7c0f65f39b65a393ad2a3330db0697d8736386835eaf093767879baa5a"
+      },
+      {
+        "task": "place",
+        "seed": 20391,
+        "goal_xy": [
+          1.28,
+          0.7559824792372913
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.472370212616791,
+          0.8665349130994834
+        ],
+        "start_id": "b5bb031638c977e757efa977049208ca2a1e57a60c51859cccd43075cb67aada"
+      },
+      {
+        "task": "place",
+        "seed": 20392,
+        "goal_xy": [
+          1.31,
+          0.7670900461368764
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4730087813013149,
+          0.8697434192271191
+        ],
+        "start_id": "01f3fc1f265de4a0ded3a48007fab3537a4d0fd71d315550350cf4149ff79d15"
+      },
+      {
+        "task": "place",
+        "seed": 20500,
+        "goal_xy": [
+          1.34,
+          0.7967246666475745
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4561800420028452,
+          0.8896088699865815
+        ],
+        "start_id": "5115cae1cebfd1249e6200e5f0b300082f9b715c75f61d2a2b8c659ac6a19deb"
+      },
+      {
+        "task": "place",
+        "seed": 20591,
+        "goal_xy": [
+          1.36,
+          0.8186621694271392
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4493677241020875,
+          0.8950792614437757
+        ],
+        "start_id": "4bdf5e8e792e9f166d5d63617250610e00534a4dd66b198873c8ed1218c48922"
+      },
+      {
+        "task": "place",
+        "seed": 20600,
+        "goal_xy": [
+          1.22,
+          0.7750522874468666
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.434123817995969,
+          0.8982673665261647
+        ],
+        "start_id": "b8504462bb749f5ae4cb0edb3b555864017bd83be8bad46f774938b3e15610b8"
+      },
+      {
+        "task": "place",
+        "seed": 20663,
+        "goal_xy": [
+          1.25,
+          0.7554455425636515
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4665388261383097,
+          0.8697195877942165
+        ],
+        "start_id": "6eb7084260e96754212f7a54a2679cff521b47e1105ad1255e922a0a30bf6a8e"
+      },
+      {
+        "task": "place",
+        "seed": 20673,
+        "goal_xy": [
+          1.28,
+          0.7571461022019026
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.473396342649258,
+          0.8642477008710522
+        ],
+        "start_id": "2d423ff20e8ad85fe5734a4edc296db6f40831d5565f398146042c834a925c38"
+      },
+      {
+        "task": "place",
+        "seed": 20706,
+        "goal_xy": [
+          1.31,
+          0.7722272900850891
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4726499250084952,
+          0.8781914315153854
+        ],
+        "start_id": "0458eb851ce55fc973726a10bd41cab9897cbe28f2f37bbd386df9a6aa758346"
+      },
+      {
+        "task": "place",
+        "seed": 20714,
+        "goal_xy": [
+          1.34,
+          0.7910765787392076
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4587660220834766,
+          0.8711482864021213
+        ],
+        "start_id": "96f1eeedaab4eaa2f229aa36f73857aa6e2552245e8a70fa2b40a38e67df0477"
+      },
+      {
+        "task": "place",
+        "seed": 20820,
+        "goal_xy": [
+          1.36,
+          0.7937440302077616
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.489728636616259,
+          0.8716779916587674
+        ],
+        "start_id": "173b0a53a82965b0dadbcc85ed752f6bbac3023c6528f999a96c0faf0c25ee19"
+      },
+      {
+        "task": "place",
+        "seed": 20910,
+        "goal_xy": [
+          1.22,
+          0.7883004665105426
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4023676058234709,
+          0.891535880938158
+        ],
+        "start_id": "96d1c376ed83e065e58cf66dc5217db16d14b1e3d262ee33de0e5ab80eda539a"
+      },
+      {
+        "task": "place",
+        "seed": 20926,
+        "goal_xy": [
+          1.25,
+          0.7760560112254871
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4218067366774443,
+          0.892042124942819
+        ],
+        "start_id": "544a0133e8e44f0da6d65ccdaae119f192015d22202a5cdcd39b2109efbaf9f4"
+      },
+      {
+        "task": "place",
+        "seed": 20930,
+        "goal_xy": [
+          1.28,
+          0.7597575832783037
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4707668822952717,
+          0.8641603391208215
+        ],
+        "start_id": "045c1f032ac92211a914e5b11d1c176a3bbf6f0dd054ca132db6f9f867b46451"
+      },
+      {
+        "task": "place",
+        "seed": 20963,
+        "goal_xy": [
+          1.31,
+          0.786135566628203
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4524353657221045,
+          0.8969031877604485
+        ],
+        "start_id": "f81aea9d86dc27e091deb72a51260a64f697b85924b58741980167b6aedfbd18"
+      },
+      {
+        "task": "place",
+        "seed": 20979,
+        "goal_xy": [
+          1.34,
+          0.7761984366027581
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4852325970593407,
+          0.8493600917173794
+        ],
+        "start_id": "874da42c31a34cfa3522281d4b48321c087fad22280592c536e2d2993e8fa3ed"
+      },
+      {
+        "task": "place",
+        "seed": 20986,
+        "goal_xy": [
+          1.28,
+          0.7576824661478263
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4859559346801594,
+          0.8907773315444907
+        ],
+        "start_id": "6dd1e51beab8fd3ea3423f3f4facd11c4ca0f8b0653e4f7830ec9331cd4713db"
+      },
+      {
+        "task": "place",
+        "seed": 21035,
+        "goal_xy": [
+          1.36,
+          0.7964208490207974
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4808083229779103,
+          0.8637018461363835
+        ],
+        "start_id": "ad2b3730765402263654d091c704011d06404eb3dd8aa421f32f7ae713c91397"
+      },
+      {
+        "task": "place",
+        "seed": 21051,
+        "goal_xy": [
+          1.31,
+          0.7710505051478147
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4823060767145022,
+          0.8981666872697186
+        ],
+        "start_id": "77bfb2137bad35a9c16ed29eab169d0c73baf324435b02805f6781bfd5336704"
+      },
+      {
+        "task": "place",
+        "seed": 21108,
+        "goal_xy": [
+          1.34,
+          0.782182121286422
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4836169558498362,
+          0.8841959138169088
+        ],
+        "start_id": "6628bd4d65e773afc436ae80f5ae4ad5e0e2a1a56171f8ef0c4cb977e940f0d8"
+      },
+      {
+        "task": "place",
+        "seed": 21198,
+        "goal_xy": [
+          1.36,
+          0.8047734622546372
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4743666250063736,
+          0.8987880426208416
+        ],
+        "start_id": "ca03227eeb0b24b5eba5e778b2a71dae5aea7bc1972e628c6d1e1625b4fb0e4c"
+      },
+      {
+        "task": "place",
+        "seed": 21384,
+        "goal_xy": [
+          1.22,
+          0.7542518470117607
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4836678450370917,
+          0.8890691472948883
+        ],
+        "start_id": "5443e922138eb623590d2545f068a2ab944475556b98996a8782b10534669081"
+      },
+      {
+        "task": "place",
+        "seed": 21579,
+        "goal_xy": [
+          1.25,
+          0.7516688107248588
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4885990030180385,
+          0.8813373451967036
+        ],
+        "start_id": "ef59429057584998c38622eb6f54cd11635080ced976a41cc47359374eb03778"
+      },
+      {
+        "task": "place",
+        "seed": 21712,
+        "goal_xy": [
+          1.28,
+          0.7602833948050116
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4833093436686091,
+          0.8907213766472739
+        ],
+        "start_id": "06d5cc0f19affae63dac6ccad070fe7884481c8829c573763341ccdd4536d228"
+      },
+      {
+        "task": "place",
+        "seed": 21762,
+        "goal_xy": [
+          1.31,
+          0.7712277935082124
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4809660545578007,
+          0.8894062643483842
+        ],
+        "start_id": "f2411c75b48d5f1bcc24140015f9a5debaf5fe34094ee3fbf32ebf8216b00b90"
+      },
+      {
+        "task": "place",
+        "seed": 21859,
+        "goal_xy": [
+          1.34,
+          0.7856560709952747
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4824692114714533,
+          0.8845733001999294
+        ],
+        "start_id": "4ee04e7b0aa1b28db0867350aeb5b34787106e68b1d170f962af5f586db55095"
+      },
+      {
+        "task": "place",
+        "seed": 21889,
+        "goal_xy": [
+          1.36,
+          0.7973100076289048
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4837393042564242,
+          0.8822919846529037
+        ],
+        "start_id": "993cb4e622f5ac0a3080ac8da549952b9bf83f22e0ead615c5aa7c6dc70946ff"
+      },
+      {
+        "task": "place",
+        "seed": 21987,
+        "goal_xy": [
+          1.22,
+          0.7655837348893106
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4606164866032556,
+          0.8956445597945418
+        ],
+        "start_id": "dee20f714e809ca037f9964bd15a40fe93e9f731649f8c81d3074cb60ce85879"
+      },
+      {
+        "task": "place",
+        "seed": 22262,
+        "goal_xy": [
+          1.25,
+          0.7589725586612435
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4856456611020363,
+          0.8975520885826127
+        ],
+        "start_id": "910c891198a39bd22e9794428e62e0c460a143e50d535ddd52aec8fd8dbc4d83"
+      },
+      {
+        "task": "place",
+        "seed": 22450,
+        "goal_xy": [
+          1.28,
+          0.7631798027809389
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4852862528274058,
+          0.8956629101978236
+        ],
+        "start_id": "d037fc65b5f894df83d95dc1b6c387dbc0592d26a4f4a16a4e93212ede08810a"
+      },
+      {
+        "task": "place",
+        "seed": 22486,
+        "goal_xy": [
+          1.31,
+          0.782976824076786
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.456151813215292,
+          0.8987195668141923
+        ],
+        "start_id": "9f73077ba677281a56910b4f3c917e90922417d08f63d32f3606b2191023b164"
+      },
+      {
+        "task": "place",
+        "seed": 22565,
+        "goal_xy": [
+          1.34,
+          0.7967860365270389
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4696716018918259,
+          0.8937719684506545
+        ],
+        "start_id": "f3b443a504f21dcc921e9c1dd2f3d203d4824914f7b47c8ea6560d70d3484808"
+      },
+      {
+        "task": "place",
+        "seed": 22718,
+        "goal_xy": [
+          1.36,
+          0.8215270276315418
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4559046219578464,
+          0.8982483984386704
+        ],
+        "start_id": "b6cca062159ef3023704a2acbb9dd47539c2b1f3146b913ae1c30bbaeca5c02e"
+      },
+      {
+        "task": "place",
+        "seed": 23017,
+        "goal_xy": [
+          1.22,
+          0.7666023642296718
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.46852492217727,
+          0.8976523243562462
+        ],
+        "start_id": "5f5117835b15ef6588ae1d8b49c70777b171c26a80365528fe3269218aab847c"
+      },
+      {
+        "task": "place",
+        "seed": 23296,
+        "goal_xy": [
+          1.25,
+          0.7584457147377976
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4918653404953932,
+          0.8923640258128827
+        ],
+        "start_id": "c28f62e6007d14480c6fe26d77a316f46cbb5b2ed60629d944f31b41e0556ebe"
+      },
+      {
+        "task": "place",
+        "seed": 23398,
+        "goal_xy": [
+          1.28,
+          0.7658313111962145
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.485583555676504,
+          0.8982912530889727
+        ],
+        "start_id": "f835fe5030479e942717f860a4d8a39faede23098f78b6d13e05ca0567e580d1"
+      },
+      {
+        "task": "place",
+        "seed": 24299,
+        "goal_xy": [
+          1.31,
+          0.7803939009575724
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.471821757359101,
+          0.8961363372336033
+        ],
+        "start_id": "01981be0b84a50345c9089a13ff224feb88ba18bfd6c96565aeb9727749f266c"
+      },
+      {
+        "task": "place",
+        "seed": 24384,
+        "goal_xy": [
+          1.34,
+          0.7994492239804201
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.472277891525038,
+          0.894188612394579
+        ],
+        "start_id": "1270b5778630222df286361ec9afa10c3b4415a9c60125ac915bab4d8cf02949"
+      },
+      {
+        "task": "place",
+        "seed": 24444,
+        "goal_xy": [
+          1.36,
+          0.8069618314672118
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4908786376167344,
+          0.892376338301803
+        ],
+        "start_id": "d0bf4ae8e6dde1c75896f7da3e2a5a6f74434e00e74a023f2fccbee82e7b9f74"
+      },
+      {
+        "task": "place",
+        "seed": 24708,
+        "goal_xy": [
+          1.22,
+          0.755382014521125
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4805890523211174,
+          0.8982842042850768
+        ],
+        "start_id": "ae6db1bb0e53eb5ef49302d7eff2ae88799ca145ee2343930675fac885dde725"
+      },
+      {
+        "task": "place",
+        "seed": 24851,
+        "goal_xy": [
+          1.25,
+          0.7493933385426201
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4885173243545875,
+          0.8810366386434535
+        ],
+        "start_id": "bd60dc7d30cc110ee9deba1ce22869eca1ea01e10e8f9c9cf7f556b564d724f0"
+      },
+      {
+        "task": "place",
+        "seed": 24920,
+        "goal_xy": [
+          1.28,
+          0.7567562058762494
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.483893237107084,
+          0.8855441414414454
+        ],
+        "start_id": "468743575f07bcd29b5f7dd925e40205b7b45427d068f50b5fba3b4e092f927d"
+      },
+      {
+        "task": "place",
+        "seed": 25154,
+        "goal_xy": [
+          1.31,
+          0.775199870045074
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4640538596906547,
+          0.8965897501109261
+        ],
+        "start_id": "d8a92c416136b1414854bf1b2b7c730d83f0707ead4dfccbbf5e603a3d6abba4"
+      },
+      {
+        "task": "place",
+        "seed": 25256,
+        "goal_xy": [
+          1.34,
+          0.7825781434891448
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4860365225835968,
+          0.8871652748365257
+        ],
+        "start_id": "66224ef585ac3db843efe77059496ddb4debbacb106097647cf16199dae3bfaf"
+      },
+      {
+        "task": "place",
+        "seed": 25597,
+        "goal_xy": [
+          1.36,
+          0.7985151306271081
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.485499015035067,
+          0.8943579503771261
+        ],
+        "start_id": "bc33358a9be27fcef26f9fb8e615f7a46e6f39a98f04491391b66dd684fbbdd3"
+      },
+      {
+        "task": "place",
+        "seed": 25680,
+        "goal_xy": [
+          1.22,
+          0.7558062926683189
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4888673706851658,
+          0.8982191328400029
+        ],
+        "start_id": "e5879a91f732c882064c192ed8736efee979082feff5373d90419d1d2cf74cb9"
+      },
+      {
+        "task": "place",
+        "seed": 25782,
+        "goal_xy": [
+          1.25,
+          0.759430976936122
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4697580009603892,
+          0.8938952421738654
+        ],
+        "start_id": "8b844b7be2245d129f6092be55af16c8410dab98b1ea64c07e7ba5e8b2a5b539"
+      },
+      {
+        "task": "place",
+        "seed": 25793,
+        "goal_xy": [
+          1.28,
+          0.7616877139350102
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4755066434832542,
+          0.8897281857766702
+        ],
+        "start_id": "6c03a01ca8257b3316f1ee202e1599fa1c5d2e8adc4eede4f16ce9849cf42d72"
+      },
+      {
+        "task": "place",
+        "seed": 26104,
+        "goal_xy": [
+          1.31,
+          0.7695493825059465
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4808841096456589,
+          0.8836974762733125
+        ],
+        "start_id": "d1e606b8f3f9f7f886687ebac33635434438bb7a674b34c503da9781807cf844"
+      },
+      {
+        "task": "place",
+        "seed": 26519,
+        "goal_xy": [
+          1.34,
+          0.7932245819765209
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4755282731374433,
+          0.8983797519273067
+        ],
+        "start_id": "da9f44a9152b99cbcd9422f528d30d41740b1bc19ea4c1cec282192f6e2a0118"
+      },
+      {
+        "task": "place",
+        "seed": 26523,
+        "goal_xy": [
+          1.36,
+          0.8139620164790435
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4607363592240592,
+          0.8969865803894985
+        ],
+        "start_id": "cb913c68a088f21ce99f4967d53e86d333e8090d33fe49db6ef30f69a36d7643"
+      },
+      {
+        "task": "place",
+        "seed": 27171,
+        "goal_xy": [
+          1.22,
+          0.7533677506982344
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.487413657599379,
+          0.8815085608557217
+        ],
+        "start_id": "602fe8b74f4d4c3d855d834ca5d218a13182f071723d6ab9068d56edd54f8105"
+      },
+      {
+        "task": "place",
+        "seed": 27244,
+        "goal_xy": [
+          1.25,
+          0.759079424227824
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4799006432588155,
+          0.8931064930918807
+        ],
+        "start_id": "ba0b5b49f4a86f9c1c700fbb33e3aa822282e17fb53e531f92536481dabc988f"
+      },
+      {
+        "task": "place",
+        "seed": 27252,
+        "goal_xy": [
+          1.28,
+          0.76180841606872
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4910584063210448,
+          0.8948943495350271
+        ],
+        "start_id": "ee2e3dfe99c8ae5b0b5da79272f4c9ebec8660292bb569b9f1926fd996ec256e"
+      },
+      {
+        "task": "place",
+        "seed": 27266,
+        "goal_xy": [
+          1.31,
+          0.7678162191332605
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4911362280160756,
+          0.8781589523916249
+        ],
+        "start_id": "62ebbbe6912c2355efc6927f11ced9b84c0af957cb53b44265eee287bd7bd3a9"
+      },
+      {
+        "task": "place",
+        "seed": 27749,
+        "goal_xy": [
+          1.34,
+          0.7848320071239163
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.489113158722478,
+          0.8798623018833905
+        ],
+        "start_id": "12dea2cf75c1dc0d9dc43eb45bde399e6bd0b39cfa09bfcebdbb21e08e70efaa"
+      },
+      {
+        "task": "place",
+        "seed": 27769,
+        "goal_xy": [
+          1.36,
+          0.8008701669002845
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.491528872153936,
+          0.8881419672850622
+        ],
+        "start_id": "cf1730386a3d55033d3717b50120240af44097953fc9b6f965cac3bf4e2bfb00"
+      },
+      {
+        "task": "place",
+        "seed": 27773,
+        "goal_xy": [
+          1.22,
+          0.7574389591664152
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4856975530963468,
+          0.8844204888505633
+        ],
+        "start_id": "dba69ae6fc6c5d32fe1c3e7549c66c90ec058474283537aab2bcf10b7ead7d27"
+      },
+      {
+        "task": "place",
+        "seed": 28130,
+        "goal_xy": [
+          1.25,
+          0.7589581058826949
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4838544491322037,
+          0.8878249332463757
+        ],
+        "start_id": "06a70d2145c7a02e708a4f9c5a95b8859b94328098c2d4044042b8e1307c4e73"
+      },
+      {
+        "task": "place",
+        "seed": 28148,
+        "goal_xy": [
+          1.28,
+          0.7614581657664721
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.486150549287952,
+          0.8816733580089643
+        ],
+        "start_id": "3ffd1b80aeb3fe832a000fdfa1b6ad328900084ded88599d1b2936bdd161c536"
+      },
+      {
+        "task": "place",
+        "seed": 28214,
+        "goal_xy": [
+          1.31,
+          0.7798479169782144
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4748636345784871,
+          0.897000394695182
+        ],
+        "start_id": "b837a9c67432db9c6daa9342d6c68e8beb79c5d4bd67782a46edd2ae5053a043"
+      },
+      {
+        "task": "place",
+        "seed": 28329,
+        "goal_xy": [
+          1.34,
+          0.788780701149248
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.486417516903245,
+          0.8800421014872598
+        ],
+        "start_id": "ffa20c7c9eff17c4877c7424675297dca9ced775d88f4fde7cbfb0f423e4827c"
+      },
+      {
+        "task": "place",
+        "seed": 28363,
+        "goal_xy": [
+          1.36,
+          0.8107028634718976
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4849679104226274,
+          0.8951750290761828
+        ],
+        "start_id": "0d16cb827a96d0b32dfcd8c05f991e5bb047e8d5ddeabbeba78f5a0f8a19a9cb"
+      }
+    ],
+    "dev": [
+      {
+        "task": "place",
+        "seed": 220000,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.481415091358414,
+          0.7366848068460513
+        ],
+        "start_id": "2de6783338bd543c6e47371676f8c54ccc9c8a66342d04c09050b45fbb8076d6"
+      },
+      {
+        "task": "place",
+        "seed": 220001,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.2431272445286494,
+          0.698622956519946
+        ],
+        "start_id": "a5ff8417e21643b8354443578ad6a4e03c7b9c6ea209643a939b8889139a000b"
+      },
+      {
+        "task": "place",
+        "seed": 220002,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.351988748731636,
+          0.8819666281184001
+        ],
+        "start_id": "65057da63503d21fd2d191011bd0f0b44819a7420a6ef67e2f9b31c44ef5f232"
+      },
+      {
+        "task": "hold",
+        "seed": 220004,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2554363598279457,
+          0.8080191184615659
+        ],
+        "start_id": "adc621b46adf9f76fe40320c94b56a31e1e5a43e2f2edf7ce598009d42effbaf"
+      },
+      {
+        "task": "place",
+        "seed": 220008,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.22795469311938,
+          0.7655908692478222
+        ],
+        "start_id": "3129509e1d44c51d14c6cf193fae385df4a4d44b62f9a7ab46112435d086f692"
+      },
+      {
+        "task": "place",
+        "seed": 220010,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.3654847553210319,
+          0.6027437736449349
+        ],
+        "start_id": "b5e7f286cd3f87f15e22c8d5c19f5e4e085cbd14af795a28644545648fb95506"
+      },
+      {
+        "task": "hold",
+        "seed": 220013,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.3930578862482923,
+          0.8425360177592502
+        ],
+        "start_id": "0381f23245eb50c688cfc670a2d0da41b0d4681dfaab9002cb8832083bd7692b"
+      },
+      {
+        "task": "place",
+        "seed": 220017,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.2242152105615747,
+          0.7315022609606491
+        ],
+        "start_id": "0d6fedc51180dea35ce869129685a91f235de7096293dad0573902eac48d7216"
+      },
+      {
+        "task": "place",
+        "seed": 220018,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.237209977776995,
+          0.6530713790278261
+        ],
+        "start_id": "59d1c913a7814438a50eff8315842df2e99d93c71e005962f2851712026915de"
+      },
+      {
+        "task": "place",
+        "seed": 220020,
+        "goal_xy": null,
+        "stratum": "natural_place",
+        "reset_xy": [
+          1.4466521200904663,
+          0.6975187811251269
+        ],
+        "start_id": "4c5705d56be2177c4c37b0e7101abbfc3f11968db50c78963c14bd84b9cc208d"
+      },
+      {
+        "task": "place",
+        "seed": 220028,
+        "goal_xy": [
+          1.22,
+          0.7580867506294151
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4703260181596443,
+          0.8978821962507406
+        ],
+        "start_id": "df49038b212ceda2b7f0525cd56a4054034b6f5fe6d28128a035df8008584266"
+      },
+      {
+        "task": "hold",
+        "seed": 220029,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2283456143044114,
+          0.7514671104196153
+        ],
+        "start_id": "2dd19b382c0de3c69ceb2d273123711efbc27aa8bc41eb5617c1c002f44688d3"
+      },
+      {
+        "task": "hold",
+        "seed": 220030,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.485757002532407,
+          0.5994996132033691
+        ],
+        "start_id": "812599e5596065a3cd2ac04af3507323b2d3e7bd9e4bdee3186e0f58c9374d09"
+      },
+      {
+        "task": "hold",
+        "seed": 220032,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.4550376921972055,
+          0.7754928844622635
+        ],
+        "start_id": "a267a17a01ac103aad4e58f204e3185c561744cd59ac41de112dcfa4becf5a24"
+      },
+      {
+        "task": "hold",
+        "seed": 220034,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.225462423915055,
+          0.7192377427772125
+        ],
+        "start_id": "213c9cc461287911e13c8baa806c659fb7d0cc4d7a493dd76b018485c81b54c0"
+      },
+      {
+        "task": "hold",
+        "seed": 220037,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.4314627238026352,
+          0.8555470526726147
+        ],
+        "start_id": "0fe697e99a3a018d265c6f3f35cecd64b16bf2dc88a120f6a822c1198a510196"
+      },
+      {
+        "task": "hold",
+        "seed": 220042,
+        "goal_xy": null,
+        "stratum": "natural_hold",
+        "reset_xy": [
+          1.2608521082372355,
+          0.8183354110692846
+        ],
+        "start_id": "e54e37ef4dda05eda7c2580e12b7bccd4971385873f5175add479a3d821dbd1b"
+      },
+      {
+        "task": "place",
+        "seed": 220060,
+        "goal_xy": [
+          1.22,
+          0.7667617543289433
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4242561430911176,
+          0.8797011072228996
+        ],
+        "start_id": "887d218fb106cc69767d46e6fb36c3ff4812c6b90ed7bd045a7a8a6475f71a35"
+      },
+      {
+        "task": "place",
+        "seed": 220089,
+        "goal_xy": [
+          1.25,
+          0.7417768796410851
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4804121668766097,
+          0.851131309289622
+        ],
+        "start_id": "528048afa2e9554d93c0b50bf4c6d5153beb5fb873c25df9ae604a62e8527044"
+      },
+      {
+        "task": "place",
+        "seed": 220094,
+        "goal_xy": [
+          1.28,
+          0.7472028731387743
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4858784860374965,
+          0.8537301636191619
+        ],
+        "start_id": "3aeefada51c82b7c2615b5ea1c42a2571b9e13476ddb65b120f7cf6982dbc5f9"
+      },
+      {
+        "task": "place",
+        "seed": 220098,
+        "goal_xy": [
+          1.31,
+          0.784020596993297
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4299835974391073,
+          0.8925901632815866
+        ],
+        "start_id": "498e9078bb31edd7fa6b7b3fc442bdb8a670f243f675cae09d9f4c8136a6eb71"
+      },
+      {
+        "task": "place",
+        "seed": 220130,
+        "goal_xy": [
+          1.34,
+          0.7642685224781858
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4911925882586476,
+          0.8438042959120156
+        ],
+        "start_id": "126f92736edad9828a4c0359479f57d5018dec48717cf78268263ddeab5e2341"
+      },
+      {
+        "task": "place",
+        "seed": 220211,
+        "goal_xy": [
+          1.36,
+          0.8079051059745821
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4486836303899147,
+          0.8820222553989823
+        ],
+        "start_id": "8569e7ad2df8ef315fcc0c1f65fb217041dcbf58285bd4d1bc0262339465056f"
+      },
+      {
+        "task": "place",
+        "seed": 220272,
+        "goal_xy": [
+          1.22,
+          0.7687135378296786
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4307965693334626,
+          0.884104992897032
+        ],
+        "start_id": "ae74536601cf7582f2f7e48179803d077ca206262084731db6ffe2a8a1b762fd"
+      },
+      {
+        "task": "place",
+        "seed": 220363,
+        "goal_xy": [
+          1.25,
+          0.7553773317348438
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4568119099131682,
+          0.8689034119022329
+        ],
+        "start_id": "2176c28e05156262e46a379b321a962d514c12071fc1c934d745e4ff10e89e2e"
+      },
+      {
+        "task": "place",
+        "seed": 220420,
+        "goal_xy": [
+          1.28,
+          0.7653469814373866
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.447392190659024,
+          0.8790345331943531
+        ],
+        "start_id": "c23fd6bbef7c4e578b60272685bbfb3087df2ae8698f4a8536b15c73033d3d42"
+      },
+      {
+        "task": "place",
+        "seed": 220428,
+        "goal_xy": [
+          1.25,
+          0.7534957377994933
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.491311519180678,
+          0.8982243908675516
+        ],
+        "start_id": "ff626f74b260a6025c9b25732fce4b8996cc0428f7bb6dc8cc9bd38e1e016cd1"
+      },
+      {
+        "task": "place",
+        "seed": 220445,
+        "goal_xy": [
+          1.31,
+          0.8047538476584541
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.385844250024121,
+          0.8932308392715039
+        ],
+        "start_id": "18613a1d611adbc75575487e63e9568a23e7983b94d9b0f0a38648603515cbe4"
+      },
+      {
+        "task": "place",
+        "seed": 220461,
+        "goal_xy": [
+          1.28,
+          0.758079375079107
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.480896969566985,
+          0.888210081974462
+        ],
+        "start_id": "df28fd9241b4551fa01195ec19132aa719281364538da3e7960df01cfe6a9c63"
+      },
+      {
+        "task": "place",
+        "seed": 220590,
+        "goal_xy": [
+          1.34,
+          0.7838524629687083
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4677802234916697,
+          0.8686771363886212
+        ],
+        "start_id": "39f1d248955bd4842baea90ab7239ebbe94f41f996a5b398a1d0748f9098820f"
+      },
+      {
+        "task": "place",
+        "seed": 220613,
+        "goal_xy": [
+          1.36,
+          0.7967846915298966
+        ],
+        "stratum": "adjacent",
+        "reset_xy": [
+          1.4718498283870718,
+          0.8720181609849811
+        ],
+        "start_id": "bc90e01ec68831577c02a306c831d3b23d89928f01770b7270b934e803c1b2b2"
+      },
+      {
+        "task": "place",
+        "seed": 220633,
+        "goal_xy": [
+          1.31,
+          0.7719806478386424
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.476737664316158,
+          0.896660185825573
+        ],
+        "start_id": "a80d3a64edc049316919ca3a8b85e0f8ce74af40947d37bc1f503364f1291dc5"
+      },
+      {
+        "task": "place",
+        "seed": 220711,
+        "goal_xy": [
+          1.34,
+          0.7842811010062258
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4850096331034899,
+          0.8909416736352346
+        ],
+        "start_id": "eb0a1365b5c43a4f8d6d44068dde9d3581c838a9a72ae2ea7ac1207130e4df5e"
+      },
+      {
+        "task": "place",
+        "seed": 221056,
+        "goal_xy": [
+          1.36,
+          0.8115699874263895
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4579491893858445,
+          0.8980443993399166
+        ],
+        "start_id": "1008279da87b82208cddeee324e7d04279216250f7084d3e99fc385500093caa"
+      },
+      {
+        "task": "place",
+        "seed": 221139,
+        "goal_xy": [
+          1.22,
+          0.7581864475451934
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4771627713405198,
+          0.895829507987593
+        ],
+        "start_id": "6f6ef291e83e242768dc8c99aa5ef99017a9d9c18ede5c852a15b349b0029c9f"
+      },
+      {
+        "task": "place",
+        "seed": 221156,
+        "goal_xy": [
+          1.25,
+          0.7586121548977958
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4746063350739649,
+          0.8950872285938003
+        ],
+        "start_id": "fa85fcf0b19b8b090d19d34b310eec0cba28b8ab85833da594610054d5f2022a"
+      },
+      {
+        "task": "place",
+        "seed": 221262,
+        "goal_xy": [
+          1.28,
+          0.7578306612239227
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.485987626813326,
+          0.8834344617951781
+        ],
+        "start_id": "05dc2552aa6acbadab94cce9cd3bc3b238a281f83d16b5afc442aa92ae4b1fcb"
+      },
+      {
+        "task": "place",
+        "seed": 221504,
+        "goal_xy": [
+          1.31,
+          0.7692838547718324
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4819691063640608,
+          0.8836743805972982
+        ],
+        "start_id": "63ec4901dacd2303639fd9011df682540033601ce3de818f96fb1c64e9b0965a"
+      },
+      {
+        "task": "place",
+        "seed": 221774,
+        "goal_xy": [
+          1.34,
+          0.7926069173235266
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4772501026946752,
+          0.8982871384311294
+        ],
+        "start_id": "274d8461b77523c8b985e5fc672e40da37514de77a829d3d8a0b62066a1fba45"
+      },
+      {
+        "task": "place",
+        "seed": 221789,
+        "goal_xy": [
+          1.36,
+          0.8032288459336685
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.486424427561136,
+          0.8973546294095808
+        ],
+        "start_id": "c9220a91e194aeb350113515cda89072553925cf4ad7e46b58ea2691cdbf0c9e"
+      },
+      {
+        "task": "place",
+        "seed": 221941,
+        "goal_xy": [
+          1.22,
+          0.7641454916115524
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4672420776059778,
+          0.89730278029557
+        ],
+        "start_id": "63290c5b41912e9477c065199d956793c4ab3d156205645f97a2ca6d72a043ff"
+      },
+      {
+        "task": "place",
+        "seed": 222920,
+        "goal_xy": [
+          1.25,
+          0.7550351003945903
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4882569152607725,
+          0.8851586226343152
+        ],
+        "start_id": "0a540a20cddbfe953cc345d3e27d9869e855fa7f807c9eaf99253622775520b3"
+      },
+      {
+        "task": "place",
+        "seed": 223258,
+        "goal_xy": [
+          1.28,
+          0.7623334662015031
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4791859525635633,
+          0.8872847720828935
+        ],
+        "start_id": "d243db0ada28649ed62539122a731d14016e8efb650fa15ebfdde3870f1b73d7"
+      },
+      {
+        "task": "place",
+        "seed": 223600,
+        "goal_xy": [
+          1.31,
+          0.7809257314369435
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4611386440222758,
+          0.8965859029679327
+        ],
+        "start_id": "87dc604a02c2bb03e95ba4692957f41708641d40e042f0389e7dd8685f650faa"
+      },
+      {
+        "task": "place",
+        "seed": 223744,
+        "goal_xy": [
+          1.34,
+          0.7970476349586044
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4709595226716419,
+          0.8955587361158047
+        ],
+        "start_id": "22dbf1d96bb3392b12857b0bc609f64cd602a2e976f16b034cb9afb3d677ad76"
+      },
+      {
+        "task": "place",
+        "seed": 224595,
+        "goal_xy": [
+          1.36,
+          0.8087544588111018
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4774692778851204,
+          0.8931734799647563
+        ],
+        "start_id": "2f0b3b08e7761fff6878967dd91111c6246c6cfa00e9c8919e0717f22f649088"
+      },
+      {
+        "task": "place",
+        "seed": 224660,
+        "goal_xy": [
+          1.22,
+          0.7597460908959035
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4853502151634521,
+          0.8910641703676837
+        ],
+        "start_id": "dc6c28205b15fabbac7268b57414e3d9e185f88367a33642ebb685460ae26bb0"
+      },
+      {
+        "task": "place",
+        "seed": 225094,
+        "goal_xy": [
+          1.25,
+          0.7614877000260778
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4789792793164531,
+          0.8930586421435875
+        ],
+        "start_id": "af2bf63d1bfeca9baacb651fdb7b556789ec15bf028a4c8506bd41dc50ce9774"
+      },
+      {
+        "task": "place",
+        "seed": 225151,
+        "goal_xy": [
+          1.28,
+          0.7625743080693759
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4902717417041182,
+          0.8891234364436646
+        ],
+        "start_id": "50b785b166e6fbf1c8bba30419f5efc05e6d8ef4fb4fdce3688c5af43bcfbcaa"
+      },
+      {
+        "task": "place",
+        "seed": 225254,
+        "goal_xy": [
+          1.31,
+          0.7826996317115478
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4627859888772652,
+          0.8955702018986381
+        ],
+        "start_id": "85e1f38895b2cfd24e19c71406369a8161246766e3df357b01696c101fe0a2af"
+      },
+      {
+        "task": "place",
+        "seed": 225466,
+        "goal_xy": [
+          1.34,
+          0.7932821426565893
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.487476630092727,
+          0.8920040150530825
+        ],
+        "start_id": "c05e13eea21a257ae30f336f303ab6ab2d571293ea0c43f813ef7b456086640f"
+      },
+      {
+        "task": "place",
+        "seed": 225685,
+        "goal_xy": [
+          1.36,
+          0.8217458548435883
+        ],
+        "stratum": "long",
+        "reset_xy": [
+          1.4647227133058405,
+          0.8984602187238045
+        ],
+        "start_id": "fbd306fe32caef9f990015b0f80b2c16bd3ddd2378dbc1aa6efe5cca4938eb75"
+      }
+    ]
+  }
+}

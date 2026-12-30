@@ -1,0 +1,5425 @@
+{
+  "active": 64,
+  "branches": 1152,
+  "manifest_sha256": "c82e79d208e514afc23920fa179a04b833ba769d158867adc5fe26f3f9cfa822",
+  "raw_sha256": "0b79a56049e818fc7f0db0286054dd37c9e052b9e605a9d94ac3cd696a35df38",
+  "active_success": 58,
+  "pre_lower_exclusions": [],
+  "boundaries": 86400,
+  "ticks": 138240,
+  "dense_samples": 27648,
+  "matching_40ms_observers": 2304,
+  "overall": {
+    "n": 1152,
+    "starts": 64,
+    "labels": {
+      "secure": 192,
+      "loss": 947,
+      "ambiguous": 13
+    },
+    "detail": {
+      "secure": 192,
+      "table_without_regrip": 576,
+      "recontact": 256,
+      "still_air": 115,
+      "intermittent": 13
+    },
+    "current": {
+      "40": {
+        "counts": {
+          "pass": 172,
+          "timely": 549,
+          "late_table": 134,
+          "after_recontact": 99,
+          "miss": 125,
+          "unscored": 13,
+          "false_stop": 20,
+          "prior": 40
+        },
+        "false_stop_starts": 7,
+        "positive": 521,
+        "at_least_ms": {
+          "10": 393,
+          "20": 323,
+          "40": 225
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          30,
+          126
+        ],
+        "delay_min_median_max_ms": [
+          2,
+          32,
+          60
+        ],
+        "positive_gains_vs_40": 0,
+        "gain_starts": 0,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          0
+        ]
+      },
+      "20": {
+        "counts": {
+          "pass": 172,
+          "timely": 680,
+          "after_recontact": 81,
+          "late_table": 18,
+          "miss": 125,
+          "unscored": 13,
+          "false_stop": 20,
+          "prior": 40,
+          "precursor": 3
+        },
+        "false_stop_starts": 7,
+        "positive": 652,
+        "at_least_ms": {
+          "10": 488,
+          "20": 470,
+          "40": 284
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          32.0,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          2,
+          12.0,
+          56
+        ],
+        "positive_gains_vs_40": 134,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 3,
+        "paired_shift_ms": [
+          0,
+          20.0,
+          20
+        ]
+      },
+      "10": {
+        "counts": {
+          "pass": 172,
+          "timely": 717,
+          "after_recontact": 47,
+          "late_table": 15,
+          "miss": 125,
+          "unscored": 13,
+          "false_stop": 20,
+          "prior": 40,
+          "precursor": 3
+        },
+        "false_stop_starts": 7,
+        "positive": 690,
+        "at_least_ms": {
+          "10": 527,
+          "20": 472,
+          "40": 321
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          34,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          0,
+          12,
+          70
+        ],
+        "positive_gains_vs_40": 172,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 3,
+        "paired_shift_ms": [
+          0,
+          20.0,
+          30
+        ]
+      }
+    },
+    "axes_grip": {
+      "40": {
+        "counts": {
+          "pass": 192,
+          "timely": 722,
+          "late_table": 91,
+          "after_recontact": 70,
+          "miss": 64,
+          "unscored": 13
+        },
+        "false_stop_starts": 0,
+        "positive": 657,
+        "at_least_ms": {
+          "10": 541,
+          "20": 528,
+          "40": 384
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          44.0,
+          126
+        ],
+        "delay_min_median_max_ms": [
+          6,
+          20.0,
+          32
+        ],
+        "positive_gains_vs_40": 0,
+        "gain_starts": 0,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          0
+        ]
+      },
+      "20": {
+        "counts": {
+          "pass": 192,
+          "timely": 881,
+          "miss": 64,
+          "after_recontact": 2,
+          "unscored": 13
+        },
+        "false_stop_starts": 0,
+        "positive": 816,
+        "at_least_ms": {
+          "10": 619,
+          "20": 592,
+          "40": 448
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          42,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          6,
+          16,
+          28
+        ],
+        "positive_gains_vs_40": 159,
+        "gain_starts": 64,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          20
+        ]
+      },
+      "10": {
+        "counts": {
+          "pass": 192,
+          "timely": 883,
+          "miss": 63,
+          "unscored": 13,
+          "after_recontact": 1
+        },
+        "false_stop_starts": 0,
+        "positive": 882,
+        "at_least_ms": {
+          "10": 870,
+          "20": 618,
+          "40": 448
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          52,
+          156
+        ],
+        "delay_min_median_max_ms": [
+          0,
+          6,
+          24
+        ],
+        "positive_gains_vs_40": 225,
+        "gain_starts": 64,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          10,
+          30
+        ]
+      }
+    }
+  },
+  "common": {
+    "n": 907,
+    "starts": 64,
+    "labels": {
+      "loss": 907
+    },
+    "detail": {
+      "table_without_regrip": 546,
+      "recontact": 252,
+      "still_air": 109
+    },
+    "current": {
+      "40": {
+        "counts": {
+          "timely": 549,
+          "late_table": 134,
+          "after_recontact": 99,
+          "miss": 125
+        },
+        "false_stop_starts": 0,
+        "positive": 521,
+        "at_least_ms": {
+          "10": 393,
+          "20": 323,
+          "40": 225
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          30,
+          126
+        ],
+        "delay_min_median_max_ms": [
+          2,
+          32,
+          60
+        ],
+        "positive_gains_vs_40": 0,
+        "gain_starts": 0,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          0
+        ]
+      },
+      "20": {
+        "counts": {
+          "timely": 680,
+          "after_recontact": 81,
+          "late_table": 18,
+          "miss": 125,
+          "precursor": 3
+        },
+        "false_stop_starts": 0,
+        "positive": 652,
+        "at_least_ms": {
+          "10": 488,
+          "20": 470,
+          "40": 284
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          32.0,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          2,
+          12.0,
+          56
+        ],
+        "positive_gains_vs_40": 134,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 3,
+        "paired_shift_ms": [
+          0,
+          20.0,
+          20
+        ]
+      },
+      "10": {
+        "counts": {
+          "timely": 717,
+          "after_recontact": 47,
+          "late_table": 15,
+          "miss": 125,
+          "precursor": 3
+        },
+        "false_stop_starts": 0,
+        "positive": 690,
+        "at_least_ms": {
+          "10": 527,
+          "20": 472,
+          "40": 321
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          34,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          0,
+          12,
+          70
+        ],
+        "positive_gains_vs_40": 172,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 3,
+        "paired_shift_ms": [
+          0,
+          20.0,
+          30
+        ]
+      }
+    },
+    "axes_grip": {
+      "40": {
+        "counts": {
+          "timely": 692,
+          "late_table": 85,
+          "after_recontact": 66,
+          "miss": 64
+        },
+        "false_stop_starts": 0,
+        "positive": 633,
+        "at_least_ms": {
+          "10": 523,
+          "20": 516,
+          "40": 380
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          44.0,
+          126
+        ],
+        "delay_min_median_max_ms": [
+          6,
+          20.0,
+          32
+        ],
+        "positive_gains_vs_40": 0,
+        "gain_starts": 0,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          0
+        ]
+      },
+      "20": {
+        "counts": {
+          "timely": 841,
+          "miss": 64,
+          "after_recontact": 2
+        },
+        "false_stop_starts": 0,
+        "positive": 782,
+        "at_least_ms": {
+          "10": 589,
+          "20": 574,
+          "40": 440
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          44,
+          146
+        ],
+        "delay_min_median_max_ms": [
+          6,
+          16,
+          28
+        ],
+        "positive_gains_vs_40": 149,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          0,
+          20
+        ]
+      },
+      "10": {
+        "counts": {
+          "timely": 843,
+          "miss": 63,
+          "after_recontact": 1
+        },
+        "false_stop_starts": 0,
+        "positive": 842,
+        "at_least_ms": {
+          "10": 834,
+          "20": 588,
+          "40": 440
+        },
+        "remaining_min_median_max_ms": [
+          0,
+          54,
+          156
+        ],
+        "delay_min_median_max_ms": [
+          0,
+          6,
+          24
+        ],
+        "positive_gains_vs_40": 209,
+        "gain_starts": 60,
+        "positive_losses_vs_40": 0,
+        "paired_shift_ms": [
+          0,
+          10,
+          30
+        ]
+      }
+    }
+  },
+  "by_fixture": {
+    "clean": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "detail": {
+        "secure": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "open_61": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            124,
+            126.0,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            144,
+            146.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            144,
+            146.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            124,
+            126.0,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            144,
+            146.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            154,
+            156.0,
+            156
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "open_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            92,
+            92.0,
+            94
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            112,
+            112.0,
+            114
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            112,
+            112.0,
+            124
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            92,
+            92.0,
+            94
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            112,
+            112.0,
+            114
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            122,
+            122.0,
+            124
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "open_63": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 62,
+            "20": 62,
+            "40": 62
+          },
+          "remaining_min_median_max_ms": [
+            54,
+            56.0,
+            56
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 62,
+            "20": 62,
+            "40": 62
+          },
+          "remaining_min_median_max_ms": [
+            74,
+            76.0,
+            76
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 62,
+            "20": 62,
+            "40": 62
+          },
+          "remaining_min_median_max_ms": [
+            74,
+            76.0,
+            76
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            54,
+            56.0,
+            56
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            74,
+            76.0,
+            76
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            84,
+            86.0,
+            86
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "open_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 60,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 60,
+          "at_least_ms": {
+            "10": 60,
+            "20": 60,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 60,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 60,
+          "at_least_ms": {
+            "10": 60,
+            "20": 60,
+            "40": 60
+          },
+          "remaining_min_median_max_ms": [
+            50,
+            52.0,
+            52
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 60,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 60,
+          "at_least_ms": {
+            "10": 60,
+            "20": 60,
+            "40": 60
+          },
+          "remaining_min_median_max_ms": [
+            50,
+            52.0,
+            62
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            50,
+            52.0,
+            52
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            60,
+            62.0,
+            62
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "open_65": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 58,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            4.0,
+            6
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 58,
+          "at_least_ms": {
+            "10": 58,
+            "20": 58,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            24.0,
+            26
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 58,
+          "at_least_ms": {
+            "10": 58,
+            "20": 58,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            24.0,
+            26
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            4.0,
+            6
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            24.0,
+            26
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            32,
+            34.0,
+            36
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "open_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "late_table": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "timely": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 58,
+          "at_least_ms": {
+            "10": 8,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 58,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "timely": 58,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 58,
+          "at_least_ms": {
+            "10": 8,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 58,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "late_table": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 14,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8.0,
+            12
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 14,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            16,
+            18.0,
+            22
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "pulse_61": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "recontact": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "after_recontact": 57,
+            "miss": 1,
+            "timely": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 6,
+          "at_least_ms": {
+            "10": 6,
+            "20": 1,
+            "40": 1
+          },
+          "remaining_min_median_max_ms": [
+            12,
+            12.0,
+            52
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            56.0,
+            56
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "after_recontact": 57,
+            "miss": 1,
+            "timely": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 6,
+          "at_least_ms": {
+            "10": 6,
+            "20": 1,
+            "40": 1
+          },
+          "remaining_min_median_max_ms": [
+            12,
+            12.0,
+            52
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            56.0,
+            56
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "after_recontact": 23,
+            "timely": 40,
+            "miss": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 40,
+          "at_least_ms": {
+            "10": 6,
+            "20": 2,
+            "40": 2
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            4.0,
+            52
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            70.0,
+            70
+          ],
+          "positive_gains_vs_40": 34,
+          "gain_starts": 34,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            52,
+            54.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            52,
+            54.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            62,
+            64.0,
+            64
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10.0,
+            10
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "pulse_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "recontact": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 4,
+            "40": 4
+          },
+          "remaining_min_median_max_ms": [
+            12,
+            14.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            60.0,
+            60
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 63,
+            "precursor": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 63,
+          "at_least_ms": {
+            "10": 63,
+            "20": 63,
+            "40": 3
+          },
+          "remaining_min_median_max_ms": [
+            32,
+            34,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            40,
+            40
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            20,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 63,
+            "precursor": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 63,
+          "at_least_ms": {
+            "10": 63,
+            "20": 63,
+            "40": 39
+          },
+          "remaining_min_median_max_ms": [
+            32,
+            44,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            30,
+            40
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            30,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            52,
+            54.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            52,
+            54.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            62,
+            64.0,
+            64
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10.0,
+            10
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "pulse_63": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 30,
+            "20": 30,
+            "40": 30
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            6.0,
+            46
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            56.0,
+            60
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 62,
+            "20": 62,
+            "40": 30
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            26.0,
+            46
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            36.0,
+            40
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 62,
+            "prior": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 62,
+          "at_least_ms": {
+            "10": 62,
+            "20": 62,
+            "40": 30
+          },
+          "remaining_min_median_max_ms": [
+            32,
+            36.0,
+            56
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            26.0,
+            30
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            30.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            42,
+            44.0,
+            46
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            19.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            42,
+            44.0,
+            46
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            19.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 64
+          },
+          "remaining_min_median_max_ms": [
+            52,
+            54.0,
+            56
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            9.0,
+            10
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "pulse_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "late_table": 24,
+            "timely": 36,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 36,
+          "at_least_ms": {
+            "10": 36,
+            "20": 36,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            20,
+            22.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 56,
+            "late_table": 3,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 56,
+          "at_least_ms": {
+            "10": 35,
+            "20": 35,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            22.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            40
+          ],
+          "positive_gains_vs_40": 21,
+          "gain_starts": 21,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 59,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 59,
+          "at_least_ms": {
+            "10": 59,
+            "20": 35,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            10,
+            22,
+            34
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            20,
+            30
+          ],
+          "positive_gains_vs_40": 24,
+          "gain_starts": 24,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            20,
+            22.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            20,
+            22.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 64,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            30,
+            32.0,
+            34
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "pulse_65": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "table_without_regrip": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "late_table": 15,
+            "timely": 43,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 43,
+          "at_least_ms": {
+            "10": 5,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "late_table": 15,
+            "timely": 43,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 43,
+          "at_least_ms": {
+            "10": 5,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "late_table": 15,
+            "timely": 43,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 43,
+          "at_least_ms": {
+            "10": 5,
+            "20": 1,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8,
+            20
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            18,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 12,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 12,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 12,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            16,
+            18.0,
+            20
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            8.0,
+            10
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "pulse_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "still_air": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "miss": 30,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "miss": 30,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "miss": 30,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 1,
+          "at_least_ms": {
+            "10": 1,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 1,
+          "gain_starts": 1,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "timely": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            10,
+            10.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10.0,
+            10
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "weak_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "recontact": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "miss": 42,
+            "after_recontact": 22
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "miss": 42,
+            "after_recontact": 20,
+            "timely": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 2,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            3.0,
+            4
+          ],
+          "delay_min_median_max_ms": [
+            22,
+            23.0,
+            24
+          ],
+          "positive_gains_vs_40": 2,
+          "gain_starts": 2,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "miss": 42,
+            "after_recontact": 20,
+            "timely": 2
+          },
+          "false_stop_starts": 0,
+          "positive": 2,
+          "at_least_ms": {
+            "10": 1,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            8.0,
+            14
+          ],
+          "delay_min_median_max_ms": [
+            14,
+            18.0,
+            22
+          ],
+          "positive_gains_vs_40": 2,
+          "gain_starts": 2,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "after_recontact": 45,
+            "timely": 5,
+            "miss": 14
+          },
+          "false_stop_starts": 0,
+          "positive": 5,
+          "at_least_ms": {
+            "10": 5,
+            "20": 5,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            24,
+            24,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            8,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 49,
+            "after_recontact": 1,
+            "miss": 14
+          },
+          "false_stop_starts": 0,
+          "positive": 49,
+          "at_least_ms": {
+            "10": 5,
+            "20": 5,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            4,
+            4,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            28,
+            28
+          ],
+          "positive_gains_vs_40": 44,
+          "gain_starts": 44,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 51,
+            "miss": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 51,
+          "at_least_ms": {
+            "10": 51,
+            "20": 5,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            14,
+            14,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            18,
+            18
+          ],
+          "positive_gains_vs_40": 46,
+          "gain_starts": 46,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "weak_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "detail": {
+        "recontact": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "late_table": 37,
+            "after_recontact": 20,
+            "miss": 1,
+            "timely": 2,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 2,
+          "at_least_ms": {
+            "10": 2,
+            "20": 2,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            23.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            3.0,
+            4
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 54,
+            "after_recontact": 4,
+            "miss": 1,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 54,
+          "at_least_ms": {
+            "10": 1,
+            "20": 1,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            2.0,
+            22
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            26.0,
+            28
+          ],
+          "positive_gains_vs_40": 53,
+          "gain_starts": 53,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 54,
+            "after_recontact": 4,
+            "miss": 1,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 54,
+          "at_least_ms": {
+            "10": 14,
+            "20": 1,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            4.0,
+            22
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            26.0,
+            28
+          ],
+          "positive_gains_vs_40": 53,
+          "gain_starts": 53,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 12,
+            "late_table": 27,
+            "after_recontact": 25
+          },
+          "false_stop_starts": 0,
+          "positive": 12,
+          "at_least_ms": {
+            "10": 12,
+            "20": 11,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            18,
+            24.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            8.0,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 63,
+            "after_recontact": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 63,
+          "at_least_ms": {
+            "10": 12,
+            "20": 11,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            2,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            26,
+            28
+          ],
+          "positive_gains_vs_40": 51,
+          "gain_starts": 51,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 63,
+            "after_recontact": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 63,
+          "at_least_ms": {
+            "10": 51,
+            "20": 11,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            12,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            16,
+            24
+          ],
+          "positive_gains_vs_40": 51,
+          "gain_starts": 51,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        }
+      }
+    },
+    "weak_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 51,
+        "ambiguous": 13
+      },
+      "detail": {
+        "still_air": 51,
+        "intermittent": 13
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "miss": 51,
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "miss": 51,
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "miss": 51,
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "miss": 50,
+            "unscored": 13,
+            "timely": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            8,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "miss": 50,
+            "unscored": 13,
+            "timely": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            8,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "miss": 50,
+            "unscored": 13,
+            "timely": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            8,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "x_minus": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "detail": {
+        "secure": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "x_plus": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "detail": {
+        "secure": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 57,
+            "false_stop": 7
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    }
+  },
+  "by_kind": {
+    "clean": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "detail": {
+        "secure": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 58,
+            "false_stop": 6
+          },
+          "false_stop_starts": 6,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "lateral": {
+      "n": 128,
+      "starts": 64,
+      "labels": {
+        "secure": 128
+      },
+      "detail": {
+        "secure": 128
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 114,
+            "false_stop": 14
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 114,
+            "false_stop": 14
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 114,
+            "false_stop": 14
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 128
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 128
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 128
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "open": {
+      "n": 384,
+      "starts": 64,
+      "labels": {
+        "loss": 384
+      },
+      "detail": {
+        "table_without_regrip": 384
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 308,
+            "late_table": 58,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 308,
+          "at_least_ms": {
+            "10": 250,
+            "20": 250,
+            "40": 190
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            56.0,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 366,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 366,
+          "at_least_ms": {
+            "10": 316,
+            "20": 308,
+            "40": 250
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            74.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 58,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 366,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 366,
+          "at_least_ms": {
+            "10": 316,
+            "20": 308,
+            "40": 250
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            74.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 58,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 320,
+            "late_table": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 320,
+          "at_least_ms": {
+            "10": 256,
+            "20": 256,
+            "40": 192
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            56.0,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            30,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 384
+          },
+          "false_stop_starts": 0,
+          "positive": 384,
+          "at_least_ms": {
+            "10": 334,
+            "20": 320,
+            "40": 256
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            63.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            12
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            20,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 384
+          },
+          "false_stop_starts": 0,
+          "positive": 384,
+          "at_least_ms": {
+            "10": 384,
+            "20": 334,
+            "40": 256
+          },
+          "remaining_min_median_max_ms": [
+            16,
+            73.0,
+            156
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            2
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            30,
+            30.0,
+            30
+          ]
+        }
+      }
+    },
+    "pulse": {
+      "n": 384,
+      "starts": 64,
+      "labels": {
+        "loss": 384
+      },
+      "detail": {
+        "recontact": 128,
+        "table_without_regrip": 192,
+        "still_air": 64
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "after_recontact": 57,
+            "timely": 239,
+            "late_table": 39,
+            "miss": 31,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 211,
+          "at_least_ms": {
+            "10": 141,
+            "20": 71,
+            "40": 35
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            14,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20,
+            60
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "after_recontact": 57,
+            "timely": 258,
+            "late_table": 18,
+            "miss": 31,
+            "precursor": 2,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 230,
+          "at_least_ms": {
+            "10": 171,
+            "20": 161,
+            "40": 34
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            22.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            56
+          ],
+          "positive_gains_vs_40": 21,
+          "gain_starts": 21,
+          "positive_losses_vs_40": 2,
+          "paired_shift_ms": [
+            0,
+            0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "after_recontact": 23,
+            "timely": 295,
+            "late_table": 15,
+            "miss": 31,
+            "precursor": 2,
+            "prior": 18
+          },
+          "false_stop_starts": 0,
+          "positive": 268,
+          "at_least_ms": {
+            "10": 196,
+            "20": 163,
+            "40": 71
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            22,
+            56
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            26,
+            70
+          ],
+          "positive_gains_vs_40": 59,
+          "gain_starts": 57,
+          "positive_losses_vs_40": 2,
+          "paired_shift_ms": [
+            0,
+            0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 384
+          },
+          "false_stop_starts": 0,
+          "positive": 320,
+          "at_least_ms": {
+            "10": 268,
+            "20": 256,
+            "40": 192
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            33.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 384
+          },
+          "false_stop_starts": 0,
+          "positive": 320,
+          "at_least_ms": {
+            "10": 268,
+            "20": 256,
+            "40": 192
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            33.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 384
+          },
+          "false_stop_starts": 0,
+          "positive": 384,
+          "at_least_ms": {
+            "10": 384,
+            "20": 268,
+            "40": 192
+          },
+          "remaining_min_median_max_ms": [
+            10,
+            43.0,
+            64
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10.0,
+            10
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            10.0,
+            10
+          ]
+        }
+      }
+    },
+    "weak": {
+      "n": 192,
+      "starts": 64,
+      "labels": {
+        "loss": 179,
+        "ambiguous": 13
+      },
+      "detail": {
+        "recontact": 128,
+        "still_air": 51,
+        "intermittent": 13
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "miss": 94,
+            "late_table": 37,
+            "after_recontact": 42,
+            "unscored": 13,
+            "timely": 2,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 2,
+          "at_least_ms": {
+            "10": 2,
+            "20": 2,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            22,
+            23.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            3.0,
+            4
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "miss": 94,
+            "timely": 56,
+            "after_recontact": 24,
+            "unscored": 13,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 56,
+          "at_least_ms": {
+            "10": 1,
+            "20": 1,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            2.0,
+            22
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            26.0,
+            28
+          ],
+          "positive_gains_vs_40": 55,
+          "gain_starts": 55,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "miss": 94,
+            "timely": 56,
+            "after_recontact": 24,
+            "unscored": 13,
+            "precursor": 1,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 56,
+          "at_least_ms": {
+            "10": 15,
+            "20": 1,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            4.0,
+            22
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            26.0,
+            28
+          ],
+          "positive_gains_vs_40": 55,
+          "gain_starts": 55,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "after_recontact": 70,
+            "timely": 18,
+            "miss": 64,
+            "late_table": 27,
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 17,
+          "at_least_ms": {
+            "10": 17,
+            "20": 16,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            24.0,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            8.0,
+            8
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 113,
+            "miss": 64,
+            "after_recontact": 2,
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 112,
+          "at_least_ms": {
+            "10": 17,
+            "20": 16,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            4,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            26,
+            28
+          ],
+          "positive_gains_vs_40": 95,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 115,
+            "miss": 63,
+            "unscored": 13,
+            "after_recontact": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 114,
+          "at_least_ms": {
+            "10": 102,
+            "20": 16,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            14,
+            24
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            18,
+            24
+          ],
+          "positive_gains_vs_40": 97,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "by_detail": {
+    "intermittent": {
+      "n": 13,
+      "starts": 13,
+      "labels": {
+        "ambiguous": 13
+      },
+      "detail": {
+        "intermittent": 13
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "unscored": 13
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "recontact": {
+      "n": 256,
+      "starts": 64,
+      "labels": {
+        "loss": 256
+      },
+      "detail": {
+        "recontact": 256
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "after_recontact": 99,
+            "timely": 72,
+            "miss": 44,
+            "late_table": 37,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 72,
+          "at_least_ms": {
+            "10": 72,
+            "20": 7,
+            "40": 5
+          },
+          "remaining_min_median_max_ms": [
+            12,
+            14.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            60.0,
+            60
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "after_recontact": 81,
+            "timely": 125,
+            "miss": 44,
+            "precursor": 2,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 125,
+          "at_least_ms": {
+            "10": 70,
+            "20": 65,
+            "40": 4
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            32,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            36,
+            56
+          ],
+          "positive_gains_vs_40": 55,
+          "gain_starts": 55,
+          "positive_losses_vs_40": 2,
+          "paired_shift_ms": [
+            0,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "after_recontact": 47,
+            "timely": 159,
+            "miss": 44,
+            "precursor": 2,
+            "prior": 4
+          },
+          "false_stop_starts": 0,
+          "positive": 159,
+          "at_least_ms": {
+            "10": 84,
+            "20": 66,
+            "40": 41
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            12,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            2,
+            30,
+            70
+          ],
+          "positive_gains_vs_40": 89,
+          "gain_starts": 55,
+          "positive_losses_vs_40": 2,
+          "paired_shift_ms": [
+            0,
+            30.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 145,
+            "after_recontact": 70,
+            "late_table": 27,
+            "miss": 14
+          },
+          "false_stop_starts": 0,
+          "positive": 145,
+          "at_least_ms": {
+            "10": 145,
+            "20": 144,
+            "40": 128
+          },
+          "remaining_min_median_max_ms": [
+            18,
+            54,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            20,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 240,
+            "after_recontact": 2,
+            "miss": 14
+          },
+          "false_stop_starts": 0,
+          "positive": 240,
+          "at_least_ms": {
+            "10": 145,
+            "20": 144,
+            "40": 128
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            52.0,
+            54
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            20.0,
+            28
+          ],
+          "positive_gains_vs_40": 95,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 242,
+            "miss": 13,
+            "after_recontact": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 242,
+          "at_least_ms": {
+            "10": 230,
+            "20": 144,
+            "40": 128
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            62.0,
+            64
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10.0,
+            24
+          ],
+          "positive_gains_vs_40": 97,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    "secure": {
+      "n": 192,
+      "starts": 64,
+      "labels": {
+        "secure": 192
+      },
+      "detail": {
+        "secure": 192
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "pass": 172,
+            "false_stop": 20
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 172,
+            "false_stop": 20
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 172,
+            "false_stop": 20
+          },
+          "false_stop_starts": 7,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "pass": 192
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "pass": 192
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "pass": 192
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": null,
+          "delay_min_median_max_ms": null,
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "still_air": {
+      "n": 115,
+      "starts": 64,
+      "labels": {
+        "loss": 115
+      },
+      "detail": {
+        "still_air": 115
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "miss": 81,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "miss": 81,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "miss": 81,
+            "timely": 28,
+            "prior": 6
+          },
+          "false_stop_starts": 0,
+          "positive": 1,
+          "at_least_ms": {
+            "10": 1,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0.0,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            20.0,
+            20
+          ],
+          "positive_gains_vs_40": 1,
+          "gain_starts": 1,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 65,
+            "miss": 50
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            20,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "20": {
+          "counts": {
+            "timely": 65,
+            "miss": 50
+          },
+          "false_stop_starts": 0,
+          "positive": 0,
+          "at_least_ms": {
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            0,
+            0
+          ],
+          "delay_min_median_max_ms": [
+            8,
+            20,
+            20
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        },
+        "10": {
+          "counts": {
+            "timely": 65,
+            "miss": 50
+          },
+          "false_stop_starts": 0,
+          "positive": 64,
+          "at_least_ms": {
+            "10": 64,
+            "20": 0,
+            "40": 0
+          },
+          "remaining_min_median_max_ms": [
+            0,
+            10,
+            10
+          ],
+          "delay_min_median_max_ms": [
+            6,
+            10,
+            10
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": null
+        }
+      }
+    },
+    "table_without_regrip": {
+      "n": 576,
+      "starts": 64,
+      "labels": {
+        "loss": 576
+      },
+      "detail": {
+        "table_without_regrip": 576
+      },
+      "current": {
+        "40": {
+          "counts": {
+            "timely": 449,
+            "late_table": 97,
+            "prior": 30
+          },
+          "false_stop_starts": 0,
+          "positive": 449,
+          "at_least_ms": {
+            "10": 321,
+            "20": 316,
+            "40": 220
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            32,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            32,
+            60
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 527,
+            "late_table": 18,
+            "prior": 30,
+            "precursor": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 527,
+          "at_least_ms": {
+            "10": 418,
+            "20": 405,
+            "40": 280
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            44,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12,
+            40
+          ],
+          "positive_gains_vs_40": 79,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 530,
+            "late_table": 15,
+            "prior": 30,
+            "precursor": 1
+          },
+          "false_stop_starts": 0,
+          "positive": 530,
+          "at_least_ms": {
+            "10": 442,
+            "20": 406,
+            "40": 280
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            44.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            12.0,
+            30
+          ],
+          "positive_gains_vs_40": 82,
+          "gain_starts": 58,
+          "positive_losses_vs_40": 1,
+          "paired_shift_ms": [
+            0,
+            20.0,
+            30
+          ]
+        }
+      },
+      "axes_grip": {
+        "40": {
+          "counts": {
+            "timely": 512,
+            "late_table": 64
+          },
+          "false_stop_starts": 0,
+          "positive": 512,
+          "at_least_ms": {
+            "10": 396,
+            "20": 384,
+            "40": 256
+          },
+          "remaining_min_median_max_ms": [
+            2,
+            37.0,
+            126
+          ],
+          "delay_min_median_max_ms": [
+            16,
+            32.0,
+            32
+          ],
+          "positive_gains_vs_40": 0,
+          "gain_starts": 0,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        "20": {
+          "counts": {
+            "timely": 576
+          },
+          "false_stop_starts": 0,
+          "positive": 576,
+          "at_least_ms": {
+            "10": 474,
+            "20": 448,
+            "40": 320
+          },
+          "remaining_min_median_max_ms": [
+            6,
+            44.0,
+            146
+          ],
+          "delay_min_median_max_ms": [
+            10,
+            12.0,
+            20
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            0,
+            20.0,
+            20
+          ]
+        },
+        "10": {
+          "counts": {
+            "timely": 576
+          },
+          "false_stop_starts": 0,
+          "positive": 576,
+          "at_least_ms": {
+            "10": 576,
+            "20": 474,
+            "40": 320
+          },
+          "remaining_min_median_max_ms": [
+            16,
+            54.0,
+            156
+          ],
+          "delay_min_median_max_ms": [
+            0,
+            2.0,
+            10
+          ],
+          "positive_gains_vs_40": 64,
+          "gain_starts": 64,
+          "positive_losses_vs_40": 0,
+          "paired_shift_ms": [
+            10,
+            30.0,
+            30
+          ]
+        }
+      }
+    }
+  },
+  "cases_sha256": "eca64a2f9595a75db38ecaf0423af5e6d903f15479e55b8f662d9d11fd718a8c",
+  "decision": "shadow_only"
+}

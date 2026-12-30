@@ -1,0 +1,98 @@
+{
+  "schema": "fetch-capability-followup-v1",
+  "design_sha256": "aff4ac50d0970868053d48010aaa6b828f5d58791b6017e3ea3fe9308e6e58a8",
+  "raw_sha256": "ebc204f645e552dd34ee9fcb16173fb8c789ae76fce1878fdce1e500eed502da",
+  "grade_sha256": "3e149863b4b2c992ca50d2d928d1ae9bfbce0051ad0fc3d8a2076553a71d8cbe",
+  "script_sha256": "7fea00bf6d9bd0ce240278f032d668609d3ec32942a7b236cc4de59fd7cec87e",
+  "diagnostic_sha256": "c0311e4e6f25641c6dae933847f02912581712906680cb7144320d5f44df4951",
+  "scope": "Separate counterfactual follow-up; formal scores unchanged.",
+  "blocked": 4,
+  "diagnostic_success": 4,
+  "continuous_two_finger_lower": 4,
+  "reports": [
+    {
+      "seed": 7800707,
+      "order": "AB",
+      "blocked_after": 64,
+      "verified_observations": 65,
+      "task_success": false,
+      "diagnostic_success": true,
+      "final_error_m": 0.011509753545683397,
+      "drift_at_stop_m": 0.010023501581651042,
+      "fingers_during_lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "contact_before_open": true,
+      "first_open": 67,
+      "table_before_open": false
+    },
+    {
+      "seed": 7801011,
+      "order": "BA",
+      "blocked_after": 62,
+      "verified_observations": 63,
+      "task_success": false,
+      "diagnostic_success": true,
+      "final_error_m": 0.012483764498072421,
+      "drift_at_stop_m": 0.01007442394970602,
+      "fingers_during_lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "contact_before_open": true,
+      "first_open": 67,
+      "table_before_open": false
+    },
+    {
+      "seed": 7801062,
+      "order": "BA",
+      "blocked_after": 66,
+      "verified_observations": 67,
+      "task_success": false,
+      "diagnostic_success": true,
+      "final_error_m": 0.011859037312137685,
+      "drift_at_stop_m": 0.010074297808526575,
+      "fingers_during_lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "contact_before_open": true,
+      "first_open": 67,
+      "table_before_open": false
+    },
+    {
+      "seed": 7801571,
+      "order": "AB",
+      "blocked_after": 64,
+      "verified_observations": 65,
+      "task_success": false,
+      "diagnostic_success": true,
+      "final_error_m": 0.011668714782831597,
+      "drift_at_stop_m": 0.010037249751669816,
+      "fingers_during_lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "contact_before_open": true,
+      "first_open": 67,
+      "table_before_open": false
+    }
+  ]
+}

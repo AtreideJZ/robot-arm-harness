@@ -1,0 +1,257 @@
+{
+  "arms": {
+    "targeted": {
+      "versions": [
+        "25.0",
+        "25.0+stop"
+      ],
+      "measures": {
+        "r1": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 15432
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 9114
+          }
+        },
+        "r2": {
+          "0": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        },
+        "overall": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        },
+        "vs_401": {
+          "0": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        }
+      },
+      "opt_in": true
+    },
+    "random": {
+      "versions": [
+        "25.0",
+        "25.0+stop"
+      ],
+      "measures": {
+        "r1": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 15432
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 9114
+          }
+        },
+        "r2": {
+          "0": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        },
+        "overall": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        },
+        "vs_401": {
+          "0": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 109,
+            "controlled": 120,
+            "gained": 11,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        }
+      },
+      "opt_in": true
+    }
+  },
+  "targeted_vs_random": [
+    {
+      "0": {
+        "n": 120,
+        "before": 109,
+        "controlled": 109,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "executions": 279,
+        "reads": 15432
+      },
+      "38": {
+        "n": 120,
+        "before": 109,
+        "controlled": 109,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "executions": 279,
+        "reads": 9114
+      }
+    },
+    {
+      "0": {
+        "n": 120,
+        "before": 120,
+        "controlled": 120,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "executions": 290,
+        "reads": 18600
+      },
+      "38": {
+        "n": 120,
+        "before": 120,
+        "controlled": 120,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "executions": 290,
+        "reads": 11094
+      }
+    }
+  ],
+  "winners": [
+    "tie",
+    "tie"
+  ],
+  "defaults_changed": false,
+  "versions": "8fe17a60ac5eb88160411440dda34e6688411037bf3d62c8b4cd12cae6f85721",
+  "proofs": {
+    "r1-targeted": "25172ebbdc8f8865fa7f624b40aeb6f658307669a6851dcd0da64a8ce05b8a0a",
+    "r1-random": "676a94679c160f709735c92bcbb7dc367134e53c92b17f1ea532879737e2d3d5",
+    "r2-targeted": "713d47ce4d0e084aa53377234e779c25b8cba6151421c89bb5fa61cce6b55b03",
+    "r2-random": "8178df9465d939a35efa243c03a21a25a36bfe2a4bc529902287f7c5f85c8dd5",
+    "final": "2c285b336bf0491dedd181842ceee813cfffdf549f50c31536ca1ecb1d2ed896"
+  }
+}

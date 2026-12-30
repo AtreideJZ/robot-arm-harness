@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f6f5ef;--ink:#142f35;--teal:#126759;--deep:#133f42;--line:#d3ddd7;--muted:#52696b;--bad:#a84225;--indigo:#4b4f91}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.72 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 24px 64px}
+h1,h2,h3{margin:0;line-height:1.32}h1{font-size:clamp(25px,3.6vw,40px);margin:10px 0 12px;letter-spacing:-.5px}
+h2{font-size:clamp(20px,2.3vw,25px);margin:0 0 10px}h3{font-size:17px;margin-bottom:8px}
+p{margin:8px 0}code{font-family:ui-monospace,Consolas,"Courier New",monospace;background:#edf2ee;border-radius:4px;padding:1px 5px;font-size:.92em;word-break:break-all}
+.dark code,.card.dark code{background:#24585b;color:#e7fbf2}
+pre.formula{background:#133f42;color:#e8fbf4;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.6;margin:10px 0}
+pre.formula code{background:none;color:inherit;padding:0}
+a{color:var(--teal)}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(246,245,239,.97);border-bottom:1px solid var(--line);backdrop-filter:none}
+.topbar-inner{max-width:1180px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:14px}
+.brand{font-weight:800;font-size:13px;color:var(--teal);white-space:nowrap}
+nav.tour{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+nav.tour a{white-space:nowrap;text-decoration:none;font-size:13px;font-weight:600;color:var(--ink);padding:5px 10px;border-radius:6px;border:1px solid transparent}
+nav.tour a:hover,nav.tour a.active{background:#e0ece7;border-color:#b8d4c8;color:var(--teal)}
+.topbar .timer{font-size:12px;color:var(--muted);white-space:nowrap;margin-left:auto}
+header.hero{border-top:5px solid var(--teal);padding-top:16px;margin-top:4px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:1px;color:var(--teal)}
+.subtitle{font-size:17px;color:#2c4b4f;max-width:900px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.badge{background:#e4efe9;color:#13594c;border:1px solid #bed8cc;font-size:12.5px;font-weight:600;border-radius:999px;padding:3px 11px}
+.badge.amber{background:#fdf0d8;border-color:#e8c88a;color:#7b5314}
+section{padding:28px 0;border-top:1px solid var(--line);margin-top:10px}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:14px}
+.tour-tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--teal);background:#e2efe9;border-radius:6px;padding:3px 9px;margin-bottom:8px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.grid-3,.cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.card,.panel{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px;min-width:0}
+.card.accent{border-top:4px solid var(--teal)}
+.card.warn{background:#fffaf1;border-color:#e8d2a8}
+.card.dark{background:var(--deep);color:#f3fbf8;border-color:var(--deep)}
+.card.dark .stage,.card.dark .big-num{color:#a6e6cf}
+.danger-border{border-left:5px solid var(--bad)}
+.stage{color:var(--teal);font-weight:700;font-size:12.5px;letter-spacing:.5px}
+.card.warn .stage,.danger-border .stage{color:#8d4b2b}
+.big-num{font-size:clamp(23px,2.8vw,31px);font-weight:800;letter-spacing:-.5px;font-variant-numeric:tabular-nums;margin:5px 0 8px;color:var(--ink)}
+.card.dark .big-num{color:#fff}
+.sub{color:var(--muted);font-size:13.5px}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:middle}
+.pill.ok{background:#dff0e7;color:#12604c}.pill.bad{background:#f9e2da;color:#9c3619}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button.btn{font:inherit;font-size:13px;font-weight:600;color:var(--teal);background:#edf5f1;border:1px solid #bcd8cc;border-radius:7px;padding:6px 12px;cursor:pointer}
+button.btn:hover{background:#d9ebe2}
+button.btn.small{font-size:12.5px;padding:4px 10px}
+.btn-row a.btn{font:inherit;font-size:13px;font-weight:600;color:var(--teal);background:#edf5f1;border:1px solid #bcd8cc;border-radius:7px;padding:6px 12px;text-decoration:none}
+details.fold{margin:12px 0;border:1px solid var(--line);border-radius:9px;background:#fbfdfb;padding:10px 14px}
+details.fold summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--deep)}
+.table-wrap{overflow-x:auto;margin:8px 0;border:1px solid var(--line);border-radius:9px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid #e6ece9;white-space:nowrap}
+th{background:#eef4f0;color:#26494b;font-weight:700}
+tr:last-child td{border-bottom:0}tr.hl td{background:#eaf4ee}
+.hash{font-size:11.5px;color:var(--muted)}
+ul{margin:8px 0;padding-left:20px}li{margin:6px 0}
+.arch-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;margin-top:10px}
+.arch-wrap svg{display:block;width:100%;min-width:760px;height:auto}
+.split-matrix{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:start}
+.matrix-scroll{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px}
+.matrix-grid{display:grid;grid-template-columns:minmax(108px,1.5fr) repeat(8,minmax(30px,1fr));gap:5px;align-items:center;font-size:13px}
+.m-label{font-weight:700;font-size:12.5px;color:#2b4d50;line-height:1.25}
+button.cell{border:1px solid transparent;border-radius:5px;background:#d3e8df;color:#125649;cursor:pointer;font:inherit;font-weight:700;line-height:1.4;padding:5px 0;text-align:center}
+button.cell.miss{background:var(--bad);color:#fff}
+button.cell:hover,button.cell:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+button.cell.selected,button.cell[aria-pressed="true"]{outline:3px solid #133f42;outline-offset:1px;box-shadow:0 0 0 2px #fff}
+#case-detail{border-left:4px solid var(--teal);position:sticky;top:80px}
+#case-detail h3{margin:6px 0}
+.fail-jumps{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.fail-jumps button{font:inherit;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:6px;border:1px solid #e2b3a2;background:#fbeae4;color:#963316;cursor:pointer}
+iframe#pair-player{display:block;width:100%;height:880px;border:1px solid var(--line);border-radius:12px;background:#0f2b2e}
+.replay-note{background:#eaf3ee;border-left:4px solid var(--teal);padding:11px 14px;border-radius:8px;margin:10px 0}
+.callout-warn{background:#fff5e8;border:1px solid #ebc893;border-left:5px solid #c8842a;border-radius:10px;padding:14px 18px;margin:14px 0}
+.callout-info{background:#eef0fa;border-left:4px solid var(--indigo);border-radius:8px;padding:11px 14px;margin:12px 0}
+footer{margin-top:28px;padding-top:16px;border-top:2px solid var(--teal);font-size:13px;color:var(--muted)}
+dialog#ev-dialog{width:min(960px,94vw);max-height:86vh;border:1px solid #9dbcb0;border-radius:12px;padding:0;background:#fff;color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.28)}
+dialog#ev-dialog::backdrop{background:rgba(10,30,30,.5)}
+.dlg-head{position:sticky;top:0;background:var(--deep);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dlg-head h3{margin:0;font-size:15px;color:#fff}
+.dlg-head button{background:#2a5d60;color:#fff;border:1px solid #4b8588;border-radius:6px;padding:4px 12px;font:inherit;cursor:pointer}
+.dlg-meta{padding:10px 18px 0;font-size:12px;color:var(--muted);word-break:break-all}
+#ev-body{margin:12px 18px 18px;padding:14px;background:#f4f7f5;border-radius:8px;max-height:62vh;overflow:auto;font:12.5px/1.55 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+@media(max-width:960px){.grid-3,.cards-3{grid-template-columns:1fr}.split-matrix,.grid-2{grid-template-columns:1fr}#case-detail{position:static}}
+@media(max-width:640px){
+  main{padding:14px 12px 40px}.topbar-inner{padding:7px 10px;gap:8px}.brand,.topbar .timer{display:none}
+  nav.tour a{font-size:12px;padding:5px 8px}html{scroll-padding-top:58px}
+  .card,.panel{padding:14px}.matrix-scroll{padding:10px}
+  .matrix-grid{grid-template-columns:minmax(84px,1.2fr) repeat(8,minmax(24px,1fr));gap:3px}
+  .m-label{font-size:11px}button.cell{font-size:12px;padding:5px 0}
+  iframe#pair-player{height:740px}th,td{padding:7px 8px;font-size:12.5px}
+}
+@media print{.topbar{display:none}body{background:#fff}section,.card,.panel{break-inside:avoid}iframe#pair-player{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">ROBOT ARM HARNESS v1.0</span>
+    <nav class="tour" aria-label="5 分钟演示导航">
+      <a href="#tour-1">1:00 双循环</a>
+      <a href="#tour-2">2:00 10×8 与错题</a>
+      <a href="#tour-3">3:00 回放与 3.9</a>
+      <a href="#tour-4">4:00 两轮 4.1</a>
+      <a href="#tour-5">5:00 反例与局限</a>
+      <a href="#evidence">证据清单</a>
+    </nav>
+    <span class="timer">5 分钟讲解锚点 · 单文件离线</span>
+  </div>
+</div>
+<main>
+<header class="hero">
+  <div class="eyebrow">机械臂 Harness · 自包含离线展示 · 数据由封存证据重算并校验 SHA256</div>
+  <h1>__TITLE__</h1>
+  <p class="subtitle">给定搬运目标，机械臂在快要放下方块时停住了。系统能不能用自己的记录解释为什么停、选择应该改的环节，再用没参与选择的新任务证明改动值得保留？</p>
+  <div class="badges">
+    <span class="badge">本机 CPU 仿真 · 无付费模型</span>
+    <span class="badge">改进程序是本地规则，无隐藏思维链</span>
+    <span class="badge">主讲 3.7–3.9，补讲 4.1</span>
+    <span class="badge amber">默认控制器不自动切换</span>
+  </div>
+</header>
+
+<section id="modes" aria-labelledby="modes-h">
+  <h2 id="modes-h">先分清三种证据：现场运行、历史回放、存档复算</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="stage">A · 现场运行（在本页之外的终端里）</div>
+      <h3>重新执行物理仿真分支</h3>
+      <p>由真实仿真器从初始布局现场执行原版与候选动作，生成新轨迹与回放。<b>本静态页面本身不运行物理引擎</b>，页内按钮不会启动现场仿真。</p>
+      <p class="sub">现场运行入口（在项目根目录执行，每次换一个尚不存在的输出目录）：</p>
+      <pre class="formula">python v1.py demo --live --out out-demo-01</pre>
+    </div>
+    <div class="card">
+      <div class="stage">B · 历史回放（本页内嵌播放器）</div>
+      <h3>播放已封存的轨迹与图像帧</h3>
+      <p>下方双栏播放器以 <code>mode="archive"</code> 由历史轨迹构建，通过 <code>iframe srcdoc</code> 完整内嵌在本文件里。<b>把 index.html 单独复制到任意空目录</b>，不依赖原 <code>results/</code> 或 <code>replay.html</code> 即可离线播放。</p>
+      <p class="sub">历史回放展示“当时实际发生了什么”，不会改写正式成绩；单例复现也不增加样本量。</p>
+    </div>
+    <div class="card">
+      <div class="stage">C · 存档复算（本页生成时 + 只读脚本）</div>
+      <h3>从 JSON/JSONL 重算指标与核对哈希</h3>
+      <p>本页所有成绩在生成时从逐例判分与原始物理记录汇总 JSON 重算，并核对跨文件 SHA256 钉住关系；任何不符直接拒绝生成。页面不写死无法重算的成绩。</p>
+      <p class="sub">统一存档复算命令（在项目根目录执行；只读复算存档，不重跑物理仿真）：</p>
+      <pre class="formula">python v1.py audit --out out-audit-01</pre>
+    </div>
+  </div>
+</section>
+
+<section id="tour-1" aria-labelledby="arch-h">
+  <span class="tour-tag">第 1 分钟（0:00–1:00）· 谁决定下一条动作，谁决定改哪里？</span>
+  <h2 id="arch-h">一张图看懂：单回合 Harness 执行循环 + 跨回合改进双循环</h2>
+  <p class="lead">给出“经过 A、B 两站后把方块放到目标（或持稳）”的指令。执行层和跨回合改进层各自闭环；世界模型（决策前预测动作后果）与用执行后轨迹改进监测是两种不同用途，当前机械臂主线属于后者。</p>
+  <div class="arch-wrap">
+  <svg viewBox="0 0 1180 862" role="img" aria-label="Harness 单回合执行循环与 RSI 跨回合改进双循环架构图，含人决定范围">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#126759"/></marker>
+      <marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b4f91"/></marker>
+      <marker id="arD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b76a22"/></marker>
+    </defs>
+
+    <rect x="8" y="10" width="1164" height="100" rx="10" fill="#fff6e4" stroke="#d9a04a" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="14" font-weight="700" fill="#7b5314">人决定的范围（边界由人划定，程序不能自行修改这些规则）</text>
+    <g font-size="12" font-weight="600" fill="#5d431d" text-anchor="middle">
+      <rect x="24" y="44" width="212" height="54" rx="7" fill="#fffdf8" stroke="#e3c287"/><text x="130" y="66">任务语义与目标</text><text x="130" y="85" font-weight="400">终点 / 两站 / 后访约束</text>
+      <rect x="248" y="44" width="212" height="54" rx="7" fill="#fffdf8" stroke="#e3c287"/><text x="354" y="66">可用技能与控制器</text><text x="354" y="85" font-weight="400">技能边界、固定执行器</text>
+      <rect x="472" y="44" width="212" height="54" rx="7" fill="#fffdf8" stroke="#e3c287"/><text x="578" y="66">预算与保护条件</text><text x="578" y="85" font-weight="400">80 步预算、安全门禁</text>
+      <rect x="696" y="44" width="224" height="54" rx="7" fill="#fffdf8" stroke="#e3c287"/><text x="808" y="66">可改组件与候选范围</text><text x="808" y="85" font-weight="400">监测阈值、复查选项与特征</text>
+      <rect x="932" y="44" width="224" height="54" rx="7" fill="#fffdf8" stroke="#e3c287"/><text x="1044" y="66">成功判据与留出协议</text><text x="1044" y="85" font-weight="400">受控放置、独立验收门槛</text>
+    </g>
+    <path d="M578 110 L578 194" stroke="#d9a04a" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
+
+    <rect x="8" y="122" width="1164" height="356" rx="12" fill="#f0f7f3" stroke="#9ec7b8" stroke-width="1.6"/>
+    <text x="24" y="147" font-size="16" font-weight="700" fill="#126759">单回合执行循环 · Harness（每个实例内实时决定下一条动作）</text>
+
+    <g font-size="13.5" text-anchor="middle">
+      <rect x="24" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#4f9c87" stroke-width="1.5"/>
+      <text x="109" y="224" font-size="15" font-weight="700" fill="#133f42">目标与约束</text>
+      <text x="109" y="247" font-size="12" fill="#52696b">终点 XY、A/B 两站</text><text x="109" y="264" font-size="12" fill="#52696b">持稳或放置、后访</text>
+
+      <rect x="216" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#4f9c87" stroke-width="1.5"/>
+      <text x="301" y="224" font-size="15" font-weight="700" fill="#133f42">规划器（选顺序）</text>
+      <text x="301" y="247" font-size="12" fill="#52696b">GlobalPlanner</text><text x="301" y="264" font-size="12" fill="#52696b">提出路线与计划版本</text>
+
+      <rect x="408" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#4f9c87" stroke-width="1.5"/>
+      <text x="493" y="224" font-size="15" font-weight="700" fill="#133f42">技能准入</text>
+      <text x="493" y="247" font-size="12" fill="#52696b">签发版本与预算复核</text><text x="493" y="264" font-size="12" fill="#52696b">新约束下撤销旧计划</text>
+
+      <rect x="600" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#c8842a" stroke-width="1.6"/>
+      <text x="685" y="224" font-size="15" font-weight="700" fill="#8d5417">Monitor 监测</text>
+      <text x="685" y="247" font-size="12" fill="#6b5335">读观测判偏移 / 开度</text><text x="685" y="264" font-size="12" fill="#6b5335">held / possible_slip</text>
+
+      <rect x="792" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#a84225" stroke-width="1.6"/>
+      <text x="877" y="224" font-size="15" font-weight="700" fill="#8d3519">Gate 门禁</text>
+      <text x="877" y="247" font-size="12" fill="#6b4b3d">放行（allow）或拦截</text><text x="877" y="264" font-size="12" fill="#6b4b3d">拦截即本回合停机</text>
+
+      <rect x="984" y="196" width="170" height="80" rx="9" fill="#ffffff" stroke="#4f9c87" stroke-width="1.5"/>
+      <text x="1069" y="224" font-size="15" font-weight="700" fill="#133f42">技能执行与仿真</text>
+      <text x="1069" y="247" font-size="12" fill="#52696b">控制器执行单步动作</text><text x="1069" y="264" font-size="12" fill="#52696b">MuJoCo 物理环境</text>
+    </g>
+    <g stroke="#126759" stroke-width="2" fill="none" marker-end="url(#ar)">
+      <path d="M194 236 L213 236"/><path d="M386 236 L405 236"/><path d="M578 236 L597 236"/>
+      <path d="M770 236 L789 236"/><path d="M962 236 L981 236"/>
+    </g>
+
+    <rect x="792" y="332" width="170" height="66" rx="8" fill="#e3f0ea" stroke="#4f9c87"/>
+    <text x="877" y="357" text-anchor="middle" font-size="14" font-weight="700" fill="#133f42">观测（25 维公开读数）</text>
+    <text x="877" y="378" text-anchor="middle" font-size="12" fill="#4b6565">关节、位姿、夹爪开度</text>
+    <g stroke="#126759" stroke-width="1.8" fill="none" marker-end="url(#ar)">
+      <path d="M1069 276 L1069 365 L966 365"/>
+      <path d="M792 365 L688 365 L688 280"/>
+      <path d="M792 382 L301 382 L301 280" stroke-dasharray="6 4"/>
+    </g>
+    <text x="525" y="374" font-size="12" fill="#126759" text-anchor="middle">观测回流：进入下一步监测或规划（第 22 步前可因后访要求改序）</text>
+
+    <rect x="24" y="328" width="170" height="74" rx="8" fill="#dcebe4" stroke="#126759" stroke-width="1.5"/>
+    <text x="109" y="356" text-anchor="middle" font-size="14.5" font-weight="700" fill="#126759">记录（轨迹档案）</text>
+    <text x="109" y="378" text-anchor="middle" font-size="11.5" fill="#2b524c">动作 / 门禁 / 版本 / 结果</text>
+    <path d="M792 398 L194 398 L109 386" stroke="#126759" stroke-width="1.4" stroke-dasharray="3 3" fill="none" marker-end="url(#ar)"/>
+    <text x="468" y="444" text-anchor="middle" font-size="12.5" fill="#3f5e5b">判分器只把环境终态与公开观测重放当成功依据，不把规划器自述或 plan_complete 当作成功。</text>
+    <text x="468" y="464" text-anchor="middle" font-size="12" fill="#52696b">用途区分：世界模型用于“决策前预测后果”（本主线未用）；本主线用“执行后的轨迹”改进监测与复查。</text>
+
+    <path d="M109 402 L109 618" stroke="#4b4f91" stroke-width="3" fill="none" marker-end="url(#arB)"/>
+    <rect x="122" y="492" width="430" height="48" rx="7" fill="#eef0fa" stroke="#b9c0e4"/>
+    <text x="134" y="511" font-size="12.5" font-weight="700" fill="#3e4380">跨回合证据输入：失败轨迹、相近成功例、独立续跑与重放核验</text>
+    <text x="134" y="530" font-size="12" fill="#4d5484">训练题单、验证集与最终测试起点互斥并冻结；看过的旧题不再当独立验收</text>
+
+    <path d="M1069 620 L1069 566 L1168 566 L1168 174 L685 174 L685 193" stroke="#b76a22" stroke-width="2.2" stroke-dasharray="7 5" fill="none" marker-end="url(#arD)"/>
+    <rect x="720" y="482" width="432" height="44" rx="7" fill="#fff6e9" stroke="#e5be83"/>
+    <text x="932" y="500" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8d5417">候选被接受后：仅作为 opt-in 可选版本显式加载到监测/复查入口</text>
+    <text x="932" y="517" text-anchor="middle" font-size="11.5" fill="#7b5b35">默认 demo.py 与稳定 Harness 不改写；3.9 与 4.1 各自走独立实验入口</text>
+
+    <rect x="8" y="548" width="1164" height="244" rx="12" fill="#f2f3fb" stroke="#a6aed8" stroke-width="1.6"/>
+    <text x="24" y="574" font-size="16" font-weight="700" fill="#3e4380">跨回合改进循环 · RSI（跨批次离线选版本；本地规则选择，不是大模型自由发挥）</text>
+
+    <g font-size="13" text-anchor="middle">
+      <rect x="24" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#7f89c9" stroke-width="1.5"/>
+      <text x="109" y="647" font-size="14.5" font-weight="700" fill="#32376b">1 失败与正反轨迹</text>
+      <text x="109" y="670" font-size="11.5" fill="#52587a">3.7 四次 possible_slip</text><text x="109" y="688" font-size="11.5" fill="#52587a">两对相近正反实例</text>
+
+      <rect x="216" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#7f89c9" stroke-width="1.5"/>
+      <text x="301" y="647" font-size="14.5" font-weight="700" fill="#32376b">2 能力画像</text>
+      <text x="301" y="670" font-size="11.5" fill="#52587a">3.8 唯一选中</text><text x="301" y="688" font-size="11.5" font-weight="700" fill="#4b4f91">lower_monitor</text>
+
+      <rect x="408" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#7f89c9" stroke-width="1.5"/>
+      <text x="493" y="647" font-size="14.5" font-weight="700" fill="#32376b">3 候选生成与选择</text>
+      <text x="493" y="670" font-size="11.5" fill="#52587a">分方向偏移 + 开度网格</text><text x="493" y="688" font-size="11.5" font-weight="700" fill="#4b4f91">axes_2mm（4.1 另线）</text>
+
+      <rect x="600" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#7f89c9" stroke-width="1.5"/>
+      <text x="685" y="647" font-size="14.5" font-weight="700" fill="#32376b">4 按缺口出题</text>
+      <text x="685" y="670" font-size="11.5" fill="#52587a">3.9 west_x_leg_m2</text><text x="685" y="688" font-size="11.5" fill="#52587a">风险 + 近边界外侧配额</text>
+
+      <rect x="792" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#7f89c9" stroke-width="1.5"/>
+      <text x="877" y="647" font-size="14.5" font-weight="700" fill="#32376b">5 独立分层判分</text>
+      <text x="877" y="670" font-size="11.5" fill="#52587a">训练 / 安全 / 普通验证</text><text x="877" y="688" font-size="11.5" fill="#52587a">同预算比较 / 留出最终批</text>
+
+      <rect x="984" y="620" width="170" height="86" rx="9" fill="#ffffff" stroke="#4b4f91" stroke-width="1.8"/>
+      <text x="1069" y="647" font-size="14.5" font-weight="700" fill="#32376b">6 接受、拒绝或回滚</text>
+      <text x="1069" y="670" font-size="11.5" fill="#a84225">3.8 keep_original</text><text x="1069" y="688" font-size="11.5" font-weight="700" fill="#126759">3.9 accept opt-in</text>
+    </g>
+    <g stroke="#4b4f91" stroke-width="2" fill="none" marker-end="url(#arB)">
+      <path d="M194 663 L213 663"/><path d="M386 663 L405 663"/><path d="M578 663 L597 663"/>
+      <path d="M770 663 L789 663"/><path d="M962 663 L981 663"/>
+      <path d="M877 706 L877 750 L109 750 L109 709" stroke-dasharray="5 4"/>
+    </g>
+    <text x="493" y="742" text-anchor="middle" font-size="12" fill="#4b4f91">验证无增益或留出未达标：拒绝升级 / 回滚，记录保留并进入后续证据</text>
+    <text x="590" y="776" text-anchor="middle" font-size="12.5" font-weight="600" fill="#3e4380">4.1 是另一条并行的跨回合线：改“释放前阈值 25.0 mm”与“停机后取证”，在重置验证的受控放置上两轮验收（见第 4 分钟）</text>
+
+    <g font-size="12" fill="#52696b">
+      <path d="M24 824 L64 824" stroke="#126759" stroke-width="2"/><text x="72" y="828">单回合控制/数据流</text>
+      <path d="M220 824 L260 824" stroke="#4b4f91" stroke-width="3"/><text x="268" y="828">跨回合证据流</text>
+      <path d="M410 824 L450 824" stroke="#b76a22" stroke-width="2.2" stroke-dasharray="6 4"/><text x="458" y="828">候选显式 opt-in（非默认切换）</text>
+      <text x="690" y="828">红字：拒绝 / 误拦停机也是结果的一部分</text>
+    </g>
+  </svg>
+  </div>
+  <div class="callout-info"><b>交接边界</b>：执行层的监测、门禁、规划、技能准入分别负责不同判断；跨回合层能改的只有人预先允许的候选与阈值。3.8 的候选在普通验证没有增益就被拒绝，3.9 换了出题方式、另冻结最终批后才被接受——中间没有任何手工改分。</div>
+</section>
+
+<section id="tour-2" aria-labelledby="matrix-h">
+  <span class="tour-tag">第 2 分钟（1:00–2:00）· 10 种任务 × 8 个实例：错在哪里？</span>
+  <h2 id="matrix-h">10×8 训练能力矩阵：76/80 通过，4 次失败全部在下放</h2>
+  <p class="lead">3.7 正式训练基线（冻结题单、固定 GlobalPlanner、80 步预算、无重抓、无故障注入、无路线记忆）。8 格是同一任务定义下 8 个不同起点实例，测场景适应性而非同一题的随机方差；这是训练题单成绩，不是一般任务成功率。</p>
+  <div class="split-matrix">
+    <div>
+      <div class="matrix-scroll">
+        <div class="matrix-grid" id="matrix">__MATRIX__</div>
+      </div>
+      <p class="sub">绿色 ✓ = 原版完成；红色 × = 原版停机。默认已选中第 4 题第 7 格 <b>7801062</b>（短首段 BA：首段 27 至不足 30 cm、BA 全程较短）。</p>
+      <div class="fail-jumps" aria-label="快速选择四个失败实例">
+        <span class="sub" style="align-self:center">直接看失败格：</span>
+        <button type="button" data-focus-seed="7800707">7800707（第 5 题）</button>
+        <button type="button" data-focus-seed="7801011">7801011（第 4 题）</button>
+        <button type="button" data-focus-seed="7801062">7801062（第 4 题）</button>
+        <button type="button" data-focus-seed="7801571">7801571（第 5 题）</button>
+      </div>
+      <p class="sub" id="m37-summary">__M37_DETAIL_SUMMARY__</p>
+    </div>
+    <aside id="case-detail" class="panel" aria-live="polite">__CASE_DETAIL__</aside>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="stage">为什么优先查监测，而不是规划器或技能？</div>
+    <p>80 个实例的两站检查点与搬运持物全部合规，四次失败的轨迹都已经正确走完三段搬运。4 条停机轨迹的独立续跑（精确重放到停机点、再另开仿真继续原 <code>Place</code> 技能）<b>4/4 全部完成放置</b>，且全程持续双指夹持。这支持“正常下放中的 X 向相对位移越过 10 mm 总量警戒线被误判为滑落”的解释；但正式成绩仍是 <b>__M37_SUMMARY__</b>，独立续跑不补记原回合成功。</p>
+    <div class="btn-row"><button type="button" class="btn ev-btn" data-ev="followup_37">原始证据：3.7 独立续跑 4/4</button>
+    <button type="button" class="btn ev-btn" data-ev="matrix_grade">原始证据：3.7 判分 total 与 matrix</button></div>
+  </div>
+</section>
+
+<section id="v38" aria-labelledby="v38-h">
+  <span class="tour-tag">过渡 · 3.8 自动画像选出候选，却被自己的规则拒绝</span>
+  <h2 id="v38-h">3.8：训练 76→80，普通验证 80→80，为什么保留原版？</h2>
+  <p class="lead">画像程序只读 3.7 训练证据（规划合规 48/48、后访合规 32/32、搬运持物 80/80），唯一选中组件 <code>lower_monitor</code>。候选只改 <code>lower</code> 阶段的偏移解释，通过独立适配器交给原 Gate；执行循环、规划器与技能不动。同一个候选后来进入 3.9，但第一次验收并没有被接受。</p>
+  __SECTION_38__
+</section>
+
+<section id="tour-3" aria-labelledby="v39-h">
+  <span class="tour-tag">第 3 分钟（2:00–3:00）· 让候选在对的题上接受独立检验</span>
+  <h2 id="v39-h">3.9：按能力缺口出题，同一个候选拿到 69→80 的独立接受</h2>
+  <div id="replay" class="panel" style="margin-bottom:18px;background:#fff">
+    <div class="stage">内嵌双栏回放 · 历史回放（archive 存档驱动，非现场重跑）</div>
+    <h3 style="margin-top:4px">原版与 axes_2mm 候选逐帧同步对照</h3>
+    <p>__REPLAY_DEMO__</p>
+    <div class="replay-note"><b>怎么讲这段回放</b>：播放器内默认选中首案例 <code>9800275</code>。用下方按钮或播放器自带滑块/关键步按钮跳到第 64 步（原版被拒绝下一条动作、候选仍在持物下放）与第 75 步（候选完成放置、原版停在那里），对照两栏的监测判定、门禁决定和接触信息。也可点播放器顶部案例标签切换到 <code>9800037</code> 正常对照，看候选没有拖慢原本成功的轨迹。</div>
+    <div class="btn-row" style="margin-bottom:10px">
+      <button type="button" class="btn" data-player-step="64">播放器跳到第 64 步（原版停机步）</button>
+      <button type="button" class="btn" data-player-step="75">播放器跳到第 75 步（候选完成步）</button>
+      <span class="sub" style="align-self:center">播放器完全内嵌在下方 iframe 的 srcdoc 中，单文件离线可用。</span>
+    </div>
+    <iframe id="pair-player" title="原版与候选双栏历史回放（内嵌存档）" srcdoc="__PLAYER_SRCDOC__"></iframe>
+  </div>
+  __SECTION_39__
+</section>
+
+<section id="tour-4" aria-labelledby="v41-h">
+  <span class="tour-tag">第 4 分钟（3:00–4:00）· 第二个案例：反馈能否连续影响两次选择？</span>
+  <h2 id="v41-h">4.1：两轮策略更新与同一批 120 起点的共同验收</h2>
+  <p class="lead">这一案例针对另一类故障：第 66 步写入执行器目标后发生偏移。策略从初版 <code>layered</code> 出发，每轮最多一项修改（降松爪复查阈值到 25.5 / 25.0 / 24.5 mm 或全查，或接入停机取证）。定向组按上一轮剩余失败选题，随机组在 16 类间均衡出题。</p>
+  __SECTION_41__
+  <p style="margin-top:14px"><a href="#tour-5" class="btn" style="text-decoration:none;display:inline-block">进入第 5 分钟：看反例 13400126 与局限 →</a></p>
+</section>
+
+<section id="tour-5" aria-labelledby="limits-h">
+  <span class="tour-tag">第 5 分钟（4:00–5:00）· 保留失败与回滚，讲清边界</span>
+  <h2 id="limits-h">反例、回滚与未证明的部分</h2>
+  __COUNTEREXAMPLE__
+  <div style="height:14px"></div>
+  __SECTION_LIMITS__
+</section>
+
+<section id="evidence" aria-labelledby="ev-h">
+  <h2 id="ev-h">原始证据与哈希清单（全部内嵌，无外部链接）</h2>
+  <p class="lead">上方各“原始证据”按钮打开内嵌 JSON 弹窗；下方列出本页全部 <span id="source-count">__SOURCE_COUNT__</span> 个证据源文件的仓库相对路径、SHA256 和字节数。本页不使用任何 <code>../</code> 链接、外部脚本、外部样式或网络请求。生成摘要与逐源 SHA256 同时写入同目录 <code>manifest.json</code>（查看页本身只需 <code>index.html</code>）。</p>
+  <details class="fold">
+    <summary>展开全部 __SOURCE_COUNT__ 个源文件 SHA256 清单</summary>
+    <div class="table-wrap"><table><thead><tr><th>相对路径（相对 repos/robot_arm_lab）</th><th>SHA256</th><th>字节数</th></tr></thead>
+    <tbody>__SOURCE_ROWS__</tbody></table></div>
+  </details>
+</section>
+
+<footer>
+  <p><b>一句话总结</b>：在限定任务与候选边界内，这套机械臂 Harness 能把轨迹变成能力画像、用定向出题找到有区分度的证据，并按事先冻结的门槛做出“接受、保留原版或回滚”的决定——其中被拒绝（3.8）和未胜过基线（3.4）的记录与 3.9 的接受同样重要。</p>
+  <p>本页为《机械臂 Harness 如何从失败轨迹中改进自己》Robot Arm Harness v1.0 自包含离线展示页。生成时只做存档读取、逐例重算、哈希核对与播放器内嵌；未在生成时重跑物理仿真，未改默认控制、冻结代码或 <code>results/</code>。</p>
+</footer>
+</main>
+
+<dialog id="ev-dialog" aria-labelledby="ev-title">
+  <div class="dlg-head"><h3 id="ev-title">原始证据</h3><button type="button" id="ev-dialog-close">关闭</button></div>
+  <div class="dlg-meta" id="ev-meta"></div>
+  <pre id="ev-body"></pre>
+</dialog>
+
+<script id="showcase-data" type="application/json">__DATA_JSON__</script>
+<script>__SCRIPT_JS__</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+{
+  "design": "667870f76d6bd3cedb97490942661c80f16963928721174d815ca2007cd4af70",
+  "previous": "ba500f3e8e5b75f871a95323d6037ff77074acf981033c8578fc0a4f1ff4ef68",
+  "cases": "91acc04a097e5d6539b53c26160104ad4e5f256044ff95d62dc3948aae0dc9fc",
+  "waves": [
+    80,
+    160,
+    40
+  ],
+  "physical": 280,
+  "early": 0,
+  "update": {
+    "before": "25.0",
+    "selected": "25.0+stop",
+    "metrics": {
+      "25.0": {
+        "0": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 180,
+          "reads": 8238
+        },
+        "38": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 180,
+          "reads": 4998
+        }
+      },
+      "24.5": {
+        "0": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 189,
+          "reads": 11316
+        },
+        "38": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 189,
+          "reads": 6618
+        }
+      },
+      "all": {
+        "0": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 194,
+          "reads": 19344
+        },
+        "38": {
+          "n": 80,
+          "before": 73,
+          "controlled": 73,
+          "gained": 0,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 194,
+          "reads": 13836
+        }
+      },
+      "25.0+stop": {
+        "0": {
+          "n": 80,
+          "before": 73,
+          "controlled": 79,
+          "gained": 6,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 186,
+          "reads": 10074
+        },
+        "38": {
+          "n": 80,
+          "before": 73,
+          "controlled": 79,
+          "gained": 6,
+          "lost": 0,
+          "original_lost": 0,
+          "executions": 186,
+          "reads": 6186
+        }
+      }
+    }
+  },
+  "remaining": {}
+}

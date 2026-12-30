@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双栏同步回放 · Robot Arm Harness v1.0</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#142c3e;--muted:#516879;--edge:#d9e3e9;--teal:#00786c;--cur:#3564b0;--cand:#007d6b;--warn:#b85c0b;--halt:#b2371d;--bg:#f2f6f8;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:14px/1.55 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer;border:1px solid var(--edge);background:#fff;border-radius:8px;padding:5px 11px}
+button:hover,select:hover{background:#eef4f7}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #059d92;outline-offset:2px}
+[hidden]{display:none!important}
+.pair-player{max-width:1240px;margin:0 auto;padding:0 16px 22px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--edge)}
+.brand{font-size:17px;font-weight:700;letter-spacing:.2px;margin-right:10px}
+.mode-badge{display:inline-block;font-weight:700;font-size:13px;padding:3px 10px;border-radius:6px;background:#dff4ee;color:#005e51}
+.mode-badge.live{background:#ffe8c8;color:#7a4300}
+.bar-actions{display:flex;gap:6px}
+.banner{margin:10px 0;padding:9px 13px;border-radius:10px;background:#eaf2f6;border:1px solid #d4e3eb;color:#2c4a5e;font-size:13px}
+.banner.live{background:#fff4e3;border-color:#f0d5ab;color:#6b3e08}
+.case-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0}
+.case-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.case-tabs button{font-weight:600}
+.case-tabs button[aria-selected="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.case-summary{font-size:13px;color:var(--muted)}
+.fork-banner{margin:8px 0 12px;padding:10px 14px;border-radius:11px;background:#fff;border:1px solid var(--edge);border-left:5px solid var(--warn);font-size:14px}
+.fork-banner.shared{border-left-color:var(--teal)}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:14px;overflow:hidden;box-shadow:0 2px 5px #16354808;display:flex;flex-direction:column}
+.card[data-side="current"]{--accent:var(--cur)}
+.card[data-side="candidate"]{--accent:var(--cand)}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:1px solid var(--edge)}
+.card-head h2{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.tag{display:inline-grid;place-items:center;min-width:28px;height:26px;padding:0 6px;border-radius:7px;background:var(--accent);color:#fff;font-size:13px}
+.raw-btn{font-size:12px;padding:4px 9px}
+.scene{position:relative;background:#172a38}
+.scene img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}
+.obs-badge,.state-badge{position:absolute;top:10px;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700}
+.obs-badge{left:10px;background:#0e2238dd;color:#fff}
+.state-badge{right:10px;background:#d9f9ed;color:#005e51}
+.state-badge.warn{background:#ffe8c8;color:#834300}
+.state-badge.halt{background:#ffe3d7;color:#98371c}
+.state-badge.freeze{background:#edf2fd;color:#334c6b}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:9px 14px;border-bottom:1px solid #edf2f5;font-size:12px;color:var(--muted)}
+.stats b{display:block;font-size:14px;color:var(--ink);margin-top:1px}
+.readout{padding:10px 14px;display:grid;gap:6px;font-size:13px;flex:1}
+.readout .line{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.readout small{color:var(--muted);min-width:56px}
+.readout strong{font-weight:650}
+.decision-text{color:var(--ink);line-height:1.5}
+.decision-text.warn{color:var(--halt)}
+.deltas-mini{font-family:Consolas,monospace;font-size:12px;color:#375368;background:#f6f9fb;border-radius:6px;padding:5px 8px}
+.meta{padding:7px 14px;background:#f9fbfc;border-top:1px solid #e5edf1;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.deck{margin-top:12px;background:#fff;border:1px solid var(--edge);border-radius:13px;padding:12px 15px}
+.transport{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.transport button{min-height:34px}
+.play-btn{background:var(--teal);border-color:var(--teal);color:#fff;min-width:68px;font-weight:700}
+.play-btn:hover{background:#006459}
+.pos{font-size:14px;margin:0 4px;white-space:nowrap}
+.pos b{font-size:20px;color:var(--teal)}
+.pos span{color:var(--muted);margin-left:5px;font-size:12px}
+.track-wrap{flex:1;position:relative;min-width:150px;padding:0 4px}
+.slider{width:100%;margin:0;accent-color:var(--teal);cursor:pointer}
+.rail-marks{position:relative;height:12px;margin:0 7px}
+.rail-marks i{position:absolute;top:0;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#7b95a6;border:1px solid #fff}
+.rail-marks i.past{background:var(--teal)}
+.key-steps{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px}
+.key-steps .lbl{font-size:12px;color:var(--muted);margin-right:3px}
+.key-steps button{font-size:12px;padding:3px 9px;border-radius:7px}
+.key-steps button[aria-current="true"]{background:#e2f5ef;border-color:#84cebf;color:#006556;font-weight:700}
+.track-note{margin-top:7px;font-size:12px;color:var(--muted)}
+.panel{margin-top:12px;background:#fff;border:1px solid var(--edge);border-radius:13px;padding:12px 15px}
+.panel h3{margin:0 0 8px;font-size:15px}
+.thresholds-info{font-size:12px;color:var(--muted);margin-bottom:8px;line-height:1.6}
+.comp-table{width:100%;border-collapse:collapse;font-size:13px}
+.comp-table th,.comp-table td{padding:6px 9px;border-bottom:1px solid #edf2f5;text-align:left}
+.comp-table th{font-size:12px;color:var(--muted);font-weight:600;background:#f8fbfc}
+.comp-table .num{font-family:Consolas,monospace}
+.exceed{color:var(--halt);font-weight:700}
+.ok{color:var(--teal)}
+.note{margin:8px 0 0;font-size:12px;color:var(--muted);line-height:1.65}
+.foot{margin-top:12px;text-align:center;font-size:12px;color:var(--muted)}
+dialog{width:min(820px,94vw);max-height:86vh;border:0;border-radius:14px;padding:0;color:var(--ink);box-shadow:0 20px 80px #15233755}
+dialog::backdrop{background:#0e243ba8}
+.dlg-head{position:sticky;top:0;background:#fff;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:11px 16px;border-bottom:1px solid var(--edge)}
+.dlg-head h3{margin:0;font-size:15px}
+.dlg-body{padding:12px 16px 20px}
+.dlg-body p{margin:6px 0 12px;line-height:1.7;color:#375062}
+.dlg-body h4{margin:14px 0 4px;font-size:14px}
+.dlg-body small{display:block;font:12px/1.5 Consolas,monospace;color:var(--muted);margin-bottom:5px}
+.dlg-body pre{white-space:pre-wrap;word-break:break-word;padding:10px 12px;margin:0;background:#f2f6f8;border-radius:8px;font:12px/1.5 Consolas,monospace}
+@media(max-width:820px){
+ .lanes{grid-template-columns:1fr}
+ .pair-player{padding:0 10px 14px}
+ .brand{font-size:15px}
+ .stats{padding:8px 10px}
+}
+</style>
+</head>
+<body>
+<div class="pair-player" id="pairPlayer">
+ <header class="bar">
+  <div><span class="brand">Robot Arm Harness v1.0 · 双栏同步回放</span><span class="mode-badge" id="modeBadge"></span></div>
+  <div class="bar-actions"><button id="provBtn" type="button">来源与哈希</button><button id="helpBtn" type="button">口径说明</button></div>
+ </header>
+ <div class="banner" id="modeBanner"></div>
+ <div class="case-bar">
+  <div class="case-tabs" id="caseTabs" role="tablist" aria-label="案例选择"></div>
+  <div class="case-summary" id="caseSummary"></div>
+ </div>
+ <div class="fork-banner" id="forkBanner"></div>
+ <section class="lanes" id="lanes" aria-label="双栏同步画面"></section>
+ <section class="deck" aria-label="回放控制">
+  <div class="transport">
+   <button id="startBtn" type="button" title="回到第 0 步观测">起点</button>
+   <button id="prevBtn" type="button" title="上一步 (←)" aria-label="上一步">◀</button>
+   <button id="playBtn" class="play-btn" type="button" aria-label="播放">播放</button>
+   <button id="nextBtn" type="button" title="下一步 (→)" aria-label="下一步">▶</button>
+   <span class="pos"><b id="posNum">0</b><span id="posMax">/ 0</span><span id="posTime">0.00 s</span></span>
+   <div class="track-wrap"><input class="slider" id="slider" type="range" min="0" step="1" value="0" aria-label="同步进度（观测步号）"><div class="rail-marks" id="railMarks"></div></div>
+   <label style="font-size:12px;color:var(--muted)"><input type="checkbox" id="pauseKey"> 关键步暂停</label>
+   <select id="speed" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+  </div>
+  <div class="key-steps" id="keySteps"></div>
+  <div class="track-note" id="trackNote"></div>
+ </section>
+ <section class="panel" aria-label="分量与阈值对照">
+  <h3>分量 xy / z / opening 与阈值对照（相对第 21 步试提锚点）</h3>
+  <div class="thresholds-info" id="thresholdsInfo"></div>
+  <table class="comp-table">
+   <thead><tr><th>分量</th><th>原版侧数值</th><th>候选侧数值</th><th>比较阈值</th><th>当前判定</th></tr></thead>
+   <tbody id="compBody"></tbody>
+  </table>
+  <p class="note">xy、z、opening 单位均为 mm（z、opening 带符号，判定时比较绝对值）。原版阈值比较三维总偏移 drift = total；候选 axes 阈值分别比较 xy、|z|、|opening|。两臂在共享前缀内分量数值完全相同，差异来自阈值与判定规则。接触与任务成败只供离线复盘，任务判分以环境独立判分为准。</p>
+ </section>
+ <footer class="foot" id="footNote"></footer>
+</div>
+<dialog id="evidenceModal" aria-labelledby="dlgTitle"><div class="dlg-head"><h3 id="dlgTitle"></h3><button id="dlgClose" type="button">关闭</button></div><div class="dlg-body" id="dlgBody"></div></dialog>
+<script type="application/json" id="pairPayload">@PAIR_PAYLOAD@</script>
+<script>
+@PAIR_SCRIPT@
+</script>
+</body>
+</html>

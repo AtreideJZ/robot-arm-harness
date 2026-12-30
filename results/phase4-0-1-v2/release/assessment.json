@@ -1,0 +1,107 @@
+{
+  "schema": "fetch-two-round-release-v1",
+  "action": "accept_inspect_all_opt_in",
+  "accepted": true,
+  "candidate": "inspect_all",
+  "final_runs": 200,
+  "costs": {
+    "original_plus_verification": {
+      "layered": {
+        "0": 160,
+        "38": 160
+      },
+      "inspect_all": {
+        "0": 200,
+        "38": 200
+      }
+    },
+    "physical": 280,
+    "unexposed": []
+  },
+  "comparisons": [
+    {
+      "round": 1,
+      "passed": true,
+      "targeted_gains": 39,
+      "random_gains": 7
+    },
+    {
+      "round": 2,
+      "passed": true,
+      "targeted_gains": 36,
+      "random_gains": 8
+    }
+  ],
+  "final": {
+    "layered": {
+      "0": {
+        "n": 80,
+        "controlled": 41,
+        "success": 80,
+        "stable": 41,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "trials": 80,
+        "reads": 1440,
+        "endings": {
+          "none": 80
+        }
+      },
+      "38": {
+        "n": 80,
+        "controlled": 41,
+        "success": 80,
+        "stable": 41,
+        "gained": 0,
+        "lost": 0,
+        "original_lost": 0,
+        "trials": 80,
+        "reads": 1440,
+        "endings": {
+          "none": 80
+        }
+      }
+    },
+    "inspect_all": {
+      "0": {
+        "n": 80,
+        "controlled": 80,
+        "success": 80,
+        "stable": 80,
+        "gained": 39,
+        "lost": 0,
+        "original_lost": 0,
+        "trials": 120,
+        "reads": 21600,
+        "endings": {
+          "fast": 40,
+          "dense": 40
+        }
+      },
+      "38": {
+        "n": 80,
+        "controlled": 80,
+        "success": 80,
+        "stable": 80,
+        "gained": 39,
+        "lost": 0,
+        "original_lost": 0,
+        "trials": 120,
+        "reads": 15120,
+        "endings": {
+          "fast": 40,
+          "dense": 40
+        }
+      }
+    }
+  },
+  "evidence": {
+    "comparisons": [
+      "9fab58ed754f9e389e0e146f3009003123d7134f55bd3121f0400fe97a902b70",
+      "7565d12c7c4b5266883043b3427710e44445b9cae8b6f6a3ee42130ad304e783"
+    ],
+    "final": "5a761c0b75a14f4cfbc58221c8f887aef063f67741e9e095a464fa2d177709c6"
+  },
+  "note": "Opt-in research candidate only; default controller and 3.9 axes_2mm decision unchanged"
+}

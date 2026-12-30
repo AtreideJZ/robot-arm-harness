@@ -1,0 +1,72 @@
+{
+  "pairs": 252,
+  "groups": {
+    "stop_50_normal": {
+      "pairs": 14,
+      "a_success": 14,
+      "b_success": 14,
+      "b_reasons": {
+        "plan_complete": 14
+      },
+      "second_lifts": 0
+    },
+    "retry_80_normal": {
+      "pairs": 14,
+      "a_success": 14,
+      "b_success": 14,
+      "b_reasons": {
+        "plan_complete": 14
+      },
+      "second_lifts": 0
+    },
+    "retry_50_first": {
+      "pairs": 14,
+      "a_success": 0,
+      "b_success": 0,
+      "b_reasons": {
+        "retry_budget_insufficient": 14
+      },
+      "second_lifts": 0
+    },
+    "retry_80_first": {
+      "pairs": 14,
+      "a_success": 0,
+      "b_success": 14,
+      "b_reasons": {
+        "plan_complete": 14
+      },
+      "second_lifts": 14
+    },
+    "retry_80_always": {
+      "pairs": 14,
+      "a_success": 0,
+      "b_success": 0,
+      "b_reasons": {
+        "retry_exhausted": 14
+      },
+      "second_lifts": 0
+    }
+  },
+  "drop": {
+    "pairs": 182,
+    "stopped": 182,
+    "denied": {
+      "carry": 168,
+      "lower": 7,
+      "hold": 7
+    },
+    "baseline_labels": {
+      "fall": 174,
+      "ambiguous": 4,
+      "recontact": 4
+    },
+    "removed_task_actions": 2912,
+    "continued_xy_m": 17.003927908513077,
+    "stopped_xy_m": 0.3684702861356826,
+    "touched_table_continued": 178,
+    "touched_table_stopped": 177,
+    "two_fingers_at_probe_end": 5,
+    "a_success": 0,
+    "b_success": 0
+  }
+}

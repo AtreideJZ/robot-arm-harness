@@ -1,0 +1,2429 @@
+{
+  "created": "2026-12-29T23:14:31.350758+08:00",
+  "split": "train",
+  "design_sha256": "aff4ac50d0970868053d48010aaa6b828f5d58791b6017e3ea3fe9308e6e58a8",
+  "layouts": [
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800002,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4813899200774643,
+        0.6660620017836822
+      ],
+      "start_id": "0237781b512a2c79ae38a73991e4648fdf52d4aeaf50e7a7df0ff46d828f467e",
+      "goal_xyz": [
+        1.199615689179413,
+        0.7086619709509401,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.4755681572747548,
+        "BA": 0.5863629026331146
+      },
+      "first_legs_m": {
+        "A": 0.16536981065253897,
+        "B": 0.2557417557632649
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 0,
+      "task": "hold",
+      "seed": 7800005,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.2109172657540124,
+        0.6835024787991787
+      ],
+      "start_id": "c977090b9702951ce2f1b0a01c1706a53f00427622e08f7206fd854a83b638f5",
+      "goal_xyz": [
+        1.4810476806694546,
+        0.6237902867840429,
+        0.5743077791998507
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5897644853929676,
+        "BA": 0.4875979289424974
+      },
+      "first_legs_m": {
+        "A": 0.12149715284004535,
+        "B": 0.13961515804501404
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800010,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.457340747427794,
+        0.8613054958963338
+      ],
+      "start_id": "c04a7ac43f080bfa0f5a1a45dc5659cb8edb3524258b6616682f41d5fabe7410",
+      "goal_xyz": [
+        1.3600988053102083,
+        0.661914264704439,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6291635423066272,
+        "BA": 0.4323032205240807
+      },
+      "first_legs_m": {
+        "A": 0.2690069020227436,
+        "B": 0.19423905260264526
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 1,
+      "task": "hold",
+      "seed": 7800012,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4195054443256818,
+        0.6689390219534979
+      ],
+      "start_id": "4d279b8ed30c4826b06c00547114bc0f9734a18f12367183cbbbc01535ad452b",
+      "goal_xyz": [
+        1.2120682371392506,
+        0.8963204646016598,
+        0.5351233344315296
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.3976267189549195,
+        "BA": 0.6797238022519637
+      },
+      "first_legs_m": {
+        "A": 0.10685308082196947,
+        "B": 0.205548236213438
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800014,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.29004782418489,
+        0.6084668160638285
+      ],
+      "start_id": "05a041ea1d651e6bd7acb1533747872f098456f14e63a7ae7286c8386c3eade3",
+      "goal_xyz": [
+        1.3301183139884307,
+        0.7505712482698524,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.30823853377551347,
+        "BA": 0.5103383570577429
+      },
+      "first_legs_m": {
+        "A": 0.036889169772282175,
+        "B": 0.20252787334586572
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 2,
+      "task": "hold",
+      "seed": 7800015,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4827763838912302,
+        0.8132300669019731
+      ],
+      "start_id": "8c879a3ba8f506ce8abb5ad64894f3a159346f9f2540618b1d523f54aa60472a",
+      "goal_xyz": [
+        1.3200684343406077,
+        0.6238849467244169,
+        0.5694899568426139
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6246381267938614,
+        "BA": 0.40573175272310885
+      },
+      "first_legs_m": {
+        "A": 0.24509061297733675,
+        "B": 0.21280089960810644
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800016,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.2186845170451472,
+        0.6024545518872075
+      ],
+      "start_id": "83b92fbfb8913c475302277efea1f3e1879d398aef82412718ffceec0d491cd1",
+      "goal_xyz": [
+        1.279495505628644,
+        0.8803415307957534,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.3627881924804837,
+        "BA": 0.6542077406888482
+      },
+      "first_legs_m": {
+        "A": 0.10499323215383749,
+        "B": 0.21379521001002252
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 4,
+      "task": "place",
+      "seed": 7800021,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.2801804226920928,
+        0.6011267186361839
+      ],
+      "start_id": "05485602dea5e7b55427c03809d35a2192b2913da4e55079cc41161344d6bfad",
+      "goal_xyz": [
+        1.293556178212376,
+        0.8932052875517055,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.32247695008078076,
+        "BA": 0.6604669833681217
+      },
+      "first_legs_m": {
+        "A": 0.04918602559360224,
+        "B": 0.20912122961066762
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 5,
+      "task": "place",
+      "seed": 7800022,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.2019596815204734,
+        0.7225543352585747
+      ],
+      "start_id": "dd3d097e3b2ce721262267dbaab41078e1206714dcde5c10aed0c9536e985948",
+      "goal_xyz": [
+        1.484649288405716,
+        0.7359721186792733,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5638708604282325,
+        "BA": 0.49341825699993136
+      },
+      "first_legs_m": {
+        "A": 0.14999940587183913,
+        "B": 0.11079814628803666
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 6,
+      "task": "place",
+      "seed": 7800025,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.3491649558327985,
+        0.6364308121544939
+      ],
+      "start_id": "9e0c021dec8bb29ef8572c3e78956caaaa715dcfaa2cc4e970c1555dc23856e4",
+      "goal_xyz": [
+        1.2710801486080057,
+        0.8245572549757559,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.2312782222831559,
+        "BA": 0.5781990901765683
+      },
+      "first_legs_m": {
+        "A": 0.029865531866944378,
+        "B": 0.1907704201425303
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 3,
+      "task": "hold",
+      "seed": 7800026,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4840521982256278,
+        0.6023445863563567
+      ],
+      "start_id": "29d0db4a6ae5cf30b735357cdab328bcf139e312c35c56ed6d28360ea47bdc8c",
+      "goal_xyz": [
+        1.4570731261009326,
+        0.846201768066656,
+        0.6398863662462173
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5437260724874646,
+        "BA": 0.7410347014109605
+      },
+      "first_legs_m": {
+        "A": 0.16636690069380292,
+        "B": 0.2982266158154501
+      }
+    },
+    {
+      "task_id": 2,
+      "key": "natural_place",
+      "instance": 7,
+      "task": "place",
+      "seed": 7800027,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4852335142170194,
+        0.8774628384821521
+      ],
+      "start_id": "2d3bc84b2ef52cac79b317c3149a96b96c5b769c5f5bc65e2684b2349d65b46b",
+      "goal_xyz": [
+        1.2453633715538768,
+        0.6891084464868336,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6077484650092617,
+        "BA": 0.5075813823279778
+      },
+      "first_legs_m": {
+        "A": 0.29755666796452346,
+        "B": 0.22555864030951428
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800029,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.3112234395487168,
+        0.868800985219924
+      ],
+      "start_id": "a9249b9fd0df6e49ce38253da920daee8e3fe86b0599f1a4cde001e42ed7d1c3",
+      "goal_xyz": [
+        1.4070892340087093,
+        0.7145627910802379,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5928157047667795,
+        "BA": 0.3800166268433198
+      },
+      "first_legs_m": {
+        "A": 0.23896221156358882,
+        "B": 0.07181175273630647
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800031,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.3789438995483003,
+        0.8628342350873689
+      ],
+      "start_id": "7d18bd8f43e665a3d86e541ac551f5204df3658e79eeca18b6c048b73b3b517f",
+      "goal_xyz": [
+        1.3411411322321647,
+        0.7153186700560142,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.545424647899601,
+        "BA": 0.39579378809486115
+      },
+      "first_legs_m": {
+        "A": 0.24017944192349244,
+        "B": 0.12107943527311937
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800039,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4419057404469902,
+        0.8516318844756716
+      ],
+      "start_id": "798759be19366e3db19ad6262ec39112c0812edb6c8d9f5acbdd3585a3d9e22b",
+      "goal_xyz": [
+        1.2474971037750644,
+        0.6135632238162662,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6374829515123608,
+        "BA": 0.4380332103142718
+      },
+      "first_legs_m": {
+        "A": 0.25294604517597497,
+        "B": 0.17687508983354214
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800040,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4564682698477565,
+        0.8277304194820895
+      ],
+      "start_id": "bf077378862a2ea2d3318ce90a619b1a4b4df7c47b711667dc53429a0eae3e9a",
+      "goal_xyz": [
+        1.191950577735886,
+        0.7148682856992603,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5501190156458607,
+        "BA": 0.5277453155001027
+      },
+      "first_legs_m": {
+        "A": 0.24025175850304015,
+        "B": 0.18730932554207377
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 4,
+      "task": "hold",
+      "seed": 7800041,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4543134049247168,
+        0.837459862741731
+      ],
+      "start_id": "890866730c70813ba170b692af6077609f450167b66a00db38b51e95539a3b8d",
+      "goal_xyz": [
+        1.284280707733668,
+        0.7621976535066104,
+        0.587373400276248
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.48384837157221505,
+        "BA": 0.5101014051486696
+      },
+      "first_legs_m": {
+        "A": 0.24714304641500395,
+        "B": 0.1863477268354442
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800042,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2994479734102191,
+        0.8606472465062464
+      ],
+      "start_id": "46bcb18c8f1280bda8942d83117513b62d7807339cced4e692ebb39147d05a50",
+      "goal_xyz": [
+        1.2334987444793608,
+        0.737733859310852,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.4993378350080605,
+        "BA": 0.3835646135883519
+      },
+      "first_legs_m": {
+        "A": 0.2315610893864948,
+        "B": 0.058586062477635835
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 4,
+      "task": "place",
+      "seed": 7800045,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.407134945162185,
+        0.631912096229487
+      ],
+      "start_id": "74ff5d436fa16d5ac7ec3cbb667c39dd25c2d9495cc7721b307a6bd68671fdd9",
+      "goal_xyz": [
+        1.1987810258104818,
+        0.6354688947705911,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.46247398894468894,
+        "BA": 0.5329271207981667
+      },
+      "first_legs_m": {
+        "A": 0.087155922233706,
+        "B": 0.22476942553205725
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 5,
+      "task": "place",
+      "seed": 7800046,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2399605955065225,
+        0.7232640096474259
+      ],
+      "start_id": "32c1f48fff0ba3e65004f77142dfd479553041308d47dd624a499a64dcc3d915",
+      "goal_xyz": [
+        1.2489080007169726,
+        0.8370061201846655,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.3439823539200035,
+        "BA": 0.4974794210671787
+      },
+      "first_legs_m": {
+        "A": 0.12290029197355742,
+        "B": 0.09179051064660551
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 6,
+      "task": "place",
+      "seed": 7800047,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2131930697453548,
+        0.7313510115524317
+      ],
+      "start_id": "bdfbc387b7c11159b3e0fdb5abeab1b117f4854600ddcedf8db7b53c90871e4d",
+      "goal_xyz": [
+        1.2156969577554642,
+        0.890528785095643,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.4311831244745028,
+        "BA": 0.5644665338677136
+      },
+      "first_legs_m": {
+        "A": 0.14724044245084905,
+        "B": 0.09701902240685523
+      }
+    },
+    {
+      "task_id": 7,
+      "key": "revise_place_A",
+      "instance": 7,
+      "task": "place",
+      "seed": 7800050,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2159143468481526,
+        0.719415479682406
+      ],
+      "start_id": "391c42bcb37f08ea65883a83185c99fb2632ba8b49151f07f42d5c44a258d3ac",
+      "goal_xyz": [
+        1.3669507534006882,
+        0.8821133194375115,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.4448635894642413,
+        "BA": 0.5487659347345919
+      },
+      "first_legs_m": {
+        "A": 0.1372186255538273,
+        "B": 0.10550266915121412
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800053,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.4736866243084412,
+        0.7833483068487457
+      ],
+      "start_id": "8db8f275783d0dd6ea9597400b8ae3a40288de795e710dd8c0e4bfe64a1f79ae",
+      "goal_xyz": [
+        1.3862296464414001,
+        0.7209876245089267,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5503205746637649,
+        "BA": 0.5047776705559245
+      },
+      "first_legs_m": {
+        "A": 0.21710661368254305,
+        "B": 0.20542286549942945
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 5,
+      "task": "hold",
+      "seed": 7800054,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.2077198218680967,
+        0.6806903473376577
+      ],
+      "start_id": "08c10e065f745ab58da1e1de32d8cb1b6c4e6e9bdf2cddd1cd7a45efd8f909cb",
+      "goal_xyz": [
+        1.263798242470445,
+        0.8761420280082876,
+        0.5285095896110563
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.37643988838637504,
+        "BA": 0.5828185469369209
+      },
+      "first_legs_m": {
+        "A": 0.12319232814808044,
+        "B": 0.14352632810671792
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 6,
+      "task": "hold",
+      "seed": 7800056,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.358735079731727,
+        0.8498843174220732
+      ],
+      "start_id": "a76ff0e5f95a53f12945e17618385940bbf23398a9db2c0e4ed79a0ad3964793",
+      "goal_xyz": [
+        1.44887553895225,
+        0.6280705116179431,
+        0.5603061394782076
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6652222968868207,
+        "BA": 0.4129919506938139
+      },
+      "first_legs_m": {
+        "A": 0.22327005945713874,
+        "B": 0.09728655174905025
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800058,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.2850469652884773,
+        0.613013899877734
+      ],
+      "start_id": "5d8d7e2c6e7861c954159376a64ad7671c2d88ac3b06c3cce68352f1a3e65946",
+      "goal_xyz": [
+        1.2113911948231226,
+        0.7940968660018795,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.2864053486825252,
+        "BA": 0.5811586359055427
+      },
+      "first_legs_m": {
+        "A": 0.03886183517165087,
+        "B": 0.19755995243412075
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800061,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.2176526342389242,
+        0.6868572669280413
+      ],
+      "start_id": "fc89c34622feb4f6bc81ef386f7066a93fb0f231a462b76140a03164a65172f5",
+      "goal_xyz": [
+        1.3531991255892968,
+        0.8337997133699172,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.39043168130982375,
+        "BA": 0.5271087535351298
+      },
+      "first_legs_m": {
+        "A": 0.11708002426015282,
+        "B": 0.13380724722732898
+      }
+    },
+    {
+      "task_id": 1,
+      "key": "natural_hold",
+      "instance": 7,
+      "task": "hold",
+      "seed": 7800063,
+      "goal_xy": null,
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.3055850357046794,
+        0.8901206864806686
+      ],
+      "start_id": "7aac484c882bb239a2000f8b7737e510239957a6a98c4d819b3e58b428883323",
+      "goal_xyz": [
+        1.4349181961004314,
+        0.890925270123726,
+        0.6029549699189439
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.631038532921511,
+        "BA": 0.5595939153697914
+      },
+      "first_legs_m": {
+        "A": 0.26051979335706843,
+        "B": 0.08766766318453392
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800064,
+      "goal_xy": [
+        1.28,
+        0.7632928175308065
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4682731506343847,
+        0.8980888116147018
+      ],
+      "start_id": "aaa66d8910a4dfc22ef09354e5523a09873d72b45b915b6e6d8e627e6f9db09a",
+      "goal_xyz": [
+        1.28,
+        0.7632928175308065,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5409412487950326,
+        "BA": 0.5429412487949911
+      },
+      "first_legs_m": {
+        "A": 0.3063601444575158,
+        "B": 0.21696055170047804
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 4,
+      "task": "place",
+      "seed": 7800069,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.3082247083050718,
+        0.6015409515412511
+      ],
+      "start_id": "c8f60b8eb84c33c5898cc45c64ec863e8331ebb4d35c2674d3fc7f93eda5f4d8",
+      "goal_xyz": [
+        1.2856912069475417,
+        0.7219815617046978,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.30702050950116344,
+        "BA": 0.49692187740701865
+      },
+      "first_legs_m": {
+        "A": 0.030798943710427254,
+        "B": 0.21193466731362018
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 5,
+      "task": "place",
+      "seed": 7800070,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4488219447398039,
+        0.7580207860138802
+      ],
+      "start_id": "399e60b320d9c316545753bda3a594a9c5bbf66fa4e293f25cb785ea42f6e5da",
+      "goal_xyz": [
+        1.3406087974641663,
+        0.8468224743190019,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.4480650532215444,
+        "BA": 0.5908384382207272
+      },
+      "first_legs_m": {
+        "A": 0.18161612014949768,
+        "B": 0.18622332455184096
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 6,
+      "task": "place",
+      "seed": 7800072,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2230709047392156,
+        0.8071141109533462
+      ],
+      "start_id": "b8dfa2d6bed30319bee9bfa0785afa1691d673b83240a457084ff97184814068",
+      "goal_xyz": [
+        1.3428630475262024,
+        0.7518745085662522,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.4819252885759794,
+        "BA": 0.3578336246686024
+      },
+      "first_legs_m": {
+        "A": 0.20190259484926992,
+        "B": 0.047017744922373414
+      }
+    },
+    {
+      "task_id": 8,
+      "key": "revise_place_B",
+      "instance": 7,
+      "task": "place",
+      "seed": 7800074,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2048164032841744,
+        0.7817689763773055
+      ],
+      "start_id": "37871db93dbf62469f5a70f4373aa18eec24555ffd9b3449bf0d6e6519b38b50",
+      "goal_xyz": [
+        1.3363017055709128,
+        0.8131479144604792,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.44372024109189806,
+        "BA": 0.4417218367805217
+      },
+      "first_legs_m": {
+        "A": 0.19052843132459016,
+        "B": 0.07103444217840056
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 0,
+      "task": "hold",
+      "seed": 7800080,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.3424684436830678,
+        0.6309606978456127
+      ],
+      "start_id": "dc1957a265780a5c7c8332d7d7f510e60d7f9dd07c945b2615c29ddf456f003a",
+      "goal_xyz": [
+        1.3357526478216917,
+        0.7725463389002456,
+        0.6173626771524765
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.2849759658908687,
+        "BA": 0.523379064712378
+      },
+      "first_legs_m": {
+        "A": 0.02248897289539371,
+        "B": 0.19314954580784285
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 1,
+      "task": "hold",
+      "seed": 7800086,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4677863293285613,
+        0.8512983801843681
+      ],
+      "start_id": "58581a6e6214982d9bed8afe02d8cc53e73086c1eaf093bbde747ccb215c313f",
+      "goal_xyz": [
+        1.2521581842591263,
+        0.6625795005378489,
+        0.6070781454383405
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6014202316891513,
+        "BA": 0.46412648590537753
+      },
+      "first_legs_m": {
+        "A": 0.26610857221937645,
+        "B": 0.20205194449724734
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 2,
+      "task": "hold",
+      "seed": 7800094,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.2227711022567778,
+        0.7759180857333206
+      ],
+      "start_id": "f52e6efe4de54e15aedc3141625797831f26d270fa930da1ca74267f45124e57",
+      "goal_xyz": [
+        1.2719893358958048,
+        0.6825745552227177,
+        0.6165556120906618
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.4896004690162104,
+        "BA": 0.316255213105004
+      },
+      "first_legs_m": {
+        "A": 0.17534407974162874,
+        "B": 0.05824212961526249
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 3,
+      "task": "hold",
+      "seed": 7800101,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.4607099691176038,
+        0.6699350353579361
+      ],
+      "start_id": "12b3e64f2557490ad0ad0cc5a478c2cfcc49e8c1cb54d900c8cfb7dbbacb4848",
+      "goal_xyz": [
+        1.2388817635789062,
+        0.7156313535576369,
+        0.619829483736078
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.432449572969756,
+        "BA": 0.5413872245595814
+      },
+      "first_legs_m": {
+        "A": 0.14626722961113536,
+        "B": 0.23661886366268434
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800112,
+      "goal_xy": [
+        1.28,
+        0.6562634058926364
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.486353245746465,
+        0.6462217102534905
+      ],
+      "start_id": "1a041a46c0ea2533c49ef515bd8204409c69b7e602975e0ef59971d27a643afb",
+      "goal_xyz": [
+        1.28,
+        0.6562634058926364,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5080191927827753,
+        "BA": 0.5060191927828175
+      },
+      "first_legs_m": {
+        "A": 0.16714229343266757,
+        "B": 0.2713522712956755
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 4,
+      "task": "hold",
+      "seed": 7800117,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.4691661873875173,
+        0.6130982359862412
+      ],
+      "start_id": "9398eb1cb0b699bb617abdf08bf2a5d51d98760a8b6f096e2ecee040546d0d4e",
+      "goal_xyz": [
+        1.2191493609083996,
+        0.8886181283084007,
+        0.5424052626208401
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.43056621583874827,
+        "BA": 0.7444686891258114
+      },
+      "first_legs_m": {
+        "A": 0.15012068840271378,
+        "B": 0.28006691141619994
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 5,
+      "task": "hold",
+      "seed": 7800120,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.2102612203338108,
+        0.8461481462697712
+      ],
+      "start_id": "d05b23a39514801f4fb5da7f42037b70c043d089a0dc88f5e0c9313dba30bf3a",
+      "goal_xyz": [
+        1.3503933370653138,
+        0.7871024315236048,
+        0.5911769877217196
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5128160366114385,
+        "BA": 0.41665495727873386
+      },
+      "first_legs_m": {
+        "A": 0.24241002639842033,
+        "B": 0.06982413819551427
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 0,
+      "task": "place",
+      "seed": 7800124,
+      "goal_xy": [
+        1.28,
+        0.7629696065748282
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4621353087939464,
+        0.891189366541271
+      ],
+      "start_id": "e650a221fb944d0d32811f7ba0a60c54373a662ede4d679938a55e46b423d601",
+      "goal_xyz": [
+        1.28,
+        0.7629696065748282,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5322561269870618,
+        "BA": 0.5342561269870132
+      },
+      "first_legs_m": {
+        "A": 0.29735892655203894,
+        "B": 0.2085849709943599
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 6,
+      "task": "hold",
+      "seed": 7800125,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.4531929072192011,
+        0.8503505317359874
+      ],
+      "start_id": "10261cd7e7fdafea94954289d8f7ffcebc4b7c5f84a9370dedd38bea18d6ea36",
+      "goal_xyz": [
+        1.251430916431196,
+        0.7542453307275863,
+        0.6184477304291214
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5030585883272299,
+        "BA": 0.5163101598582585
+      },
+      "first_legs_m": {
+        "A": 0.25747758615039695,
+        "B": 0.18758413223617756
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 0,
+      "task": "hold",
+      "seed": 7800137,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4077040991573795,
+        0.672605040047292
+      ],
+      "start_id": "79dbea04919a3714afd513f00dd1cefc34eaecc39a0e9b04ab40baeab0fa3b27",
+      "goal_xyz": [
+        1.1957138078834457,
+        0.7067283840407927,
+        0.6110057315088447
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.4115345290529616,
+        "BA": 0.5274026161761298
+      },
+      "first_legs_m": {
+        "A": 0.0975048637065803,
+        "B": 0.19452453301615102
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 1,
+      "task": "hold",
+      "seed": 7800150,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.3332816573233475,
+        0.62852222255837
+      ],
+      "start_id": "ba2469f104f4c7dfcf875edf28cecc59901482229478f65cd8f994fa7a234a9c",
+      "goal_xyz": [
+        1.3958324936708846,
+        0.7140814963664667,
+        0.6262533473123787
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.3584009529536109,
+        "BA": 0.4922365942633734
+      },
+      "first_legs_m": {
+        "A": 0.013363616554728678,
+        "B": 0.19219456771392732
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800155,
+      "goal_xy": [
+        1.29,
+        0.7794522011612466
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4168153253249292,
+        0.8983250574847085
+      ],
+      "start_id": "fe4151b37c3b518809f3722188acb443af8daa2f77c74458c9531ed4b97e3883",
+      "goal_xyz": [
+        1.29,
+        0.7794522011612466,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5085849686303489,
+        "BA": 0.5105849686303606
+      },
+      "first_legs_m": {
+        "A": 0.2852569783404851,
+        "B": 0.1713360893972482
+      }
+    },
+    {
+      "task_id": 9,
+      "key": "revise_hold_A",
+      "instance": 7,
+      "task": "hold",
+      "seed": 7800157,
+      "goal_xy": null,
+      "visit_last": "A",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.2133731820308518,
+        0.7703334292217019
+      ],
+      "start_id": "ab1bee7991c3a933a1773fbf5a7c91ee3bf7af2d7b9e2af821e676816531b34a",
+      "goal_xyz": [
+        1.278523219832611,
+        0.6013086425124844,
+        0.6205416311158523
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5719270270605318,
+        "BA": 0.3063864976084669
+      },
+      "first_legs_m": {
+        "A": 0.1762462756127014,
+        "B": 0.06913778525973181
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 2,
+      "task": "hold",
+      "seed": 7800158,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.476345133200826,
+        0.6782666691895914
+      ],
+      "start_id": "19699e08a60844101752f016e7d2e7426aa61f2855ee019735cdb64a9c19320f",
+      "goal_xyz": [
+        1.2579258028195501,
+        0.730681873520254,
+        0.6193595653181531
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.43067329003299354,
+        "BA": 0.5499050388680569
+      },
+      "first_legs_m": {
+        "A": 0.163626012694319,
+        "B": 0.24481009873383724
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 3,
+      "task": "hold",
+      "seed": 7800160,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reconfirmed",
+      "reset_xy": [
+        1.4419007283117389,
+        0.7549073834867073
+      ],
+      "start_id": "5f7202b23b549ef8939de265d7e4880e3c5c7d4b680db8c285341bd9c2620dbd",
+      "goal_xyz": [
+        1.3625617380938437,
+        0.821607574603568,
+        0.5874809022618803
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.45463477048049716,
+        "BA": 0.5636065046888805
+      },
+      "first_legs_m": {
+        "A": 0.1745326388170067,
+        "B": 0.18051331471220342
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800161,
+      "goal_xy": [
+        1.3,
+        0.7691882082936135
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4455829042324082,
+        0.874785012551961
+      ],
+      "start_id": "146c8e53a8129741ab54348cf2328a219629b1260c6f7cd00e9dfa54e79995c4",
+      "goal_xyz": [
+        1.3,
+        0.7691882082936135,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5125867448035052,
+        "BA": 0.5145867448035193
+      },
+      "first_legs_m": {
+        "A": 0.27511955256853315,
+        "B": 0.1871535575671613
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 4,
+      "task": "hold",
+      "seed": 7800176,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.3844118148912015,
+        0.8823724280090479
+      ],
+      "start_id": "7abcfcbb0985cc8fb1a23849a9aa6ba35df0df4ad87b2d6c2dfa995f19023ebb",
+      "goal_xyz": [
+        1.3237312405150754,
+        0.7948113656950466,
+        0.6390094104278197
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5031146705093361,
+        "BA": 0.4870493363534065
+      },
+      "first_legs_m": {
+        "A": 0.260462519984662,
+        "B": 0.1353803225089354
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 5,
+      "task": "hold",
+      "seed": 7800187,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.436845836795983,
+        0.8104592008495957
+      ],
+      "start_id": "7a9c947881619a8f561991e8919450b4fa531e3de2c804b7075407a917b0c2e8",
+      "goal_xyz": [
+        1.3272057574395895,
+        0.7192540705542354,
+        0.5743148674965287
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5090724250890374,
+        "BA": 0.44320635531724395
+      },
+      "first_legs_m": {
+        "A": 0.21498481980788367,
+        "B": 0.1668464687117234
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800213,
+      "goal_xy": [
+        1.31,
+        0.7724457474801316
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4513056110406606,
+        0.8760464523934073
+      ],
+      "start_id": "29402155f166d16613c2afefe47c509e393a502f123a9ff52a7fe6e6e6ea3389",
+      "goal_xyz": [
+        1.31,
+        0.7724457474801316,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5205725130668017,
+        "BA": 0.5225725130668257
+      },
+      "first_legs_m": {
+        "A": 0.27889069584004134,
+        "B": 0.19296076924748695
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 6,
+      "task": "hold",
+      "seed": 7800230,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.4733202841738773,
+        0.8900521538717829
+      ],
+      "start_id": "61cc6d45b1800a24451975cb1632dcef97d6e4fcc006190640c1283ba0f6c0b4",
+      "goal_xyz": [
+        1.3951592034946416,
+        0.6575952992737402,
+        0.6004941720226874
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.6859104809566404,
+        "BA": 0.48539241033417635
+      },
+      "first_legs_m": {
+        "A": 0.30188446841881733,
+        "B": 0.21851197975410366
+      }
+    },
+    {
+      "task_id": 10,
+      "key": "revise_hold_B",
+      "instance": 7,
+      "task": "hold",
+      "seed": 7800235,
+      "goal_xy": null,
+      "visit_last": "B",
+      "expected_revision": "reordered",
+      "reset_xy": [
+        1.2253732235324488,
+        0.6463287730436279
+      ],
+      "start_id": "51daeaa3d4e867f53e9246e073c75087f2fcfd6e6c652d2c7183e2d9d5030e37",
+      "goal_xyz": [
+        1.4605511860141838,
+        0.6686801150111686,
+        0.6174225648475543
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5200770084022223,
+        "BA": 0.5022380746187973
+      },
+      "first_legs_m": {
+        "A": 0.09602528653302847,
+        "B": 0.16964616031991134
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800245,
+      "goal_xy": [
+        1.29,
+        0.7594792871309239
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.485066016754558,
+        0.8861394308051814
+      ],
+      "start_id": "47606e58b183c14c4704a289d50df1ef818b9e09ff6dec65c63419cd6985e210",
+      "goal_xyz": [
+        1.29,
+        0.7594792871309239,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5458707468168981,
+        "BA": 0.54787074681684
+      },
+      "first_legs_m": {
+        "A": 0.3047198679121831,
+        "B": 0.22814601571364074
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 1,
+      "task": "place",
+      "seed": 7800310,
+      "goal_xy": [
+        1.29,
+        0.6558535043513201
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.48492804328918,
+        0.6324467640526826
+      ],
+      "start_id": "bdfb1fe32013c502abebcde02305290f3c95fb0e137745e550af0cad5007523a",
+      "goal_xyz": [
+        1.29,
+        0.6558535043513201,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5072001562362102,
+        "BA": 0.5052001562362285
+      },
+      "first_legs_m": {
+        "A": 0.16494619158236762,
+        "B": 0.2787816625739208
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 4,
+      "task": "place",
+      "seed": 7800315,
+      "goal_xy": [
+        1.32,
+        0.8034432931024866
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4003806779644083,
+        0.8943540531616554
+      ],
+      "start_id": "d00bf3a22eb5b178c02ab474d9c01ff58cac154c84d9a39adda03e27e57f47a0",
+      "goal_xyz": [
+        1.32,
+        0.8034432931024866,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5135478837343171,
+        "BA": 0.5155478837342907
+      },
+      "first_legs_m": {
+        "A": 0.2763043952111751,
+        "B": 0.15528917370910997
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800325,
+      "goal_xy": [
+        1.3,
+        0.7601709174664362
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4894725158006414,
+        0.8797571029124897
+      ],
+      "start_id": "e9392cccf331ede9cd376a6d2d80a04726450e26f25caca424b69d089fcb5992",
+      "goal_xyz": [
+        1.3,
+        0.7601709174664362,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5468054519961529,
+        "BA": 0.5488054519962003
+      },
+      "first_legs_m": {
+        "A": 0.3018270101681402,
+        "B": 0.23029163814304346
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 5,
+      "task": "place",
+      "seed": 7800331,
+      "goal_xy": [
+        1.33,
+        0.7827087305543916
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4553859141011107,
+        0.8780682834481255
+      ],
+      "start_id": "be89bba3a069e1f4b312799110e0741e0c17d9c2164826d3ce74e5dc586824b0",
+      "goal_xyz": [
+        1.33,
+        0.7827087305543916,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5353385044969219,
+        "BA": 0.5373385044969171
+      },
+      "first_legs_m": {
+        "A": 0.2826078891147465,
+        "B": 0.19748728657480397
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 6,
+      "task": "place",
+      "seed": 7800337,
+      "goal_xy": [
+        1.28,
+        0.7596769077783212
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4572188649481814,
+        0.8674270212337385
+      ],
+      "start_id": "d9519be7a13dab8b3ac7f0cd9f5bfde55468407ff0f614c3e4562031447dbf26",
+      "goal_xyz": [
+        1.28,
+        0.7596769077783212,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5123497605032397,
+        "BA": 0.5183497605032255
+      },
+      "first_legs_m": {
+        "A": 0.2742272913289145,
+        "B": 0.19582840999269138
+      }
+    },
+    {
+      "task_id": 3,
+      "key": "adjacent_AB",
+      "instance": 7,
+      "task": "place",
+      "seed": 7800474,
+      "goal_xy": [
+        1.29,
+        0.7784723486667762
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.415530087086049,
+        0.8840615464565323
+      ],
+      "start_id": "8d965f2030b11eb05b83e41357eae375f4bdd5da2b869467d766a19a061c21b4",
+      "goal_xyz": [
+        1.29,
+        0.7784723486667762,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.495579828361451,
+        "BA": 0.5015798283614901
+      },
+      "first_legs_m": {
+        "A": 0.27142819847346894,
+        "B": 0.1632915151219012
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 2,
+      "task": "place",
+      "seed": 7800549,
+      "goal_xy": [
+        1.3,
+        0.6462969027729519
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.461590213349587,
+        0.6016830697963981
+      ],
+      "start_id": "819c189d07630e61f2434bca3fe2e40e69ce83688e33d41c298fbd1d95ea6848",
+      "goal_xyz": [
+        1.3,
+        0.6462969027729519,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.49763872731097913,
+        "BA": 0.49563872731095826
+      },
+      "first_legs_m": {
+        "A": 0.14439403399218828,
+        "B": 0.28302429800423967
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800707,
+      "goal_xy": [
+        1.31,
+        0.7710870084683648
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.479379606071238,
+        0.8957819912482712
+      ],
+      "start_id": "a147918bacfcec16ed3283231aeb257a8f92bc47a34b796c07928a6fb0b3aca4",
+      "goal_xyz": [
+        1.31,
+        0.7710870084683648,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5525269395902239,
+        "BA": 0.5545269395902516
+      },
+      "first_legs_m": {
+        "A": 0.30990631762408316,
+        "B": 0.22627056693495357
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 3,
+      "task": "place",
+      "seed": 7800813,
+      "goal_xy": [
+        1.31,
+        0.6640149541737144
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4856756177152217,
+        0.6320669525444227
+      ],
+      "start_id": "02af3f7e656bdf34a040df5624b5f6555f9f003b7ab0966c83b81dc1e2e5b719",
+      "goal_xyz": [
+        1.31,
+        0.6640149541737144,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5038698208196671,
+        "BA": 0.5018698208196659
+      },
+      "first_legs_m": {
+        "A": 0.16568851076082844,
+        "B": 0.279599966834174
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 4,
+      "task": "place",
+      "seed": 7800883,
+      "goal_xy": [
+        1.32,
+        0.6584986298900672
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4825956084761047,
+        0.6082549976856748
+      ],
+      "start_id": "3d9132cacc75efcbe7cf633f0d1ceb3abbe05ac68b6407b19559604f98f1fc26",
+      "goal_xyz": [
+        1.32,
+        0.6584986298900672,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5103975480579483,
+        "BA": 0.5083975480579395
+      },
+      "first_legs_m": {
+        "A": 0.1640432169318949,
+        "B": 0.29308350124517807
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 5,
+      "task": "place",
+      "seed": 7801011,
+      "goal_xy": [
+        1.33,
+        0.6613306775115819
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4910329075743647,
+        0.6108192586426504
+      ],
+      "start_id": "64de5122356b6ef3cbbaab19576ab49a253f65871fa8d5c4dfafb7c147f53c43",
+      "goal_xyz": [
+        1.33,
+        0.6613306775115819,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5192406932603617,
+        "BA": 0.5172406932603402
+      },
+      "first_legs_m": {
+        "A": 0.1721050734649002,
+        "B": 0.2975374160646708
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 6,
+      "task": "place",
+      "seed": 7801062,
+      "goal_xy": [
+        1.28,
+        0.645191779125035
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4787168335159884,
+        0.6308747789326034
+      ],
+      "start_id": "d2c419e2a1dfcb7d16421d7260ce63d057bbfbdcb6e4ace4ef57fa369c0548cf",
+      "goal_xyz": [
+        1.28,
+        0.645191779125035,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5106459861978659,
+        "BA": 0.5046459861979076
+      },
+      "first_legs_m": {
+        "A": 0.1587192442003265,
+        "B": 0.27504283560090154
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 0,
+      "task": "place",
+      "seed": 7801065,
+      "goal_xy": [
+        1.28,
+        0.6396471742438818
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4912178084579297,
+        0.6069795068943246
+      ],
+      "start_id": "ff4ff9a30b7198f70bbb4e673a51e170059ba1efcbc2e667d13ce51e6ecf25d1",
+      "goal_xyz": [
+        1.28,
+        0.6396471742438818,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.530219945825819,
+        "BA": 0.5282199458257895
+      },
+      "first_legs_m": {
+        "A": 0.17275844707557642,
+        "B": 0.30025762171808545
+      }
+    },
+    {
+      "task_id": 4,
+      "key": "adjacent_BA",
+      "instance": 7,
+      "task": "place",
+      "seed": 7801074,
+      "goal_xy": [
+        1.29,
+        0.6601710394243308
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4890284984352973,
+        0.6477632510294857
+      ],
+      "start_id": "d75d5a569f8173aa52130f9f29252958a00f8dad894757e1c2af7dcb9e6eb6cd",
+      "goal_xyz": [
+        1.29,
+        0.6601710394243308,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5079326470517476,
+        "BA": 0.5019326470517452
+      },
+      "first_legs_m": {
+        "A": 0.1699593079840813,
+        "B": 0.27256970822771687
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 4,
+      "task": "place",
+      "seed": 7801210,
+      "goal_xy": [
+        1.32,
+        0.7724574161592053
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4878194253550752,
+        0.8910552387623134
+      ],
+      "start_id": "c047840c294152281a90aab4d69c59a808e50c34475c19f24b32c0606d794390",
+      "goal_xyz": [
+        1.32,
+        0.7724574161592053,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5596846524733624,
+        "BA": 0.561684652473321
+      },
+      "first_legs_m": {
+        "A": 0.31034367596546264,
+        "B": 0.2324118193914216
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 5,
+      "task": "place",
+      "seed": 7801369,
+      "goal_xy": [
+        1.33,
+        0.7806989227367076
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4739214053688359,
+        0.8883229528694223
+      ],
+      "start_id": "f6bc98e619310172cfd54914b4be9406cadf829d91d4dc2ef32b5afacfcd0547",
+      "goal_xyz": [
+        1.33,
+        0.7806989227367076,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5542912352281686,
+        "BA": 0.5562912352282019
+      },
+      "first_legs_m": {
+        "A": 0.3007034203495119,
+        "B": 0.2184454726328445
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 6,
+      "task": "place",
+      "seed": 7801393,
+      "goal_xy": [
+        1.28,
+        0.7609097765891824
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4802722382896123,
+        0.890673315462214
+      ],
+      "start_id": "a4275ad19fe4f19b5a44ef594c68dff525787772e5f05654d7131605a67ea792",
+      "goal_xyz": [
+        1.28,
+        0.7609097765891824,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5429167089192147,
+        "BA": 0.5489167089191629
+      },
+      "first_legs_m": {
+        "A": 0.3060028884837938,
+        "B": 0.225216780065317
+      }
+    },
+    {
+      "task_id": 5,
+      "key": "long_AB",
+      "instance": 7,
+      "task": "place",
+      "seed": 7801571,
+      "goal_xy": [
+        1.29,
+        0.7619811760468977
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.481609911999854,
+        0.8848818354152507
+      ],
+      "start_id": "5c98c315469d06f30711a4802851c212fc8fd18db699861f74dfec5e0abcf5c7",
+      "goal_xyz": [
+        1.29,
+        0.7619811760468977,
+        0.4248922232488584
+      ],
+      "reset_global_order": "AB",
+      "reset_estimates_m": {
+        "AB": 0.5406315900694637,
+        "BA": 0.5466315900694199
+      },
+      "first_legs_m": {
+        "A": 0.30179879668621523,
+        "B": 0.22446835886543706
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 1,
+      "task": "place",
+      "seed": 7801805,
+      "goal_xy": [
+        1.29,
+        0.6452995533420935
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4903905049631083,
+        0.6022562410159555
+      ],
+      "start_id": "d6a11299d04f9623e7cbd3f65fe442147d001833a43a0829ec6c1030de7f667f",
+      "goal_xyz": [
+        1.29,
+        0.6452995533420935,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5253601579004823,
+        "BA": 0.5233601579004371
+      },
+      "first_legs_m": {
+        "A": 0.17263441239842006,
+        "B": 0.3028686911430672
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 2,
+      "task": "place",
+      "seed": 7801885,
+      "goal_xy": [
+        1.3,
+        0.6508961105023499
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4877978040903472,
+        0.6021209086735914
+      ],
+      "start_id": "845e505b9856653d8bf97bae085dee250412bf8afea6444fe7a1cea6dfb9db38",
+      "goal_xyz": [
+        1.3,
+        0.6508961105023499,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5188209955360585,
+        "BA": 0.5168209955360729
+      },
+      "first_legs_m": {
+        "A": 0.1700980505200714,
+        "B": 0.3010807202018599
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 3,
+      "task": "place",
+      "seed": 7804467,
+      "goal_xy": [
+        1.31,
+        0.6559237794925878
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.489734229041128,
+        0.6041576247061399
+      ],
+      "start_id": "eee21c9b9075fd1069f5e941a5cbe1f82735cb88f139c03d36caa83e2e0d97ec",
+      "goal_xyz": [
+        1.31,
+        0.6559237794925878,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5176894507059555,
+        "BA": 0.5156894507059325
+      },
+      "first_legs_m": {
+        "A": 0.17169023521742516,
+        "B": 0.3010883838325837
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 4,
+      "task": "place",
+      "seed": 7814269,
+      "goal_xy": [
+        1.32,
+        0.6567188526078502
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4858136120100633,
+        0.600205794629758
+      ],
+      "start_id": "33d7fb23de390d8e339394321ff75e3e66c70c30715f72105a2909e27f2c6b65",
+      "goal_xyz": [
+        1.32,
+        0.6567188526078502,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.516514540870266,
+        "BA": 0.5145145408703141
+      },
+      "first_legs_m": {
+        "A": 0.1684691324886193,
+        "B": 0.3009802713397698
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 5,
+      "task": "place",
+      "seed": 7819592,
+      "goal_xy": [
+        1.33,
+        0.6578871791311001
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.489548970371601,
+        0.5994899020527411
+      ],
+      "start_id": "775fa7c30e62f6fb0f280b1aedd9857155d7f647037a3edd984e188143a33276",
+      "goal_xyz": [
+        1.33,
+        0.6578871791311001,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5226061735969595,
+        "BA": 0.5206061735970003
+      },
+      "first_legs_m": {
+        "A": 0.1722722247804948,
+        "B": 0.30416484301936453
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 6,
+      "task": "place",
+      "seed": 7820086,
+      "goal_xy": [
+        1.28,
+        0.6306732217802236
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.483665252317339,
+        0.599221705162853
+      ],
+      "start_id": "36d1d49fc38ece568a0883cb1a52905d0c9091bf4eefcf42d8ef327814c819a7",
+      "goal_xyz": [
+        1.28,
+        0.6306732217802236,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5329549347089322,
+        "BA": 0.5269549347089563
+      },
+      "first_legs_m": {
+        "A": 0.166534135387255,
+        "B": 0.30013385284283983
+      }
+    },
+    {
+      "task_id": 6,
+      "key": "long_BA",
+      "instance": 7,
+      "task": "place",
+      "seed": 7821046,
+      "goal_xy": [
+        1.29,
+        0.6430825627274421
+      ],
+      "visit_last": null,
+      "expected_revision": null,
+      "reset_xy": [
+        1.4900079178342085,
+        0.6040534152991179
+      ],
+      "start_id": "a43b59a99ea1268c066376041788ed96ac4fc6f055954eb145e842df12696f21",
+      "goal_xyz": [
+        1.29,
+        0.6430825627274421,
+        0.4248922232488584
+      ],
+      "reset_global_order": "BA",
+      "reset_estimates_m": {
+        "AB": 0.5269032838157711,
+        "BA": 0.5209032838158114
+      },
+      "first_legs_m": {
+        "A": 0.17197650241810075,
+        "B": 0.3013593862147012
+      }
+    }
+  ],
+  "candidate_sha256": "93c1e77e92da0003505ab7ba80dd7c4394c10bb06aaca833723b4c621ac5226e",
+  "config": {
+    "kind": "axes",
+    "aperture_m": 0.002
+  },
+  "collector_sha256": "03d9843487a40f44404e5d387a441f7dd18bc4b583bf84fcb3788bcf7e6a25f4"
+}

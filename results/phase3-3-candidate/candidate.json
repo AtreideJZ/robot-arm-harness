@@ -1,0 +1,137 @@
+{
+  "schema": "route-preference-v1",
+  "contract": {
+    "schema": "route-preference-v1",
+    "versions": {
+      "gymnasium": "1.4.0",
+      "gymnasium-robotics": "1.4.2",
+      "mujoco": "4.2.0",
+      "numpy": "2.4.6"
+    },
+    "sha256": {
+      "arm.py": "b13d71163f949abfa4ff599576666e991d0aab84d365beec27f4f320c99e810f",
+      "uv.lock": "94fca136687d93118b523d6021a4d2a5835094a5ba23b108e571f0ed8b12924a",
+      "__init__.py": "f032e19a03d12dfe8ada94a7e8a2ec68bda0fff60fb82500feae711401eacfd1",
+      "admission.py": "aa5c9a20b8780da98b70e4ad657faaadcb0d32ba7a58ced691f5ece5075b214e",
+      "checkpoints.py": "6e0bd9ff271f37a07b78b41140f694dd78876b4c7caefd0e2f0663df56b6bc3d",
+      "checks.py": "c810b35e4781f0f60788257a41ddea267cf8e600ff2b6e15c852d2353f5f2a2c",
+      "contracts.py": "bcd9f60bce3242ef4c0ead053422ee8e912047cc1c654b6320ca4e3faa99dbee",
+      "dispatch.py": "854f108df45b6f7a80a7eebe38edc1a72e282cf2fde6612e9747650058e5a230",
+      "experience.py": "a565ebaf05ba0edc2aaf1804bdc503f8d05ff35cb674c2d658d5eea3a9802fc4",
+      "fetch.py": "ea58d40cc3a23c97068f311da3df8dba9727595962814fe6454e4e0093ab72e4",
+      "loop.py": "8bc3a30fa99bd65cbac2d06d5dfb6f18e974ee688145113c874dd4c73f9323a2",
+      "planner.py": "dc2cfa4916e415d6d64ffd57339f901638f185cc6f2985982d8835ea80105039",
+      "route_score.py": "b3c0b574edac675901424d1e04bef9a0ee0de3b3d1c80806b0b4486e18fb8797",
+      "runner.py": "7ecb5bf44bebb7e9c22284df938df5fd0c648408f9e14b56ba11bedea2ebf75c",
+      "skills.py": "436a5fecb15ca1f0cd7780f5de3666f28052f92b8536775ac356cbd4d471de58"
+    }
+  },
+  "source": {
+    "protocol_sha256": "42ae1054b6479b7fb696201532f203c10fe3db52285e7d6a0c097a224f54e899",
+    "raw_sha256": "e5762b1738ef04237d173519c86843c8080d80df1f00b8315a5188e5daecf130",
+    "pairs": 88
+  },
+  "extractor_sha256": "7bf46607637f26352ee787e827241fcbdb5ab59535755b1ce9b1eed3ce3c3320",
+  "purpose": "rank two checkpoints at free lift only",
+  "source_log": "raw.jsonl.gz",
+  "evidence_sha256": "d6c5ac51442b8b695defcb8651ca256fa6d12b3e0771cc681887801fc1b233f0",
+  "grid": [
+    {
+      "threshold_mm": 270,
+      "hits": 72,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 51,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 275,
+      "hits": 69,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 48,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 280,
+      "hits": 64,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 43,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 285,
+      "hits": 56,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 35,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 290,
+      "hits": 55,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 34,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 295,
+      "hits": 51,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 30,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 300,
+      "hits": 48,
+      "rescues": 21,
+      "harm": 0,
+      "both_pass": 27,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 305,
+      "hits": 25,
+      "rescues": 15,
+      "harm": 0,
+      "both_pass": 10,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 310,
+      "hits": 14,
+      "rescues": 9,
+      "harm": 0,
+      "both_pass": 5,
+      "unresolved": 0
+    },
+    {
+      "threshold_mm": 315,
+      "hits": 3,
+      "rescues": 2,
+      "harm": 0,
+      "both_pass": 1,
+      "unresolved": 0
+    }
+  ],
+  "selection": {
+    "threshold_mm": 300,
+    "hits": 48,
+    "rescues": 21,
+    "harm": 0,
+    "both_pass": 27,
+    "unresolved": 0
+  },
+  "status": "candidate",
+  "strata": {
+    "natural_place": 8,
+    "natural_hold": 8,
+    "adjacent": 24,
+    "long": 48
+  },
+  "baseline_failures": 21,
+  "id": "b7cece3a0d27a5dda2ede0bd3e09f47c5781bf136684999a3351cc3fbb163913"
+}

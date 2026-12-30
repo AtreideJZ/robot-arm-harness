@@ -1,0 +1,226 @@
+{
+  "created": "2026-12-26T22:35:52.042731+08:00",
+  "design": {
+    "version": "cadence-1",
+    "previous": "5b1fdbdf0df748c59456113efdf9791e0d348fd480d853fcc68bf2767f251494",
+    "runtime": {
+      "schema": "route-preference-v1",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "gymnasium-robotics": "1.4.2",
+        "mujoco": "4.2.0",
+        "numpy": "2.4.6"
+      },
+      "sha256": {
+        "arm.py": "b13d71163f949abfa4ff599576666e991d0aab84d365beec27f4f320c99e810f",
+        "uv.lock": "94fca136687d93118b523d6021a4d2a5835094a5ba23b108e571f0ed8b12924a",
+        "__init__.py": "f032e19a03d12dfe8ada94a7e8a2ec68bda0fff60fb82500feae711401eacfd1",
+        "admission.py": "aa5c9a20b8780da98b70e4ad657faaadcb0d32ba7a58ced691f5ece5075b214e",
+        "checkpoints.py": "6e0bd9ff271f37a07b78b41140f694dd78876b4c7caefd0e2f0663df56b6bc3d",
+        "checks.py": "c810b35e4781f0f60788257a41ddea267cf8e600ff2b6e15c852d2353f5f2a2c",
+        "contracts.py": "bcd9f60bce3242ef4c0ead053422ee8e912047cc1c654b6320ca4e3faa99dbee",
+        "dispatch.py": "854f108df45b6f7a80a7eebe38edc1a72e282cf2fde6612e9747650058e5a230",
+        "experience.py": "a565ebaf05ba0edc2aaf1804bdc503f8d05ff35cb674c2d658d5eea3a9802fc4",
+        "fetch.py": "ea58d40cc3a23c97068f311da3df8dba9727595962814fe6454e4e0093ab72e4",
+        "loop.py": "8bc3a30fa99bd65cbac2d06d5dfb6f18e974ee688145113c874dd4c73f9323a2",
+        "planner.py": "dc2cfa4916e415d6d64ffd57339f901638f185cc6f2985982d8835ea80105039",
+        "route_score.py": "b3c0b574edac675901424d1e04bef9a0ee0de3b3d1c80806b0b4486e18fb8797",
+        "runner.py": "7ecb5bf44bebb7e9c22284df938df5fd0c648408f9e14b56ba11bedea2ebf75c",
+        "skills.py": "436a5fecb15ca1f0cd7780f5de3666f28052f92b8536775ac356cbd4d471de58"
+      }
+    },
+    "sources": {
+      "lower_trials.py": "364828d600356a272ad008103634459019a43e88f4a4d59cbee25b7fefe99629",
+      "lower_shadow.py": "305c62142f2f06a35aa888bcf5d5143d4a9bd3386b09b72758d640fce84915ad",
+      "grade_lower.py": "37b12047e8a69f4fc6f94cf202ca0171f7d9b46061930abdd056379c710659ea",
+      "holdout_routes.py": "dc5a811c30ad21a4c26cb9735fb4f568345aa3ef0aa8a164dd35aae43ce6f3f0",
+      "grade_holdout.py": "85b720f8690da440399bbc5f3029ce31d3383124aeefb1746809b7f67e6f0855",
+      "experience_data.py": "68f36459cdd4f1a1198231a01d8232a8b5af5f62a9372cccd6c1523b1b55a375",
+      "audit_intervention.py": "6ff243172195b2036586652f41313a6bb1c6c25e69c6eba5aa4432718fcd4114",
+      "audit_planner.py": "094c94bd201d632a98e9e5e3ce301ab610416da66bf2a89b9ddfaf9cbe13af27",
+      "cadence.py": "2a865b9c15f192093974fe663df3f899ef4d85c85d2f446957f6a8dc11bd709f",
+      "cadence_trials.py": "0380aaa61febb3160c40ab86fd18d642a58b45af7db3111cd47da747e141d47c",
+      "grade_cadence.py": "bbb452c01748ad7c28e5d859d967d95a55c977a6450782c8a3b38dbffd857048",
+      "route_versions.py": "9257e35678390ae152d40457ed487d0f510b1fd9fbcdae890aa2ab37aaa724fc"
+    },
+    "seeds": [
+      1700000,
+      2200000
+    ],
+    "counts": {
+      "natural": 16,
+      "AB_long": 16,
+      "BA_long": 16,
+      "AB_adjacent": 8,
+      "BA_adjacent": 8
+    },
+    "strategy": "first eligible reset by 3.5 geometry, exclude all prior starts",
+    "task": "place",
+    "planner": "global-xy-v1/empty",
+    "max_steps": 80,
+    "fixtures": [
+      {
+        "name": "clean",
+        "kind": "clean",
+        "start": null,
+        "end": null,
+        "value": null
+      },
+      {
+        "name": "x_minus",
+        "kind": "lateral",
+        "start": 62,
+        "end": 62,
+        "value": -0.75
+      },
+      {
+        "name": "x_plus",
+        "kind": "lateral",
+        "start": 62,
+        "end": 62,
+        "value": 0.75
+      },
+      {
+        "name": "open_61",
+        "kind": "open",
+        "start": 61,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "open_62",
+        "kind": "open",
+        "start": 62,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "open_63",
+        "kind": "open",
+        "start": 63,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "open_64",
+        "kind": "open",
+        "start": 64,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "open_65",
+        "kind": "open",
+        "start": 65,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "open_66",
+        "kind": "open",
+        "start": 66,
+        "end": 66,
+        "value": 1.0
+      },
+      {
+        "name": "pulse_61",
+        "kind": "pulse",
+        "start": 61,
+        "end": 61,
+        "value": 0.018
+      },
+      {
+        "name": "pulse_62",
+        "kind": "pulse",
+        "start": 62,
+        "end": 62,
+        "value": 0.018
+      },
+      {
+        "name": "pulse_63",
+        "kind": "pulse",
+        "start": 63,
+        "end": 63,
+        "value": 0.018
+      },
+      {
+        "name": "pulse_64",
+        "kind": "pulse",
+        "start": 64,
+        "end": 64,
+        "value": 0.018
+      },
+      {
+        "name": "pulse_65",
+        "kind": "pulse",
+        "start": 65,
+        "end": 65,
+        "value": 0.018
+      },
+      {
+        "name": "pulse_66",
+        "kind": "pulse",
+        "start": 66,
+        "end": 66,
+        "value": 0.018
+      },
+      {
+        "name": "weak_62",
+        "kind": "weak",
+        "start": 62,
+        "end": 62,
+        "value": 0.006
+      },
+      {
+        "name": "weak_64",
+        "kind": "weak",
+        "start": 64,
+        "end": 64,
+        "value": 0.006
+      },
+      {
+        "name": "weak_66",
+        "kind": "weak",
+        "start": 66,
+        "end": 66,
+        "value": 0.006
+      }
+    ],
+    "tick_ms": 2,
+    "control_ms": 40,
+    "observation_ms": [
+      40,
+      20,
+      10
+    ],
+    "modes": [
+      "current",
+      "axes_grip"
+    ],
+    "limits": {
+      "horizontal_m": 0.012,
+      "vertical_m": 0.004,
+      "wider_norm_m": 0.012,
+      "aperture_m": 0.003
+    },
+    "labels": "at least 5 consecutive ticks without either finger before table and release",
+    "secure": "all 120 physics ticks with both fingers, no table and final success",
+    "ambiguous": "other, report separately",
+    "timing": {
+      "clock": "tick 0 is observation 60. All cadences phase aligned.",
+      "prior": "first alarm at or before start of disturbed command; never credited",
+      "precursor": "after disturbance begins but before first detached sample; separate",
+      "timely": "first alarm >= detach, strictly before dual recontact and table, by tick 120",
+      "headroom": "2*(min(first recontact,first touch,120)-alarm tick) ms, 0 at horizon",
+      "useful": "timely with positive headroom; separately report >=10, >=20, >=40 ms",
+      "primary": "all losses, including preblocked; paired gains and losses vs 40 per mode",
+      "secondary": "common losses with no preblock in any of the six comparisons",
+      "safety": "secure alarms by clean/lateral and per start; count ambiguous separately",
+      "unit": "paired observations, 18 branches per start, not independent trials"
+    },
+    "checks": "same 25D observations and goals at all 75 command ends; same contact ticks; same 40 ms alarms",
+    "decision": "diagnostic only, never change or interrupt original commands"
+  },
+  "exclusions": "053f9542ecc48dfccf874899ea365a721c0ad1192db66ff222f8d1bdca014e4d",
+  "id": "2ac8462f7bcbc0b1f8b4741bfaafc69fb148065568439d67c84ab2cd28b2105f"
+}

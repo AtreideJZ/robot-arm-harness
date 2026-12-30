@@ -1,0 +1,2347 @@
+{
+  "active": 64,
+  "branches": 1152,
+  "manifest_sha256": "d420b273380b815d7e07045b4d7dfb99d17bece395acf3edac1d90e3ad4cf9ab",
+  "raw_sha256": "2c40f45898cca2465a1b8470b0a5e2689e7b91a6619e84c3c04993fc1992ab52",
+  "active_success": 53,
+  "pre_lower_exclusions": [],
+  "overall": {
+    "n": 1152,
+    "starts": 64,
+    "labels": {
+      "secure": 192,
+      "loss": 942,
+      "ambiguous": 18
+    },
+    "details": {
+      "secure": 192,
+      "table_without_regrip": 576,
+      "recontact": 256,
+      "still_air": 110,
+      "intermittent": 18
+    },
+    "terminal_success": 1152,
+    "loss_but_placed": 942,
+    "current": {
+      "counts": {
+        "pass": 159,
+        "timely": 637,
+        "late": 123,
+        "miss": 114,
+        "false_stop": 33,
+        "prior": 68,
+        "unscored": 18
+      },
+      "reasons": {
+        "aperture_changed": 354,
+        "possible_slip": 518
+      },
+      "positives_after_prior": 874,
+      "late_or_missed": 237,
+      "before_table": 542,
+      "median_lead_ms": 42.0,
+      "median_delay_ms": 32
+    },
+    "wide": {
+      "counts": {
+        "pass": 192,
+        "timely": 522,
+        "late": 212,
+        "miss": 208,
+        "unscored": 18
+      },
+      "reasons": {
+        "aperture_changed": 384,
+        "wide_drift": 350
+      },
+      "positives_after_prior": 942,
+      "late_or_missed": 420,
+      "before_table": 489,
+      "median_lead_ms": 40,
+      "median_delay_ms": 32.0
+    },
+    "axes": {
+      "counts": {
+        "pass": 192,
+        "timely": 792,
+        "late": 80,
+        "miss": 70,
+        "unscored": 18
+      },
+      "reasons": {
+        "aperture_changed": 384,
+        "vertical_drift": 488
+      },
+      "positives_after_prior": 942,
+      "late_or_missed": 150,
+      "before_table": 641,
+      "median_lead_ms": 44,
+      "median_delay_ms": 30.0
+    },
+    "axes_grip": {
+      "counts": {
+        "pass": 192,
+        "timely": 800,
+        "late": 80,
+        "miss": 62,
+        "unscored": 18
+      },
+      "reasons": {
+        "aperture_changed": 384,
+        "early_aperture": 387,
+        "vertical_drift": 109
+      },
+      "positives_after_prior": 942,
+      "late_or_missed": 142,
+      "before_table": 641,
+      "median_lead_ms": 44,
+      "median_delay_ms": 20.0
+    }
+  },
+  "groups": {
+    "clean": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "details": {
+        "secure": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 53,
+          "false_stop": 11
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "lateral": {
+      "n": 128,
+      "starts": 64,
+      "labels": {
+        "secure": 128
+      },
+      "details": {
+        "secure": 128
+      },
+      "terminal_success": 128,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 106,
+          "false_stop": 22
+        },
+        "reasons": {
+          "possible_slip": 22
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 128
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 128
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 128
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "open": {
+      "n": 384,
+      "starts": 64,
+      "labels": {
+        "loss": 384
+      },
+      "details": {
+        "table_without_regrip": 384
+      },
+      "terminal_success": 384,
+      "loss_but_placed": 384,
+      "current": {
+        "counts": {
+          "timely": 301,
+          "late": 53,
+          "prior": 30
+        },
+        "reasons": {
+          "aperture_changed": 354,
+          "possible_slip": 30
+        },
+        "positives_after_prior": 354,
+        "late_or_missed": 53,
+        "before_table": 301,
+        "median_lead_ms": 56,
+        "median_delay_ms": 32
+      },
+      "wide": {
+        "counts": {
+          "timely": 320,
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 384
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 64,
+        "before_table": 320,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 320,
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 384
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 64,
+        "before_table": 320,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 320,
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 384
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 64,
+        "before_table": 320,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "pulse": {
+      "n": 384,
+      "starts": 64,
+      "labels": {
+        "loss": 384
+      },
+      "details": {
+        "recontact": 128,
+        "table_without_regrip": 192,
+        "still_air": 64
+      },
+      "terminal_success": 384,
+      "loss_but_placed": 384,
+      "current": {
+        "counts": {
+          "timely": 288,
+          "late": 38,
+          "miss": 28,
+          "prior": 30
+        },
+        "reasons": {
+          "possible_slip": 356
+        },
+        "positives_after_prior": 354,
+        "late_or_missed": 66,
+        "before_table": 218,
+        "median_lead_ms": 40.0,
+        "median_delay_ms": 56.0
+      },
+      "wide": {
+        "counts": {
+          "miss": 97,
+          "timely": 171,
+          "late": 116
+        },
+        "reasons": {
+          "wide_drift": 287
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 213,
+        "before_table": 140,
+        "median_lead_ms": 11.0,
+        "median_delay_ms": 60
+      },
+      "axes": {
+        "counts": {
+          "timely": 377,
+          "miss": 7
+        },
+        "reasons": {
+          "vertical_drift": 377
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 7,
+        "before_table": 275,
+        "median_lead_ms": 42,
+        "median_delay_ms": 20
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 384
+        },
+        "reasons": {
+          "early_aperture": 384
+        },
+        "positives_after_prior": 384,
+        "late_or_missed": 0,
+        "before_table": 275,
+        "median_lead_ms": 42,
+        "median_delay_ms": 20.0
+      }
+    },
+    "weak": {
+      "n": 192,
+      "starts": 64,
+      "labels": {
+        "loss": 174,
+        "ambiguous": 18
+      },
+      "details": {
+        "recontact": 128,
+        "still_air": 46,
+        "intermittent": 18
+      },
+      "terminal_success": 192,
+      "loss_but_placed": 174,
+      "current": {
+        "counts": {
+          "miss": 86,
+          "late": 32,
+          "timely": 48,
+          "prior": 8,
+          "unscored": 18
+        },
+        "reasons": {
+          "possible_slip": 99
+        },
+        "positives_after_prior": 166,
+        "late_or_missed": 118,
+        "before_table": 23,
+        "median_lead_ms": 2,
+        "median_delay_ms": 46.0
+      },
+      "wide": {
+        "counts": {
+          "miss": 111,
+          "late": 32,
+          "timely": 31,
+          "unscored": 18
+        },
+        "reasons": {
+          "wide_drift": 63
+        },
+        "positives_after_prior": 174,
+        "late_or_missed": 143,
+        "before_table": 29,
+        "median_lead_ms": 2,
+        "median_delay_ms": 44
+      },
+      "axes": {
+        "counts": {
+          "timely": 95,
+          "miss": 63,
+          "late": 16,
+          "unscored": 18
+        },
+        "reasons": {
+          "vertical_drift": 111
+        },
+        "positives_after_prior": 174,
+        "late_or_missed": 79,
+        "before_table": 46,
+        "median_lead_ms": 14.0,
+        "median_delay_ms": 46
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 96,
+          "miss": 62,
+          "late": 16,
+          "unscored": 18
+        },
+        "reasons": {
+          "vertical_drift": 109,
+          "early_aperture": 3
+        },
+        "positives_after_prior": 174,
+        "late_or_missed": 78,
+        "before_table": 46,
+        "median_lead_ms": 15.0,
+        "median_delay_ms": 46.0
+      }
+    }
+  },
+  "fixtures": {
+    "clean": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "details": {
+        "secure": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 53,
+          "false_stop": 11
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "open_61": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 126.0,
+        "median_delay_ms": 32.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 126.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 126.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 126.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "open_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 92.0,
+        "median_delay_ms": 32.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 92.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 92.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 92.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "open_63": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 62,
+          "prior": 2
+        },
+        "reasons": {
+          "aperture_changed": 62,
+          "possible_slip": 2
+        },
+        "positives_after_prior": 62,
+        "late_or_missed": 0,
+        "before_table": 62,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 56.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "open_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 56,
+          "prior": 8
+        },
+        "reasons": {
+          "aperture_changed": 56,
+          "possible_slip": 8
+        },
+        "positives_after_prior": 56,
+        "late_or_missed": 0,
+        "before_table": 56,
+        "median_lead_ms": 32.0,
+        "median_delay_ms": 32.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 32.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 32.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 32.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "open_65": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 55,
+          "prior": 9
+        },
+        "reasons": {
+          "aperture_changed": 55,
+          "possible_slip": 9
+        },
+        "positives_after_prior": 55,
+        "late_or_missed": 0,
+        "before_table": 55,
+        "median_lead_ms": 4,
+        "median_delay_ms": 32
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 4.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 4.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 4.0,
+        "median_delay_ms": 32.0
+      }
+    },
+    "open_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "late": 53,
+          "prior": 11
+        },
+        "reasons": {
+          "aperture_changed": 53,
+          "possible_slip": 11
+        },
+        "positives_after_prior": 53,
+        "late_or_missed": 53,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 64,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 64,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 64,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "pulse_61": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "recontact": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 63,
+          "miss": 1
+        },
+        "reasons": {
+          "possible_slip": 63
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 1,
+        "before_table": 19,
+        "median_lead_ms": 96,
+        "median_delay_ms": 100
+      },
+      "wide": {
+        "counts": {
+          "miss": 36,
+          "timely": 28
+        },
+        "reasons": {
+          "wide_drift": 28
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 36,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 140.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 19,
+        "median_lead_ms": 176,
+        "median_delay_ms": 56.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 19,
+        "median_lead_ms": 176,
+        "median_delay_ms": 20.0
+      }
+    },
+    "pulse_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "recontact": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "possible_slip": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 42.0,
+        "median_delay_ms": 60.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "wide_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 42.0,
+        "median_delay_ms": 60.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 80.0,
+        "median_delay_ms": 20.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 82.0,
+        "median_delay_ms": 20.0
+      }
+    },
+    "pulse_63": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 62,
+          "prior": 2
+        },
+        "reasons": {
+          "possible_slip": 64
+        },
+        "positives_after_prior": 62,
+        "late_or_missed": 0,
+        "before_table": 62,
+        "median_lead_ms": 44.0,
+        "median_delay_ms": 20.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "wide_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 4.0,
+        "median_delay_ms": 60.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 44.0,
+        "median_delay_ms": 20.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 44.0,
+        "median_delay_ms": 20.0
+      }
+    },
+    "pulse_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "late": 24,
+          "timely": 32,
+          "prior": 8
+        },
+        "reasons": {
+          "possible_slip": 64
+        },
+        "positives_after_prior": 56,
+        "late_or_missed": 24,
+        "before_table": 32,
+        "median_lead_ms": 22.0,
+        "median_delay_ms": 18.0
+      },
+      "wide": {
+        "counts": {
+          "late": 60,
+          "timely": 4
+        },
+        "reasons": {
+          "wide_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 60,
+        "before_table": 4,
+        "median_lead_ms": 24.0,
+        "median_delay_ms": 16.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 22.0,
+        "median_delay_ms": 18.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 22.0,
+        "median_delay_ms": 18.0
+      }
+    },
+    "pulse_65": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "table_without_regrip": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "timely": 41,
+          "late": 14,
+          "prior": 9
+        },
+        "reasons": {
+          "possible_slip": 64
+        },
+        "positives_after_prior": 55,
+        "late_or_missed": 14,
+        "before_table": 41,
+        "median_lead_ms": 8,
+        "median_delay_ms": 18
+      },
+      "wide": {
+        "counts": {
+          "late": 56,
+          "timely": 8
+        },
+        "reasons": {
+          "wide_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 56,
+        "before_table": 8,
+        "median_lead_ms": 10.0,
+        "median_delay_ms": 16.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 8.0,
+        "median_delay_ms": 18.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 64,
+        "median_lead_ms": 8.0,
+        "median_delay_ms": 18.0
+      }
+    },
+    "pulse_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "still_air": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "miss": 27,
+          "timely": 26,
+          "prior": 11
+        },
+        "reasons": {
+          "possible_slip": 37
+        },
+        "positives_after_prior": 53,
+        "late_or_missed": 27,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20.0
+      },
+      "wide": {
+        "counts": {
+          "miss": 61,
+          "timely": 3
+        },
+        "reasons": {
+          "wide_drift": 3
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 61,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 16
+      },
+      "axes": {
+        "counts": {
+          "timely": 57,
+          "miss": 7
+        },
+        "reasons": {
+          "vertical_drift": 57
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 7,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 64
+        },
+        "reasons": {
+          "early_aperture": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20.0
+      }
+    },
+    "weak_62": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "recontact": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "miss": 40,
+          "timely": 24
+        },
+        "reasons": {
+          "possible_slip": 24
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 40,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 88.0
+      },
+      "wide": {
+        "counts": {
+          "miss": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 64,
+        "late_or_missed": 64,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "timely": 46,
+          "miss": 18
+        },
+        "reasons": {
+          "vertical_drift": 46
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 18,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 48.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 46,
+          "miss": 18
+        },
+        "reasons": {
+          "vertical_drift": 45,
+          "early_aperture": 1
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 18,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 48.0
+      }
+    },
+    "weak_64": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 64
+      },
+      "details": {
+        "recontact": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 64,
+      "current": {
+        "counts": {
+          "late": 32,
+          "prior": 8,
+          "timely": 24
+        },
+        "reasons": {
+          "possible_slip": 64
+        },
+        "positives_after_prior": 56,
+        "late_or_missed": 32,
+        "before_table": 23,
+        "median_lead_ms": 2,
+        "median_delay_ms": 46.0
+      },
+      "wide": {
+        "counts": {
+          "late": 32,
+          "timely": 31,
+          "miss": 1
+        },
+        "reasons": {
+          "wide_drift": 63
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 33,
+        "before_table": 29,
+        "median_lead_ms": 2,
+        "median_delay_ms": 44
+      },
+      "axes": {
+        "counts": {
+          "timely": 48,
+          "late": 16
+        },
+        "reasons": {
+          "vertical_drift": 64
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 16,
+        "before_table": 46,
+        "median_lead_ms": 14.0,
+        "median_delay_ms": 44.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 48,
+          "late": 16
+        },
+        "reasons": {
+          "vertical_drift": 63,
+          "early_aperture": 1
+        },
+        "positives_after_prior": 64,
+        "late_or_missed": 16,
+        "before_table": 46,
+        "median_lead_ms": 15.0,
+        "median_delay_ms": 44.0
+      }
+    },
+    "weak_66": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "loss": 46,
+        "ambiguous": 18
+      },
+      "details": {
+        "still_air": 46,
+        "intermittent": 18
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 46,
+      "current": {
+        "counts": {
+          "miss": 46,
+          "unscored": 18
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 46,
+        "late_or_missed": 46,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "miss": 46,
+          "unscored": 18
+        },
+        "reasons": {},
+        "positives_after_prior": 46,
+        "late_or_missed": 46,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "miss": 45,
+          "timely": 1,
+          "unscored": 18
+        },
+        "reasons": {
+          "vertical_drift": 1
+        },
+        "positives_after_prior": 46,
+        "late_or_missed": 45,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 8
+      },
+      "axes_grip": {
+        "counts": {
+          "miss": 44,
+          "timely": 2,
+          "unscored": 18
+        },
+        "reasons": {
+          "vertical_drift": 1,
+          "early_aperture": 1
+        },
+        "positives_after_prior": 46,
+        "late_or_missed": 44,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 8.0
+      }
+    },
+    "x_minus": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "details": {
+        "secure": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 53,
+          "false_stop": 11
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "x_plus": {
+      "n": 64,
+      "starts": 64,
+      "labels": {
+        "secure": 64
+      },
+      "details": {
+        "secure": 64
+      },
+      "terminal_success": 64,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 53,
+          "false_stop": 11
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 64
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    }
+  },
+  "detail": {
+    "intermittent": {
+      "n": 18,
+      "starts": 18,
+      "labels": {
+        "ambiguous": 18
+      },
+      "details": {
+        "intermittent": 18
+      },
+      "terminal_success": 18,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "unscored": 18
+        },
+        "reasons": {
+          "possible_slip": 11
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "unscored": 18
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "unscored": 18
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "unscored": 18
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "recontact": {
+      "n": 256,
+      "starts": 64,
+      "labels": {
+        "loss": 256
+      },
+      "details": {
+        "recontact": 256
+      },
+      "terminal_success": 256,
+      "loss_but_placed": 256,
+      "current": {
+        "counts": {
+          "timely": 175,
+          "miss": 41,
+          "late": 32,
+          "prior": 8
+        },
+        "reasons": {
+          "possible_slip": 215
+        },
+        "positives_after_prior": 248,
+        "late_or_missed": 73,
+        "before_table": 106,
+        "median_lead_ms": 42.0,
+        "median_delay_ms": 60
+      },
+      "wide": {
+        "counts": {
+          "miss": 101,
+          "timely": 123,
+          "late": 32
+        },
+        "reasons": {
+          "wide_drift": 155
+        },
+        "positives_after_prior": 256,
+        "late_or_missed": 133,
+        "before_table": 93,
+        "median_lead_ms": 40,
+        "median_delay_ms": 60
+      },
+      "axes": {
+        "counts": {
+          "timely": 222,
+          "late": 16,
+          "miss": 18
+        },
+        "reasons": {
+          "vertical_drift": 238
+        },
+        "positives_after_prior": 256,
+        "late_or_missed": 34,
+        "before_table": 129,
+        "median_lead_ms": 78,
+        "median_delay_ms": 46.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 222,
+          "late": 16,
+          "miss": 18
+        },
+        "reasons": {
+          "early_aperture": 130,
+          "vertical_drift": 108
+        },
+        "positives_after_prior": 256,
+        "late_or_missed": 34,
+        "before_table": 129,
+        "median_lead_ms": 80,
+        "median_delay_ms": 20.0
+      }
+    },
+    "secure": {
+      "n": 192,
+      "starts": 64,
+      "labels": {
+        "secure": 192
+      },
+      "details": {
+        "secure": 192
+      },
+      "terminal_success": 192,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 159,
+          "false_stop": 33
+        },
+        "reasons": {
+          "possible_slip": 33
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 192
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 192
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 192
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "still_air": {
+      "n": 110,
+      "starts": 64,
+      "labels": {
+        "loss": 110
+      },
+      "details": {
+        "still_air": 110
+      },
+      "terminal_success": 110,
+      "loss_but_placed": 110,
+      "current": {
+        "counts": {
+          "miss": 73,
+          "timely": 26,
+          "prior": 11
+        },
+        "reasons": {
+          "possible_slip": 37
+        },
+        "positives_after_prior": 99,
+        "late_or_missed": 73,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20.0
+      },
+      "wide": {
+        "counts": {
+          "miss": 107,
+          "timely": 3
+        },
+        "reasons": {
+          "wide_drift": 3
+        },
+        "positives_after_prior": 110,
+        "late_or_missed": 107,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 16
+      },
+      "axes": {
+        "counts": {
+          "timely": 58,
+          "miss": 52
+        },
+        "reasons": {
+          "vertical_drift": 58
+        },
+        "positives_after_prior": 110,
+        "late_or_missed": 52,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 66,
+          "miss": 44
+        },
+        "reasons": {
+          "early_aperture": 65,
+          "vertical_drift": 1
+        },
+        "positives_after_prior": 110,
+        "late_or_missed": 44,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": 20.0
+      }
+    },
+    "table_without_regrip": {
+      "n": 576,
+      "starts": 64,
+      "labels": {
+        "loss": 576
+      },
+      "details": {
+        "table_without_regrip": 576
+      },
+      "terminal_success": 576,
+      "loss_but_placed": 576,
+      "current": {
+        "counts": {
+          "timely": 436,
+          "late": 91,
+          "prior": 49
+        },
+        "reasons": {
+          "aperture_changed": 354,
+          "possible_slip": 222
+        },
+        "positives_after_prior": 527,
+        "late_or_missed": 91,
+        "before_table": 436,
+        "median_lead_ms": 44.0,
+        "median_delay_ms": 32.0
+      },
+      "wide": {
+        "counts": {
+          "timely": 396,
+          "late": 180
+        },
+        "reasons": {
+          "aperture_changed": 384,
+          "wide_drift": 192
+        },
+        "positives_after_prior": 576,
+        "late_or_missed": 180,
+        "before_table": 396,
+        "median_lead_ms": 32.0,
+        "median_delay_ms": 32.0
+      },
+      "axes": {
+        "counts": {
+          "timely": 512,
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 384,
+          "vertical_drift": 192
+        },
+        "positives_after_prior": 576,
+        "late_or_missed": 64,
+        "before_table": 512,
+        "median_lead_ms": 37.0,
+        "median_delay_ms": 32.0
+      },
+      "axes_grip": {
+        "counts": {
+          "timely": 512,
+          "late": 64
+        },
+        "reasons": {
+          "aperture_changed": 384,
+          "early_aperture": 192
+        },
+        "positives_after_prior": 576,
+        "late_or_missed": 64,
+        "before_table": 512,
+        "median_lead_ms": 37.0,
+        "median_delay_ms": 32.0
+      }
+    }
+  },
+  "clean_strata": {
+    "AB_adjacent": {
+      "n": 8,
+      "starts": 8,
+      "labels": {
+        "secure": 8
+      },
+      "details": {
+        "secure": 8
+      },
+      "terminal_success": 8,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "AB_long": {
+      "n": 16,
+      "starts": 16,
+      "labels": {
+        "secure": 16
+      },
+      "details": {
+        "secure": 16
+      },
+      "terminal_success": 16,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "false_stop": 10,
+          "pass": 6
+        },
+        "reasons": {
+          "possible_slip": 10
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "BA_adjacent": {
+      "n": 8,
+      "starts": 8,
+      "labels": {
+        "secure": 8
+      },
+      "details": {
+        "secure": 8
+      },
+      "terminal_success": 8,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 8
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "BA_long": {
+      "n": 16,
+      "starts": 16,
+      "labels": {
+        "secure": 16
+      },
+      "details": {
+        "secure": 16
+      },
+      "terminal_success": 16,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 15,
+          "false_stop": 1
+        },
+        "reasons": {
+          "possible_slip": 1
+        },
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    },
+    "natural": {
+      "n": 16,
+      "starts": 16,
+      "labels": {
+        "secure": 16
+      },
+      "details": {
+        "secure": 16
+      },
+      "terminal_success": 16,
+      "loss_but_placed": 0,
+      "current": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "wide": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      },
+      "axes_grip": {
+        "counts": {
+          "pass": 16
+        },
+        "reasons": {},
+        "positives_after_prior": 0,
+        "late_or_missed": 0,
+        "before_table": 0,
+        "median_lead_ms": null,
+        "median_delay_ms": null
+      }
+    }
+  },
+  "same_window": {
+    "n": 874,
+    "starts": 64,
+    "labels": {
+      "loss": 874
+    },
+    "details": {
+      "table_without_regrip": 527,
+      "recontact": 248,
+      "still_air": 99
+    },
+    "terminal_success": 874,
+    "loss_but_placed": 874,
+    "current": {
+      "counts": {
+        "timely": 637,
+        "late": 123,
+        "miss": 114
+      },
+      "reasons": {
+        "aperture_changed": 354,
+        "possible_slip": 406
+      },
+      "positives_after_prior": 874,
+      "late_or_missed": 237,
+      "before_table": 542,
+      "median_lead_ms": 42.0,
+      "median_delay_ms": 32
+    },
+    "wide": {
+      "counts": {
+        "timely": 478,
+        "late": 196,
+        "miss": 200
+      },
+      "reasons": {
+        "aperture_changed": 354,
+        "wide_drift": 320
+      },
+      "positives_after_prior": 874,
+      "late_or_missed": 396,
+      "before_table": 449,
+      "median_lead_ms": 42,
+      "median_delay_ms": 32.0
+    },
+    "axes": {
+      "counts": {
+        "timely": 742,
+        "late": 69,
+        "miss": 63
+      },
+      "reasons": {
+        "aperture_changed": 354,
+        "vertical_drift": 457
+      },
+      "positives_after_prior": 874,
+      "late_or_missed": 132,
+      "before_table": 596,
+      "median_lead_ms": 44.0,
+      "median_delay_ms": 32.0
+    },
+    "axes_grip": {
+      "counts": {
+        "timely": 743,
+        "late": 69,
+        "miss": 62
+      },
+      "reasons": {
+        "aperture_changed": 354,
+        "early_aperture": 357,
+        "vertical_drift": 101
+      },
+      "positives_after_prior": 874,
+      "late_or_missed": 131,
+      "before_table": 596,
+      "median_lead_ms": 44.0,
+      "median_delay_ms": 20
+    }
+  },
+  "paired_risk": {
+    "wide": {
+      "previously_timely": 637,
+      "newly_late_or_missed": 159,
+      "later_but_timely": 69,
+      "newly_timely": 0
+    },
+    "axes": {
+      "previously_timely": 637,
+      "newly_late_or_missed": 8,
+      "later_but_timely": 7,
+      "newly_timely": 113
+    },
+    "axes_grip": {
+      "previously_timely": 637,
+      "newly_late_or_missed": 8,
+      "later_but_timely": 1,
+      "newly_timely": 114
+    }
+  },
+  "clean_matches": 64,
+  "ticks": 138240,
+  "cases_sha256": "01e357276c9f12abc79f9cc4e520f7cf41d4a61a3c45968895036ca518b5118f",
+  "action": "shadow_only"
+}

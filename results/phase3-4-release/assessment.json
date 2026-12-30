@@ -1,0 +1,143 @@
+{
+  "rule": {
+    "schema": "route-release-v1",
+    "incumbent": "global-xy-v1/empty",
+    "challenger": "global-xy-v1/route-preference-v1",
+    "trial": "dev must beat empty and neutral to stage in isolation",
+    "release": "holdout must beat empty, neutral and greedy; never lose an incumbent success",
+    "compare": "more completions; if identical success sets, require median paired path saving above floor",
+    "minimum_saving_m": 0.001,
+    "require_actual_change_at": 22,
+    "max_steps": 80,
+    "max_free_requests": 5,
+    "guard": "same outcomes and motion under both visit_last constraints; no gate or budget violation",
+    "fallback": "keep incumbent on ties, reject on regression; never automatically promote greedy"
+  },
+  "dev": {
+    "passed": true,
+    "reasons": [],
+    "comparisons": {
+      "empty": {
+        "wins": true,
+        "recovered": [
+          220428,
+          220461,
+          220711,
+          221262,
+          221504,
+          221774,
+          221789,
+          223258,
+          224660
+        ],
+        "lost": [],
+        "shared": 42,
+        "mean_delta_m": 0.002276332430628226,
+        "median_delta_m": 0.0
+      },
+      "neutral": {
+        "wins": true,
+        "recovered": [
+          220428,
+          220461,
+          220711,
+          221262,
+          221504,
+          221774,
+          221789,
+          223258,
+          224660
+        ],
+        "lost": [],
+        "shared": 42,
+        "mean_delta_m": 0.002276332430628226,
+        "median_delta_m": 0.0
+      }
+    },
+    "success": {
+      "empty": 42,
+      "neutral": 42,
+      "candidate": 51
+    }
+  },
+  "holdout": {
+    "passed": false,
+    "reasons": [
+      "no_advantage_vs_greedy"
+    ],
+    "comparisons": {
+      "empty": {
+        "wins": true,
+        "recovered": [
+          500872,
+          502132,
+          502151,
+          502975,
+          503908
+        ],
+        "lost": [],
+        "shared": 128,
+        "mean_delta_m": 0.0021683655213312995,
+        "median_delta_m": 0.0
+      },
+      "neutral": {
+        "wins": true,
+        "recovered": [
+          500872,
+          502132,
+          502151,
+          502975,
+          503908
+        ],
+        "lost": [],
+        "shared": 128,
+        "mean_delta_m": 0.0021683655213312995,
+        "median_delta_m": 0.0
+      },
+      "greedy": {
+        "wins": false,
+        "recovered": [],
+        "lost": [
+          500214,
+          500548,
+          500955
+        ],
+        "shared": 133,
+        "mean_delta_m": -0.005256731461416279,
+        "median_delta_m": 0.0
+      }
+    },
+    "success": {
+      "empty": 128,
+      "neutral": 128,
+      "greedy": 136,
+      "candidate": 133
+    }
+  },
+  "evidence": {
+    "cases.jsonl": "92c3117a54f1c467551847cc498517a36c1c35f04d14ebb70b71f928fdecceb8",
+    "guards.jsonl": "42bd367e8685941d6d390c733fdbaab007e65f92fbb8b2a36905dc692bd22c3a",
+    "verification.json": "d6cae0b82b6b43e3234a4855ce921d45287df1a779169085380fb71e1020e997",
+    "raw": "46d988c469221cf2594b855be08ccf0b40c8155afdbdf99427699db6ab55e279",
+    "protocol": "61748c1f1a2c5b20af0c0dc061cb333fab8afba5180a8c117d488988de778190",
+    "rules": "ffafc7968cdccfa1261496470a00cabf06d391067c00db688caba219939e0a6f"
+  },
+  "version": "a3899d9f6bc5310757d1cfced4a9649d19ad52938da023459da9b242575a07ae",
+  "events": [
+    {
+      "action": "stage",
+      "before": "global-xy-v1/empty",
+      "after": "a3899d9f6bc5310757d1cfced4a9649d19ad52938da023459da9b242575a07ae",
+      "reasons": []
+    },
+    {
+      "action": "rollback",
+      "before": "a3899d9f6bc5310757d1cfced4a9649d19ad52938da023459da9b242575a07ae",
+      "after": "global-xy-v1/empty",
+      "reasons": [
+        "no_advantage_vs_greedy"
+      ]
+    }
+  ],
+  "id": "39ab43f279a9881f1868c536edb423c76512545fd9f0546e577519ce1f0fd85e"
+}

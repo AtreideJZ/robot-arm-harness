@@ -1,0 +1,12 @@
+{
+  "schema": "fetch-capability-physical-replay-v1",
+  "design_sha256": "aff4ac50d0970868053d48010aaa6b828f5d58791b6017e3ea3fe9308e6e58a8",
+  "raw_sha256": "ebc204f645e552dd34ee9fcb16173fb8c789ae76fce1878fdce1e500eed502da",
+  "script_sha256": "047ba12d72b9e312825dc59aeb414805cef9c783c3ad070cab879605ecb6deac",
+  "instances": 80,
+  "repeats": 0,
+  "episodes": 80,
+  "observations": 5796,
+  "exact": true,
+  "manifest_sha256": "6cb38959677a94dcf874e1dbb33b40e7af75b498d1cb27a32fb2b99d70b13d88"
+}

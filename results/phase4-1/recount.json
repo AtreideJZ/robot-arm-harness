@@ -1,0 +1,677 @@
+{
+  "batches": {
+    "r1-targeted": {
+      "waves": [
+        80,
+        160,
+        40
+      ],
+      "cells": {
+        "t14v100": 7,
+        "t6v100": 7,
+        "t6v35": 6,
+        "t14v12": 7,
+        "t6v6": 6,
+        "t24v35": 7
+      },
+      "physical": 280,
+      "prefix": 40,
+      "early": 0,
+      "selected": "25.0",
+      "stats": {
+        "base": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 47,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 166,
+            "reads": 3408
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 47,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 166,
+            "reads": 2436
+          }
+        },
+        "25.5": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 53,
+            "gained": 6,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 172,
+            "reads": 5460
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 53,
+            "gained": 6,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 172,
+            "reads": 3516
+          }
+        },
+        "25.0": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 10248
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 6036
+          }
+        },
+        "24.5": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 10248
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 6036
+          }
+        },
+        "all": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 16728
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 66,
+            "gained": 19,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 12516
+          }
+        },
+        "base+stop": {
+          "0": {
+            "n": 80,
+            "before": 47,
+            "controlled": 61,
+            "gained": 14,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 7440
+          },
+          "38": {
+            "n": 80,
+            "before": 47,
+            "controlled": 61,
+            "gained": 14,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 4956
+          }
+        }
+      }
+    },
+    "r1-random": {
+      "waves": [
+        80,
+        160,
+        40
+      ],
+      "cells": {
+        "t14v100": 3,
+        "t24v6": 3,
+        "t14v35": 3,
+        "t24v12": 3,
+        "t14v12": 2,
+        "t24v35": 3,
+        "t6v12": 3,
+        "t30v6": 3,
+        "t14v6": 2,
+        "t30v35": 2,
+        "t30v100": 3,
+        "t24v100": 2,
+        "t6v35": 2,
+        "t6v100": 2,
+        "t6v6": 2,
+        "t30v12": 2
+      },
+      "physical": 280,
+      "prefix": 40,
+      "early": 0,
+      "selected": "25.0",
+      "stats": {
+        "base": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 68,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 173,
+            "reads": 5856
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 68,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 173,
+            "reads": 3750
+          }
+        },
+        "25.5": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 71,
+            "gained": 3,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 176,
+            "reads": 6882
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 71,
+            "gained": 3,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 176,
+            "reads": 4290
+          }
+        },
+        "25.0": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 8250
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 5010
+          }
+        },
+        "24.5": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 190,
+            "reads": 11670
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 190,
+            "reads": 6810
+          }
+        },
+        "all": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 195,
+            "reads": 19860
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 75,
+            "gained": 7,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 195,
+            "reads": 14190
+          }
+        },
+        "base+stop": {
+          "0": {
+            "n": 80,
+            "before": 68,
+            "controlled": 73,
+            "gained": 5,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 178,
+            "reads": 7296
+          },
+          "38": {
+            "n": 80,
+            "before": 68,
+            "controlled": 73,
+            "gained": 5,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 178,
+            "reads": 4650
+          }
+        }
+      }
+    },
+    "r2-targeted": {
+      "waves": [
+        80,
+        160,
+        40
+      ],
+      "cells": {
+        "t14v100": 20,
+        "t6v100": 20
+      },
+      "physical": 280,
+      "prefix": 40,
+      "early": 0,
+      "selected": "25.0+stop",
+      "stats": {
+        "25.0": {
+          "0": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 1194
+          },
+          "38": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 1194
+          }
+        },
+        "24.5": {
+          "0": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 1194
+          },
+          "38": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 1194
+          }
+        },
+        "all": {
+          "0": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 7512
+          },
+          "38": {
+            "n": 80,
+            "before": 39,
+            "controlled": 39,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 160,
+            "reads": 7512
+          }
+        },
+        "25.0+stop": {
+          "0": {
+            "n": 80,
+            "before": 39,
+            "controlled": 79,
+            "gained": 40,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 200,
+            "reads": 12822
+          },
+          "38": {
+            "n": 80,
+            "before": 39,
+            "controlled": 79,
+            "gained": 40,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 200,
+            "reads": 8502
+          }
+        }
+      }
+    },
+    "r2-random": {
+      "waves": [
+        80,
+        160,
+        40
+      ],
+      "cells": {
+        "t24v100": 2,
+        "t30v12": 2,
+        "t6v6": 3,
+        "t6v100": 3,
+        "t30v6": 3,
+        "t24v35": 2,
+        "t30v100": 2,
+        "t14v6": 2,
+        "t6v35": 3,
+        "t14v12": 3,
+        "t14v100": 3,
+        "t24v12": 2,
+        "t14v35": 3,
+        "t24v6": 3,
+        "t30v35": 2,
+        "t6v12": 2
+      },
+      "physical": 280,
+      "prefix": 40,
+      "early": 0,
+      "selected": "25.0+stop",
+      "stats": {
+        "25.0": {
+          "0": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 8238
+          },
+          "38": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 180,
+            "reads": 4998
+          }
+        },
+        "24.5": {
+          "0": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 189,
+            "reads": 11316
+          },
+          "38": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 189,
+            "reads": 6618
+          }
+        },
+        "all": {
+          "0": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 194,
+            "reads": 19344
+          },
+          "38": {
+            "n": 80,
+            "before": 73,
+            "controlled": 73,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 194,
+            "reads": 13836
+          }
+        },
+        "25.0+stop": {
+          "0": {
+            "n": 80,
+            "before": 73,
+            "controlled": 79,
+            "gained": 6,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 10074
+          },
+          "38": {
+            "n": 80,
+            "before": 73,
+            "controlled": 79,
+            "gained": 6,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 186,
+            "reads": 6186
+          }
+        }
+      }
+    },
+    "final": {
+      "waves": [
+        120,
+        240,
+        80
+      ],
+      "cells": {
+        "t24v35": 5,
+        "t24v100": 5,
+        "t6v6": 5,
+        "t14v6": 5,
+        "t30v12": 5,
+        "t6v12": 5,
+        "t14v35": 5,
+        "t30v35": 5,
+        "t14v100": 5,
+        "t6v35": 5,
+        "t6v100": 5,
+        "t14v12": 5,
+        "t24v12": 5,
+        "t24v6": 5,
+        "t30v6": 5,
+        "t30v100": 5
+      },
+      "physical": 440,
+      "prefix": 80,
+      "early": 0,
+      "selected": null,
+      "stats": {
+        "25.0": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 15432
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 279,
+            "reads": 9114
+          }
+        },
+        "25.0+stop": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 18600
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 120,
+            "gained": 26,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 290,
+            "reads": 11094
+          }
+        },
+        "all": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 309,
+            "reads": 32172
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 109,
+            "gained": 15,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 309,
+            "reads": 20994
+          }
+        },
+        "base": {
+          "0": {
+            "n": 120,
+            "before": 94,
+            "controlled": 94,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 264,
+            "reads": 10302
+          },
+          "38": {
+            "n": 120,
+            "before": 94,
+            "controlled": 94,
+            "gained": 0,
+            "lost": 0,
+            "original_lost": 0,
+            "executions": 264,
+            "reads": 6414
+          }
+        }
+      }
+    }
+  },
+  "paths": {
+    "targeted": [
+      "25.0",
+      "25.0+stop"
+    ],
+    "random": [
+      "25.0",
+      "25.0+stop"
+    ]
+  },
+  "physical": 1560,
+  "prefixes": 240,
+  "excluded_next": 2536,
+  "decision": "f807cdb36abf7ff9d5f5bad0dfcc6e9738140d10fe50eeae7edb7a26c6629080"
+}

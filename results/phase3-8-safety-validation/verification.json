@@ -1,0 +1,24 @@
+{
+  "schema": "fetch-monitor-safety-validation-v1",
+  "candidate_sha256": "93c1e77e92da0003505ab7ba80dd7c4394c10bb06aaca833723b4c621ac5226e",
+  "source_grade_sha256": "5cb09580d547dc86a9dfc76b96f9cab6db73ecc539b5ada3e63e1a4e04285ed2",
+  "script_sha256": "607f5c95a3cd9b1fbe6461fa328284b13bf2c74e478040f6f703199f2cec62dc",
+  "metrics": {
+    "rows": 1152,
+    "statuses": {
+      "pass": 192,
+      "timely": 883,
+      "late": 64,
+      "unscored": 13
+    },
+    "secure_false_stop": 0,
+    "common_n": 907,
+    "current_late_missed": 259,
+    "candidate_late_missed": 58,
+    "newly_late": 0,
+    "newly_timely": 201,
+    "all_loss_late_missed": 64
+  },
+  "passed": true,
+  "rule": "Zero secure false stops, zero originally timely loss newly late/missed, and strictly fewer common late/missed"
+}
