@@ -2,7 +2,9 @@
 from pathlib import Path
 import sys
 
-ROOT = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+
+ROOT = Path(__file__).resolve().parent / "lab"
 if str(ROOT) not in sys.path[:1]:
     sys.path.insert(0, str(ROOT))
 
